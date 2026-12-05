@@ -1,6 +1,6 @@
 # A&H Solutions
 
-The public site runs on Next.js and builds for Cloudflare Workers with OpenNext. Firebase Functions handle publishing, staff authorization and submissions. The default local configuration displays the public site with intake closed.
+The public site runs on Next.js and builds for Cloudflare Workers with OpenNext. Firebase Functions handle publishing, staff authorization and submissions. With online intake disabled, the Contact page opens a proposal draft in your email app. The Careers page links to email applications for the listed Srinagar roles.
 
 ## Run locally
 
