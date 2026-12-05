@@ -50,6 +50,10 @@ header nav a:hover::after, header nav a:focus-visible::after { transform: scaleX
 .fx-shine::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, .38) 50%, transparent 70%); transform: translateX(-130%); transition: transform .7s cubic-bezier(.16, 1, .3, 1); }
 .fx-shine:hover::after { transform: translateX(130%); }
 
+/* Secondary (outlined) buttons */
+a[class*="border-light-primary"].rounded-full { transition: background-color .25s, color .25s, transform .25s; }
+a[class*="border-light-primary"].rounded-full:hover { background: #0E2235; color: #fff; }
+
 /* Cards: cursor spotlight */
 .fx-spot { position: relative; }
 .fx-spot::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .35s; background: radial-gradient(440px circle at var(--mx, 50%) var(--my, 50%), rgba(217, 164, 38, .12), transparent 46%); }
@@ -75,6 +79,99 @@ header nav a:hover::after, header nav a:focus-visible::after { transform: scaleX
   header > div:first-child { padding-left: 12px; padding-right: 12px; gap: 8px; }
   header > div:first-child > a:first-child img { height: 34px !important; }
   header > div:first-child > div:last-child > a { padding-left: 11px; padding-right: 11px; font-size: 12px; }
+}
+
+/* Phone typography and rhythm: the desktop scale was simply shrunk, leaving oversized text and very tall sections */
+@media (max-width: 639px) {
+  .text-display-lg-mobile { font-size: 30px; line-height: 36px; letter-spacing: -.7px; }
+  .text-headline-lg-mobile, .text-headline-md { font-size: 24px; line-height: 30px; }
+  .text-body-lg { font-size: 16px; line-height: 25px; }
+  .text-body-md { font-size: 14px; line-height: 22px; }
+  .text-title-lg { font-size: 18px; line-height: 24px; }
+  .text-title-md { font-size: 15.5px; line-height: 22px; }
+  .text-label-lg { font-size: 13.5px; line-height: 19px; }
+  .text-label-sm { font-size: 11px; line-height: 15px; letter-spacing: .6px; }
+  .py-16 { padding-top: 2.75rem; padding-bottom: 2.75rem; }
+  .py-14 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+  .py-12 { padding-top: 2.25rem; padding-bottom: 2.25rem; }
+  .pt-14 { padding-top: 2rem; }
+  .pb-16 { padding-bottom: 2.75rem; }
+  .gap-10 { gap: 1.75rem; }
+  .gap-8 { gap: 1.5rem; }
+  .p-10 { padding: 1.5rem; }
+  .p-8 { padding: 1.35rem; }
+  .p-7 { padding: 1.25rem; }
+  .px-6 { padding-left: 1.25rem; padding-right: 1.25rem; }
+  .px-7 { padding-left: 1.4rem; padding-right: 1.4rem; }
+  .h-80 { height: 15rem; }
+  .h-72 { height: 14rem; }
+  .h-64 { height: 13rem; }
+  .space-y-10 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.75rem; }
+  .space-y-8 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.4rem; }
+  .space-y-6 > :not([hidden]) ~ :not([hidden]) { margin-top: 1.1rem; }
+  footer { padding-top: 2.5rem; padding-bottom: 2rem; }
+  /* 16px fields stop iPhones zooming the page when a field is tapped */
+  input, select, textarea { font-size: 16px; }
+  /* Button pairs stack: primary on top, secondary as a real outlined button */
+  [data-cta] { display: flex; flex-direction: column; align-items: stretch; gap: .75rem; width: 100%; max-width: 22rem; }
+  .text-center [data-cta] { margin-left: auto; margin-right: auto; }
+  [data-cta] > a { display: flex; align-items: center; justify-content: center; text-align: center; width: 100%; min-height: 50px; }
+  [data-cta] > a[class*="border-light"] { border-width: 1.5px; }
+  /* Card rows become swipeable carousels instead of long stacks */
+  [data-swipe] { display: flex !important; overflow-x: auto; scroll-snap-type: x mandatory; gap: 14px; margin-left: -1.25rem; margin-right: -1.25rem; padding: 4px 1.25rem 18px; scrollbar-width: none; -webkit-overflow-scrolling: touch; overscroll-behavior-x: contain; }
+  [data-swipe]::-webkit-scrollbar { display: none; }
+  [data-swipe] > * { flex: 0 0 82%; scroll-snap-align: center; min-width: 0; }
+  .grid-cols-3 > div > span.text-label-sm { font-size: 10px; letter-spacing: 0; }
+  .grid-cols-3 > div.p-3 { padding: .6rem; }
+  /* Every call-to-action button: one consistent, centred, full-width tap target */
+  section a.rounded-full, footer a.rounded-full { display: flex; align-items: center; justify-content: center; text-align: center; gap: .4em; width: 100%; max-width: 22rem; min-height: 48px; padding-top: .8rem; padding-bottom: .8rem; line-height: 1.25; }
+  .text-center > a.rounded-full, .text-center a.rounded-full, [class*="items-center"][class*="flex-col"] > a.rounded-full { margin-left: auto; margin-right: auto; }
+  [data-fit] { align-self: flex-start; justify-self: start; width: fit-content; }
+  a.underline, #top-banner a, a[href^="mailto:"], a[href^="tel:"] { padding-top: .5rem; padding-bottom: .5rem; }
+  footer a { padding-top: .4rem; padding-bottom: .4rem; }
+}
+
+h1, h2 { text-wrap: balance; }
+.v6-st-btn span:last-child { white-space: nowrap; }
+
+/* Announcement banner: keep the NEW tag on one line */
+#top-banner > div > span:first-child { white-space: nowrap; flex: none; }
+#top-banner .fx-row { display: inline-flex; align-items: center; gap: 10px; padding-right: 56px; white-space: nowrap; flex: none; }
+#top-banner .fx-row > a { padding: 0; }
+#top-banner.fx-ticker-on > div { display: block; overflow: hidden; margin-right: 40px; padding: 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+#top-banner .fx-track { display: flex; width: max-content; animation: fx-marquee 26s linear infinite; }
+#top-banner:hover .fx-track { animation-play-state: paused; }
+@keyframes fx-marquee { to { transform: translateX(-50%); } }
+
+/* Mobile menu: a full-width sheet with numbered rows, a dimmed page behind it and no scrolling underneath */
+header { position: relative; }
+html.fx-menu-open { overflow: hidden; }
+html.fx-menu-open body::before { content: ""; position: fixed; inset: 0; background: rgba(14, 34, 53, .5); z-index: 40; animation: fx-fade .3s ease both; }
+@keyframes fx-fade { from { opacity: 0; } }
+@media (max-width: 1023px) {
+  #v6-mobile-menu { position: absolute; left: 0; right: 0; top: 100%; max-height: calc(100dvh - 130px); overflow-y: auto; padding: 2px 24px 14px !important; background: #fff; border-top: 1px solid #E2E8F0; box-shadow: 0 34px 50px -26px rgba(14, 34, 53, .45); counter-reset: fxm; border-radius: 0 0 24px 24px; }
+  #v6-mobile-menu > a { display: flex !important; align-items: center; gap: 14px; margin: 0 !important; padding: 14px 2px; font: 700 17px/1.25 "PT Sans", "Plus Jakarta Sans", sans-serif; letter-spacing: -.1px; color: #0E2235; border-bottom: 1px solid #EEF2F6; counter-increment: fxm; text-decoration: none; }
+  #v6-mobile-menu > a:last-child { border-bottom: 0; }
+  #v6-mobile-menu > a::before { content: "0" counter(fxm); min-width: 20px; font: 500 10.5px "Spline Sans Mono", ui-monospace, monospace; letter-spacing: .1em; color: #C83E1D; }
+  #v6-mobile-menu > a::after { content: "\2192"; margin-left: auto; font-size: 17px; color: #D9A426; transition: transform .25s cubic-bezier(.16, 1, .3, 1); }
+  #v6-mobile-menu > a:active::after { transform: translateX(5px); }
+  #v6-mobile-menu > a[aria-current="page"] { color: #C83E1D; }
+  /* The designed hero photos were hidden on phones: show both as a capsule pair under the headline */
+  .grid:has(> .hidden.lg\:col-span-3) { grid-template-columns: 1fr 1fr; column-gap: 12px; row-gap: 0; }
+  .grid:has(> .hidden.lg\:col-span-3) > .lg\:col-span-6 { display: contents; }
+  .grid:has(> .hidden.lg\:col-span-3) > .lg\:col-span-6 > * { grid-column: 1 / -1; }
+  .grid:has(> .hidden.lg\:col-span-3) > .lg\:col-span-6 > :last-child { order: 2; margin-top: 1.5rem; }
+  .grid > .hidden.lg\:col-span-3 { display: block !important; padding-top: 0; order: 1; margin-top: 1rem; }
+  .grid > .hidden.lg\:col-span-3 > div { height: clamp(230px, 62vw, 340px); }
+  .grid > .hidden.lg\:col-span-3 .absolute { left: 8px; right: 8px; bottom: 14px; padding: 7px 10px; border-radius: 12px; }
+  .grid > .hidden.lg\:col-span-3 .absolute span:first-child { font-size: 11.5px; line-height: 15px; }
+  .grid > .hidden.lg\:col-span-3 .absolute span:last-child { display: none; }
+}
+
+/* Very narrow phones (320 px) */
+@media (max-width: 345px) {
+  .grid-cols-3 { gap: .5rem; }
+  .grid-cols-3 > div > span.text-label-sm { font-size: 8.5px; }
 }
 
 /* Phones and tablets */

@@ -1,1 +1,0 @@
-import Link from 'next/link';export default function Received(){return <section><h1>Inquiry received</h1><p>Thank you for sending your brief. Your inquiry has been recorded.</p><Link href='/'>Return home →</Link></section>}

@@ -19,8 +19,27 @@ function fill(html:string,overrides:Record<string,string>){
     return siteDefaults[key]??'';
   });
 }
-function dress(html:string){
-  return html.replace(/<script src="\/homepage\/motion\.js" defer><\/script>/,'').replace('</head>',styles+'</head>').replace('</body>',scripts+'</body>');
+const origin=()=>(process.env.PUBLIC_ORIGIN??'').replace(/\/+$/,'');
+const attr=(value:string)=>value.replace(/"/g,'&quot;');
+/** Canonical URL, social previews and (on the homepage) organisation data, so search and chat apps show the page properly. */
+function seoTags(html:string,path:string){
+  const base=origin();
+  if(!base)return '';
+  const title=attr(/<title>([\s\S]*?)<\/title>/.exec(html)?.[1]?.trim()??'A&amp;H Solutions');
+  const description=/<meta name="description" content="([^"]*)"/.exec(html)?.[1]??'';
+  const url=base+path;
+  const tags=[`<link rel="canonical" href="${attr(url)}">`,`<meta property="og:type" content="website">`,`<meta property="og:site_name" content="A&amp;H Solutions">`,
+    `<meta property="og:title" content="${title}">`,`<meta property="og:description" content="${description}">`,`<meta property="og:url" content="${attr(url)}">`,
+    `<meta property="og:image" content="${base}/brand/og-image.png">`,`<meta property="og:locale" content="en_IN">`,`<meta name="twitter:card" content="summary_large_image">`];
+  if(path==='/'){
+    const data={'@context':'https://schema.org','@type':'Organization',name:'A&H Solutions',url:base,logo:base+'/brand/icon-512.png',email:'hello@aandhsolutions.in',telephone:'+91-9103547706',
+      address:{'@type':'PostalAddress',streetAddress:'Karan Nagar',addressLocality:'Srinagar',addressRegion:'Jammu & Kashmir',postalCode:'190001',addressCountry:'IN'}};
+    tags.push(`<script type="application/ld+json">${JSON.stringify(data).replace(/</g,'\\u003c')}</script>`);
+  }
+  return tags.join('');
+}
+function dress(html:string,path:string){
+  return html.replace(/<script src="\/homepage\/motion\.js" defer><\/script>/,'').replace('</head>',styles+seoTags(html,path)+'</head>').replace('</body>',scripts+'</body>');
 }
 function roleCard(role:SiteRole){
   const detail=escapeText(role.location)+' · '+escapeText(role.summary.length>130?role.summary.slice(0,127).trimEnd()+'…':role.summary);
@@ -48,7 +67,7 @@ export function renderSitePage(page:string,overrides:Record<string,string>,roles
   if(page==='careers'&&roles){
     html=html.replace(/(<div class="space-y-4" data-cms-roles>)[\s\S]*?(<\/div>\s*<\/section>)/,(_m,open:string,close:string)=>open+'\n        '+rolesBlock(roles)+'\n      '+close);
   }
-  return dress(html);
+  return dress(html,Object.entries(sitePages).find(([,id])=>id===page)?.[0]??'/');
 }
 
 function paragraphs(text:string){return text.split(/\n+/).map(line=>line.trim()).filter(Boolean)}
@@ -110,5 +129,5 @@ export function renderRolePage(role:SiteRole,overrides:Record<string,string>){
   let html=base.slice(0,headEnd+9)+main+base.slice(footStart);
   html=html.replace(/<title>[\s\S]*?<\/title>/,`<title>${escapeText(role.title)} · Careers · A&amp;H Solutions</title>`)
     .replace(/(<meta name="description" content=")[^"]*(")/,`$1${escapeAttr(role.summary.slice(0,155))}$2`);
-  return dress(html);
+  return dress(html,'/careers/'+encodeURIComponent(role.slug));
 }

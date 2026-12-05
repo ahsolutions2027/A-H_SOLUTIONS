@@ -4,7 +4,7 @@ const pages={'':'home',services:'services',projects:'projects',about:'about',car
 export default {
   poweredByHeader:false,
   output:'standalone',
-  experimental:{externalDir:true,cpus:1},
+  experimental:{externalDir:true,cpus:1,globalNotFound:true},
   async redirects(){
     return [
       {source:'/services/recruitment',destination:'/services',permanent:false},

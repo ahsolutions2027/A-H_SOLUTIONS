@@ -70,6 +70,22 @@
     });
   });
 
+  /* ---------- Announcement ticker (phones) ---------- */
+  safe(function () {
+    if (!banner || innerWidth > 767) return;
+    var row = banner.firstElementChild;
+    if (!row) return;
+    var one = d.createElement('div'); one.className = 'fx-row';
+    while (row.firstChild) one.appendChild(row.firstChild);
+    var two = one.cloneNode(true);
+    two.setAttribute('aria-hidden', 'true');
+    [].forEach.call(two.querySelectorAll('a'), function (a) { a.tabIndex = -1; });
+    var track = d.createElement('div'); track.className = 'fx-track';
+    track.appendChild(one); track.appendChild(two);
+    row.appendChild(track);
+    banner.classList.add('fx-ticker-on');
+  });
+
   /* ---------- Hero network canvas ---------- */
   function lum(color) {
     var m = /(\d+)[, ]+(\d+)[, ]+(\d+)/.exec(color || '');
@@ -324,6 +340,8 @@
         var el = m.target, was = (m.oldValue || '').split(/\s+/).indexOf('hidden') > -1, is = el.classList.contains('hidden');
         if (was && !is) shown(el);
         if (el === menu && btn) {
+          root.classList.toggle('fx-menu-open', !is);
+          if (lenis) { if (is) lenis.start(); else lenis.stop(); }
           btn.setAttribute('aria-expanded', String(!is));
           if (icon) icon.setAttribute('d', is ? burger : 'M6 6l12 12M18 6L6 18');
         }
@@ -334,7 +352,10 @@
     if (menu) observer.observe(menu, { attributes: true, attributeOldValue: true, attributeFilter: ['class'] });
     if (btn) { btn.setAttribute('aria-controls', 'v6-mobile-menu'); btn.setAttribute('aria-expanded', 'false'); }
     d.addEventListener('keydown', function (e) { if (e.key === 'Escape' && menu && !menu.classList.contains('hidden')) menu.classList.add('hidden'); });
-    if (menu) $$('a', menu).forEach(function (a) { a.addEventListener('click', function () { menu.classList.add('hidden'); }); });
+    if (menu) $$('a', menu).forEach(function (a) {
+      if (a.pathname === location.pathname) a.setAttribute('aria-current', 'page');
+      a.addEventListener('click', function () { menu.classList.add('hidden'); });
+    });
   });
 
   /* ---------- Pointer effects (fine pointers) ---------- */

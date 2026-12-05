@@ -1,11 +1,12 @@
-import type { MetadataRoute } from 'next';
-import {openRoles} from '../cms/jobs';
-import {desks} from '../../../packages/content/desks';
+import type {MetadataRoute} from 'next';
+import {sitePages} from '../cms/site';
+import {siteRoles} from '../cms/siteData';
+
 export const dynamic='force-dynamic';
+
 export default async function sitemap():Promise<MetadataRoute.Sitemap>{
- const base=process.env.PUBLIC_ORIGIN;
- if(!base)return [];
- const jobs=await openRoles();
- const routes=['','services','projects','about','careers','contact','quote','legal','privacy','terms','candidate-data',...desks.map(d=>'services/'+d.slug),...jobs.map(j=>'careers/'+j.slug)];
- return routes.map(path=>({url:new URL('/'+path,base).href}));
+  const base=(process.env.PUBLIC_ORIGIN??'').replace(/\/+$/,'');
+  if(!base)return [];
+  const roles=await siteRoles()??[];
+  return [...Object.keys(sitePages),...roles.map(role=>'/careers/'+role.slug)].map(path=>({url:base+path}));
 }
