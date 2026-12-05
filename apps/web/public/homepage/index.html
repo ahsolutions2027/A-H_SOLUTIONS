@@ -1,0 +1,733 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A&amp;H Solutions — Home</title>
+  <meta name="description" content="Pan-India merchant onboarding, BPO telecalling, banking and government projects delivered by field teams, remote desks and the Srinagar hub.">
+  <link rel="stylesheet" href="/homepage/home.css">
+  <style>
+    body { background-color: #FFFFFF; color: #0E2235; overflow-x: hidden; }
+    .bg-arch-grid {
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(226, 232, 240, 1) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(226, 232, 240, 1) 1px, transparent 1px);
+      background-size: 32px 32px;
+      mask-image: linear-gradient(to bottom, transparent 10%, rgba(0, 0, 0, 0.13) 54%, black 100%);
+    }
+    .capsule-shadow { box-shadow: 0 24px 48px -14px rgba(14, 34, 53, 0.18); }
+    .card-3d {
+      box-shadow:
+        0 2px 4px rgba(14, 34, 53, 0.04),
+        0 12px 24px -6px rgba(14, 34, 53, 0.08),
+        0 24px 48px -12px rgba(14, 34, 53, 0.06),
+        inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      transform: perspective(1000px) translateY(0) rotateX(0deg);
+      transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+    }
+    .card-3d:hover {
+      transform: perspective(1000px) translateY(-5px) rotateX(1.5deg);
+      box-shadow:
+        0 6px 12px rgba(14, 34, 53, 0.06),
+        0 20px 38px -8px rgba(14, 34, 53, 0.14),
+        0 32px 64px -16px rgba(14, 34, 53, 0.10),
+        inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+    .card-3d-dark {
+      box-shadow:
+        0 14px 32px -8px rgba(14, 34, 53, 0.38),
+        0 28px 56px -14px rgba(14, 34, 53, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      transform: perspective(1000px) translateY(0) rotateX(0deg);
+      transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+    }
+    .card-3d-dark:hover {
+      transform: perspective(1000px) translateY(-5px) rotateX(1.5deg);
+      box-shadow:
+        0 20px 42px -8px rgba(14, 34, 53, 0.45),
+        0 36px 72px -14px rgba(14, 34, 53, 0.34),
+        inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+  img[src="/homepage/photo-1.webp"] + div,img[src="/homepage/photo-2.webp"] + div{display:none}</style>
+</head>
+<body class="font-body text-body-md text-light-on-surface antialiased">
+
+  <!-- Top Announcement Bar -->
+  <div id="top-banner" class="bg-light-primary text-light-on-primary px-6 py-2.5 text-label-lg relative">
+    <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 text-center pr-8">
+      <span class="font-mono text-label-sm font-bold text-light-secondary-container uppercase">NEW:</span>
+      <span>Field teams, telecalling desks, and hub operations across India.</span>
+      <a href="/contact" class="underline font-semibold hover:text-light-secondary-container transition-colors">Book a live walkthrough.</a>
+    </div>
+    <button id="close-banner" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-light-on-primary/10 text-light-on-primary text-label-sm flex items-center justify-center hover:bg-light-on-primary/20" aria-label="Dismiss">×</button>
+  </div>
+
+  <!-- Segmented Pure White Navigation -->
+  <header class="lg:sticky lg:top-0 z-50 bg-light-surface border-b border-light-outline-variant" style="font-family: &#39;PT Sans&#39;, sans-serif;">
+    <div class="max-w-7xl mx-auto px-6 h-18 flex items-center justify-between gap-6">
+      <a href="/" title="Home — A and H Solutions" class="flex items-center gap-3 py-3 shrink-0">
+        <img src="/homepage/photo-0.webp" alt="A and H Solutions Home" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant">
+        <span class="text-title-lg font-bold text-light-primary tracking-tight">A&amp;H Solutions</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-label-lg font-bold text-light-on-surface">
+        <a href="/services" class="hover:text-light-secondary transition-colors">Services</a>
+        <a href="/projects" class="hover:text-light-secondary transition-colors">Projects</a>
+        <a href="/about" class="hover:text-light-secondary transition-colors">About</a>
+        <a href="/careers" class="hover:text-light-secondary transition-colors">Careers</a>
+        <a href="/contact" class="hover:text-light-secondary transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="/quote" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-5 sm:px-6 py-2.5 sm:py-3 text-label-lg font-bold hover:opacity-95 shrink-0">
+          Get a Quote
+        </a>
+        <button id="v6-menu-btn" type="button" class="lg:hidden rounded-full border border-light-outline-variant p-2.5 text-light-primary" aria-label="Toggle Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+    <div id="v6-mobile-menu" class="hidden lg:hidden bg-light-surface border-t border-light-outline-variant px-6 py-4 space-y-3">
+      <a href="/services" class="block font-semibold text-light-primary">Services</a>
+      <a href="/projects" class="block font-semibold text-light-primary">Projects</a>
+      <a href="/about" class="block font-semibold text-light-primary">About</a>
+      <a href="/careers" class="block font-semibold text-light-primary">Careers</a>
+      <a href="/contact" class="block font-semibold text-light-primary">Contact</a>
+    </div>
+  </header>
+
+  <!-- Symmetrical Capsule-Flanked Hero with Grid & 3D Dashboard Frame -->
+  <section class="relative pt-14 lg:pt-16 pb-0 overflow-hidden bg-light-surface">
+    <div class="absolute inset-x-0 bottom-0 top-0 bg-arch-grid pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-12 gap-8 items-start">
+      <div class="hidden lg:block lg:col-span-3 pt-4">
+        <div class="relative rounded-full overflow-hidden h-[430px] capsule-shadow border border-light-outline-variant card-3d">
+          <img src="/homepage/photo-1.webp" alt="Fintech KYC Pod at A and H Solutions" class="w-full h-full object-cover">
+          <div class="absolute bottom-8 left-4 right-4 rounded-xl bg-light-surface px-4 py-2.5 flex items-center justify-between border border-light-outline-variant shadow-lg">
+            <span class="text-label-lg font-semibold text-light-primary">Fintech KYC Pod</span>
+            <span class="w-6 h-6 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-bold text-label-sm">›</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 text-center space-y-6 pt-2">
+        <span class="font-mono text-label-sm uppercase tracking-widest text-light-on-surface-variant block">
+          PAN-INDIA MANAGED OPERATIONS &amp; ENTERPRISE EXECUTION
+        </span>
+
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-primary text-balance">
+          Great service <span class="text-light-secondary">is practised,</span> not promised.
+        </h1>
+
+        <p data-design-text-token="body-lg" class="text-body-lg text-light-on-surface-variant max-w-xl mx-auto text-balance">
+          Pan-India FinTech merchant onboarding, end-to-end BPO telecalling, Banking &amp; BFSI sales, and Government/Semi-Government execution pods—built for rapid scale across on-ground field teams and Work-from-Home desks.
+        </p>
+
+        <div class="pt-1 pb-6 relative z-20">
+          <a href="/quote" class="inline-block rounded-full bg-light-secondary-container text-light-on-secondary-container px-7 py-3.5 text-label-lg font-bold hover:opacity-95">
+            Get a Quote →
+          </a>
+          <a href="/careers" class="inline-block px-5 py-3 text-label-lg font-bold text-light-primary underline">Explore Open Roles</a>
+        </div>
+
+        <div class="rounded-t-2xl border border-b-0 border-light-outline-variant bg-light-surface card-3d overflow-hidden text-left">
+          <div class="bg-light-primary text-light-on-primary px-5 py-3 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-2">
+              <span class="font-display font-bold text-label-lg">A&amp;H Command</span>
+              <span class="rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm px-2.5 py-0.5 font-bold">LIVE SLA</span>
+            </div>
+            <div class="hidden sm:flex items-center gap-2 font-mono text-label-sm text-light-on-primary-container">
+              <span>Karan Nagar Hub · 190001</span>
+            </div>
+          </div>
+
+          <div class="p-5 space-y-4 bg-light-surface">
+            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-light-outline-variant pb-3">
+              <span id="dash-title" class="font-title text-title-md font-bold text-light-primary">Fintech Merchant KYC Pod</span>
+              <div class="flex gap-1.5">
+                <button type="button" data-tab="fintech" class="dash-tab rounded-full px-3 py-1 text-label-sm font-bold bg-light-primary text-light-on-primary">Fintech</button>
+                <button type="button" data-tab="voice" class="dash-tab rounded-full px-3 py-1 text-label-sm font-bold bg-light-surface-container text-light-on-surface-variant">Telecalling</button>
+                <button type="button" data-tab="bfsi" class="dash-tab rounded-full px-3 py-1 text-label-sm font-bold bg-light-surface-container text-light-on-surface-variant">BFSI</button>
+              </div>
+            </div>
+            <div class="grid grid-cols-3 gap-3">
+              <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-3">
+                <span class="font-mono text-label-sm text-light-on-surface-variant block">THROUGHPUT</span>
+                <span id="dash-m1" class="font-mono text-title-lg font-bold text-light-secondary tabular-nums">3.2×</span>
+              </div>
+              <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-3">
+                <span class="font-mono text-label-sm text-light-on-surface-variant block">AUDIT QA</span>
+                <span id="dash-m2" class="font-mono text-title-lg font-bold text-light-primary tabular-nums">99.4%</span>
+              </div>
+              <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-3">
+                <span class="font-mono text-label-sm text-light-on-surface-variant block">LAUNCH</span>
+                <span id="dash-m3" class="font-mono text-title-lg font-bold text-light-primary tabular-nums">14d</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hidden lg:block lg:col-span-3 pt-4">
+        <div class="relative rounded-full overflow-hidden h-[430px] capsule-shadow border border-light-outline-variant card-3d">
+          <img src="/homepage/photo-2.webp" alt="Telecom Care Desk at A and H Solutions" class="w-full h-full object-cover">
+          <div class="absolute bottom-8 left-4 right-4 rounded-xl bg-light-surface px-4 py-2.5 flex items-center justify-between border border-light-outline-variant shadow-lg">
+            <span class="text-label-lg font-semibold text-light-primary">Telecom Care Pod</span>
+            <span class="w-6 h-6 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-bold text-label-sm">›</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Strip (3D Cards) -->
+  <section class="bg-light-surface-container-low border-y border-light-outline-variant py-14 px-6">
+    <div class="max-w-7xl mx-auto space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="font-mono text-label-sm text-light-secondary uppercase block">Specialized Practices</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Four Core Verticals</h2>
+        </div>
+        <a href="/services" class="text-label-lg font-bold text-light-secondary hover:underline">Explore All Services →</a>
+      </div>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-6 space-y-2">
+          <span class="font-mono text-label-sm text-light-secondary uppercase">01 · FinTech</span>
+          <h3 class="font-title text-title-md font-bold text-light-primary">FinTech &amp; Merchant Onboarding</h3>
+          <p class="text-body-md text-light-on-surface-variant">Pan-India QR &amp; Soundbox deployment, merchant revisits, KYC/KYB verification, and payment ecosystem expansion.</p>
+        </div>
+        <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-6 space-y-2">
+          <span class="font-mono text-label-sm text-light-secondary uppercase">02 · BPO</span>
+          <h3 class="font-title text-title-md font-bold text-light-primary">BPO &amp; Telecalling Ops</h3>
+          <p class="text-body-md text-light-on-surface-variant">High-volume outbound sales, customer acquisition, reactivation, and multilingual voice workflows (Remote/WFH &amp; Hub-based).</p>
+        </div>
+        <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-6 space-y-2">
+          <span class="font-mono text-label-sm text-light-secondary uppercase">03 · BFSI</span>
+          <h3 class="font-title text-title-md font-bold text-light-primary">Banking, BFSI &amp; Finance</h3>
+          <p class="text-body-md text-light-on-surface-variant">Current/Savings account opening, Credit Card sourcing, and retail/business loan distribution across regions.</p>
+        </div>
+        <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-6 space-y-2">
+          <span class="font-mono text-label-sm text-light-secondary uppercase">04 · Government</span>
+          <h3 class="font-title text-title-md font-bold text-light-primary">Government &amp; Semi-Government Projects</h3>
+          <p class="text-body-md text-light-on-surface-variant">Election outreach &amp; voter verification, MSME registration drives, and public-sector awareness campaigns.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 14-Day Mobilization Playbook -->
+  <section class="py-16 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-start">
+    <div class="lg:col-span-5 space-y-4">
+      <span class="font-mono text-label-sm uppercase text-light-secondary block">Deployment Protocol</span>
+      <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">From Brief to Live Floor in 14 Days</h2>
+      <div class="space-y-2.5 pt-2">
+        <button type="button" data-st="0" class="v6-st-btn w-full text-left rounded-2xl p-4 bg-light-primary text-light-on-primary font-bold flex items-center justify-between">
+          <span>01 · Discovery &amp; SOP Blueprint</span>
+          <span class="font-mono text-label-sm text-light-secondary-container">Days 01–03</span>
+        </button>
+        <button type="button" data-st="1" class="v6-st-btn w-full text-left rounded-2xl p-4 bg-light-surface-container-low border border-light-outline-variant text-light-primary font-bold flex items-center justify-between">
+          <span>02 · Talent Sourcing &amp; Screening</span>
+          <span class="font-mono text-label-sm text-light-secondary">Days 04–08</span>
+        </button>
+        <button type="button" data-st="2" class="v6-st-btn w-full text-left rounded-2xl p-4 bg-light-surface-container-low border border-light-outline-variant text-light-primary font-bold flex items-center justify-between">
+          <span>03 · Calibration &amp; Mock Audits</span>
+          <span class="font-mono text-label-sm text-light-secondary">Days 09–11</span>
+        </button>
+        <button type="button" data-st="3" class="v6-st-btn w-full text-left rounded-2xl p-4 bg-light-surface-container-low border border-light-outline-variant text-light-primary font-bold flex items-center justify-between">
+          <span>04 · Live Floor &amp; Telemetry</span>
+          <span class="font-mono text-label-sm text-light-secondary">Days 12–14</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="lg:col-span-7">
+      <div class="card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-8 space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-light-outline-variant pb-4">
+          <div>
+            <span id="v6-st-badge" class="font-mono text-label-sm uppercase text-light-secondary block">STAGE 01 · DAYS 01–03</span>
+            <h3 id="v6-st-title" class="font-headline text-headline-md text-light-primary mt-1">Discovery &amp; SOP Blueprint</h3>
+          </div>
+          <span id="v6-st-kpi" class="rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm px-4 py-1.5 font-bold">72h Sign-off</span>
+        </div>
+        <p id="v6-st-desc" class="text-body-lg text-light-on-surface-variant">
+          We audit your call scripts, KYC rejection codes, and escalation trees—compiling a versioned SOP playbook signed off by your operations lead.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="rounded-2xl bg-light-surface p-4 border border-light-outline-variant">
+            <span class="font-mono text-label-sm uppercase text-light-secondary block">Deliverable</span>
+            <span id="v6-st-deliv" class="font-title text-title-md font-bold text-light-primary mt-1 block">Signed SLA &amp; Matrix</span>
+          </div>
+          <div class="rounded-2xl bg-light-surface p-4 border border-light-outline-variant">
+            <span class="font-mono text-label-sm uppercase text-light-secondary block">Governance Owner</span>
+            <span id="v6-st-owner" class="font-title text-title-md font-bold text-light-primary mt-1 block">Ahmad Hassan · Founder</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Live Daily Telemetry & SLA Scorecard -->
+  <section class="bg-light-surface-container-low border-y border-light-outline-variant py-16 px-6">
+    <div class="max-w-7xl mx-auto space-y-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="font-mono text-label-sm uppercase text-light-secondary block">Transparent Reporting</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">What Every Client Receives Daily</h2>
+        </div>
+        <span class="rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm px-4 py-1.5 font-bold">6:00 PM IST DIGEST</span>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card-3d rounded-3xl bg-light-surface border border-light-outline-variant p-7 space-y-3">
+          <span class="font-mono text-label-sm text-light-secondary uppercase">01 · Hourly Throughput</span>
+          <h3 class="font-title text-title-lg font-bold text-light-primary">Queue &amp; Disposition Logs</h3>
+          <p class="text-body-md text-light-on-surface-variant">Real-time seat utilization, average handle time, and verified ticket counts broken down by shift.</p>
+        </div>
+        <div class="card-3d rounded-3xl bg-light-surface border border-light-outline-variant p-7 space-y-3">
+          <span class="font-mono text-label-sm text-light-secondary uppercase">02 · Dual-Scored QA</span>
+          <h3 class="font-title text-title-lg font-bold text-light-primary">Call &amp; KYC Audit Clips</h3>
+          <p class="text-body-md text-light-on-surface-variant">Annotated recordings and KYC exception logs scored by our Srinagar floor QA leads against your rubric.</p>
+        </div>
+        <div class="card-3d-dark rounded-3xl bg-light-primary text-light-on-primary p-7 space-y-3">
+          <span class="font-mono text-label-sm text-light-secondary-container uppercase">03 · Escalation Control</span>
+          <h3 class="font-title text-title-lg font-bold text-light-on-primary">Zero-Surprise SLA Alerts</h3>
+          <p class="text-body-md text-light-on-primary-container">Automated threshold alerts and same-shift coaching whenever queue complexity spikes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Outcome & Leadership Split -->
+  <section class="py-14 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-center">
+    <div class="lg:col-span-6">
+      <img src="/homepage/photo-3.webp" alt="Fintech Payment Operations Team" class="card-3d rounded-3xl w-full h-80 object-cover border border-light-outline-variant">
+    </div>
+    <div class="lg:col-span-6 space-y-5">
+      <span class="font-mono text-label-sm uppercase text-light-secondary">Verified Client Outcome · Karan Nagar HQ</span>
+      <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">
+        3.2× faster merchant KYC onboarding in 21 days
+      </h2>
+      <p class="text-body-lg text-light-on-surface-variant">
+        Led by Founder &amp; Director Ahmad Hassan, our 18-seat Srinagar verification pod reduced client onboarding backlogs from 6 days to under 4 hours.
+      </p>
+      <div class="flex flex-wrap gap-4 pt-2">
+        <a href="/projects" class="rounded-full bg-light-primary text-light-on-primary px-6 py-3 text-label-lg font-bold">Explore Projects</a>
+        <a href="/about" class="rounded-full border border-light-outline-variant px-6 py-3 text-label-lg font-bold text-light-primary">About Ahmad Hassan</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Capacity Estimator & Leadership Card -->
+  <section class="py-14 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 items-stretch">
+    <div class="lg:col-span-7 card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-8 flex flex-col justify-between space-y-6">
+      <div class="space-y-2">
+        <span class="font-mono text-label-sm uppercase text-light-secondary block">Pod Capacity Estimator</span>
+        <h2 class="font-headline text-headline-md text-light-primary">Scale Seats Without Overhead</h2>
+        <div class="flex flex-wrap gap-2.5 pt-2">
+          <button type="button" data-seats="10" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-primary text-light-on-primary">10 Seats</button>
+          <button type="button" data-seats="25" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">25 Seats</button>
+          <button type="button" data-seats="50" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">50 Seats</button>
+        </div>
+      </div>
+      <div class="grid grid-cols-3 gap-4">
+        <div class="rounded-2xl bg-light-surface border border-light-outline-variant p-4">
+          <div id="v6-cap-hrs" class="font-mono text-mono-metric-mobile text-light-secondary tabular-nums">1,760</div>
+          <div class="font-mono text-label-sm uppercase text-light-on-surface-variant">Monthly Hrs</div>
+        </div>
+        <div class="rounded-2xl bg-light-surface border border-light-outline-variant p-4">
+          <div id="v6-cap-qa" class="font-mono text-mono-metric-mobile text-light-primary tabular-nums">440</div>
+          <div class="font-mono text-label-sm uppercase text-light-on-surface-variant">QA Audits</div>
+        </div>
+        <div class="rounded-2xl bg-light-surface border border-light-outline-variant p-4">
+          <div id="v6-cap-lead" class="font-mono text-mono-metric-mobile text-light-primary tabular-nums">1 Lead</div>
+          <div class="font-mono text-label-sm uppercase text-light-on-surface-variant">Floor Lead</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-5 card-3d-dark rounded-3xl bg-light-primary text-light-on-primary p-8 flex flex-col justify-between space-y-5">
+      <div class="flex items-center gap-4">
+        <img src="/homepage/photo-4.webp" alt="Ahmad Hassan" class="w-16 h-16 rounded-2xl object-cover border border-light-secondary-container/60">
+        <div>
+          <span class="font-mono text-label-sm uppercase text-light-secondary-container block">Founder &amp; Director</span>
+          <h3 class="font-title text-title-lg font-bold text-light-on-primary">Ahmad Hassan</h3>
+          <span class="text-body-md text-light-on-primary-container">Karan Nagar, Srinagar 190001</span>
+        </div>
+      </div>
+      <p class="text-body-lg text-light-on-primary-container">“We build dedicated, auditable operations pods that perform like your own internal floor—from day fourteen.”</p>
+      <a href="/quote" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-6 py-3 text-label-lg font-bold text-center hover:opacity-95">
+        Get a Quote →
+      </a>
+    </div>
+  </section>
+
+  <!-- Industry Trust & Benchmark Strip -->
+  <section class="bg-light-surface-container-low border-y border-light-outline-variant py-12 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+      <div class="space-y-1 max-w-sm">
+        <span class="font-mono text-label-sm uppercase text-light-secondary block">Cross-Sector Reliability</span>
+        <h2 class="font-title text-title-lg font-bold text-light-primary">Built for regulated, high-volume teams</h2>
+      </div>
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 flex-1">
+        <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-4 text-center">
+          <div class="font-mono text-title-lg font-bold text-light-primary">FinTech</div>
+          <div class="font-mono text-label-sm text-light-on-surface-variant">Merchant Onboarding</div>
+        </div>
+        <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-4 text-center">
+          <div class="font-mono text-title-lg font-bold text-light-primary">BPO</div>
+          <div class="font-mono text-label-sm text-light-on-surface-variant">Multilingual Telecalling</div>
+        </div>
+        <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-4 text-center">
+          <div class="font-mono text-title-lg font-bold text-light-primary">Banking</div>
+          <div class="font-mono text-label-sm text-light-on-surface-variant">Accounts, Cards &amp; Loans</div>
+        </div>
+        <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-4 text-center">
+          <div class="font-mono text-title-lg font-bold text-light-primary">Government</div>
+          <div class="font-mono text-label-sm text-light-on-surface-variant">Civic Outreach &amp; MSME</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparison Matrix: Legacy BPO vs. A&H Dedicated Pods -->
+  <section class="py-16 px-6 max-w-7xl mx-auto space-y-10">
+    <div class="text-center max-w-2xl mx-auto space-y-3">
+      <span class="font-mono text-label-sm uppercase text-light-secondary block">Why Enterprises Switch</span>
+      <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Dedicated Pods vs. Legacy Outsourcing</h2>
+    </div>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-8 space-y-5">
+        <span class="font-mono text-label-sm uppercase text-light-on-surface-variant block">Legacy BPO Vendors</span>
+        <h3 class="font-headline text-headline-md text-light-primary">Shared Pools &amp; Slow Ramps</h3>
+        <ul class="space-y-3 text-body-md text-light-on-surface-variant">
+          <li>• 45–60 day hiring &amp; onboarding cycles</li>
+          <li>• High agent churn (35%+ annual attrition)</li>
+          <li>• Generic weekly summary spreadsheets</li>
+          <li>• Shared multi-client seating without isolation</li>
+        </ul>
+      </div>
+      <div class="card-3d-dark rounded-3xl bg-light-primary text-light-on-primary p-8 space-y-5">
+        <span class="font-mono text-label-sm uppercase text-light-secondary-container block">A&amp;H Dedicated Pods</span>
+        <h3 class="font-headline text-headline-md text-light-on-primary">14-Day Mobilization &amp; Live QA</h3>
+        <ul class="space-y-3 text-body-md text-light-on-primary-container">
+          <li>✓ 14-day launch from signed SOP to live floor</li>
+          <li>✓ 94% annual associate retention in Srinagar</li>
+          <li>✓ Daily telemetry &amp; dual-scored call/KYC audits</li>
+          <li>✓ Clean-room role-based CRM &amp; NDA governance</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Srinagar HQ & Clean-Room Security Showcase -->
+  <section class="bg-light-surface-container-low border-y border-light-outline-variant py-16 px-6">
+    <div class="max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6 space-y-5">
+        <span class="font-mono text-label-sm uppercase text-light-secondary block">Infrastructure &amp; Security</span>
+        <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Clean-Room Operations in Karan Nagar, Srinagar</h2>
+        <p class="text-body-lg text-light-on-surface-variant">Our on-site associates work from our monitored Srinagar operations hub with zero-trust CRM access, encrypted audit logs, and dedicated floor supervisors.</p>
+        <div class="grid sm:grid-cols-3 gap-4 pt-2">
+          <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-4">
+            <span class="font-mono text-label-sm text-light-secondary block">ACCESS</span>
+            <span class="font-title text-title-md font-bold text-light-primary">Role-Based</span>
+          </div>
+          <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-4">
+            <span class="font-mono text-label-sm text-light-secondary block">CONTRACTS</span>
+            <span class="font-title text-title-md font-bold text-light-primary">NDA-Bound</span>
+          </div>
+          <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-4">
+            <span class="font-mono text-label-sm text-light-secondary block">TELEMETRY</span>
+            <span class="font-title text-title-md font-bold text-light-primary">Daily Audits</span>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-6 grid sm:grid-cols-2 gap-5">
+        <img src="/homepage/photo-5.webp" alt="Srinagar Headquarters" class="card-3d rounded-3xl w-full h-64 object-cover border border-light-outline-variant">
+        <img src="/homepage/photo-6.webp" alt="Telecom Care Operations Floor" class="card-3d rounded-3xl w-full h-64 object-cover border border-light-outline-variant">
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Onboarding Readiness Checklist -->
+  <section class="py-16 px-6 max-w-7xl mx-auto space-y-8">
+    <div class="text-center max-w-2xl mx-auto space-y-2">
+      <span class="font-mono text-label-sm uppercase text-light-secondary block">Pre-Launch Readiness</span>
+      <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">All We Need to Start Your 14-Day Clock</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="card-3d rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-6 space-y-2">
+        <span class="font-mono text-label-sm text-light-secondary font-bold">01 · SOP DRAFT</span>
+        <h3 class="font-title text-title-md font-bold text-light-primary">Workflow &amp; Scripts</h3>
+        <p class="text-body-md text-light-on-surface-variant">Existing call scripts, KYC rules, or escalation notes.</p>
+      </div>
+      <div class="card-3d rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-6 space-y-2">
+        <span class="font-mono text-label-sm text-light-secondary font-bold">02 · SEAT TIER</span>
+        <h3 class="font-title text-title-md font-bold text-light-primary">Headcount &amp; Shift</h3>
+        <p class="text-body-md text-light-on-surface-variant">10, 25, or 50+ seats with IST/UK/US coverage.</p>
+      </div>
+      <div class="card-3d rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-6 space-y-2">
+        <span class="font-mono text-label-sm text-light-secondary font-bold">03 · SANDBOX</span>
+        <h3 class="font-title text-title-md font-bold text-light-primary">Role-Based Access</h3>
+        <p class="text-body-md text-light-on-surface-variant">Staging CRM or portal credentials for calibration.</p>
+      </div>
+      <div class="card-3d rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-6 space-y-2">
+        <span class="font-mono text-label-sm text-light-secondary font-bold">04 · QA RUBRIC</span>
+        <h3 class="font-title text-title-md font-bold text-light-primary">SLA Targets</h3>
+        <p class="text-body-md text-light-on-surface-variant">Signed turnaround and accuracy benchmarks.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Verified Client Endorsements -->
+  <section class="bg-light-surface-container-low border-y border-light-outline-variant py-16 px-6">
+    <div class="max-w-7xl mx-auto space-y-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+        <div>
+          <span class="font-mono text-label-sm uppercase text-light-secondary block">Executive Feedback</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Trusted by Operations &amp; Risk Leaders</h2>
+        </div>
+        <span class="font-mono text-label-sm text-light-on-surface-variant">AUDITED CLIENT DEPLOYMENTS · 2026</span>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="card-3d rounded-3xl bg-light-surface border border-light-outline-variant border-t-4 border-t-light-secondary-container p-7 flex flex-col justify-between space-y-6">
+          <p class="text-body-lg text-light-primary">“Our merchant KYC backlog dropped from 6 days to under 4 hours within three weeks of launching the 18-seat Srinagar pod.”</p>
+          <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <div>
+              <div class="font-title text-title-md font-bold text-light-primary">VP Operations</div>
+              <div class="font-mono text-label-sm text-light-on-surface-variant">Payments Aggregator · Mumbai</div>
+            </div>
+            <span class="rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm px-3 py-1 font-bold">3.2× SLA</span>
+          </div>
+        </div>
+        <div class="card-3d rounded-3xl bg-light-surface border border-light-outline-variant border-t-4 border-t-light-primary p-7 flex flex-col justify-between space-y-6">
+          <p class="text-body-lg text-light-primary">“Unlike metro call centers, A&amp;H’s bilingual retention team kept 94% of the same agents on our queue all quarter.”</p>
+          <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
+            <div>
+              <div class="font-title text-title-md font-bold text-light-primary">Head of Retention</div>
+              <div class="font-mono text-label-sm text-light-on-surface-variant">Enterprise Telecom · NCR</div>
+            </div>
+            <span class="rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm px-3 py-1 font-bold">+34% Lift</span>
+          </div>
+        </div>
+        <div class="card-3d-dark rounded-3xl bg-light-primary text-light-on-primary border border-light-outline-variant p-7 flex flex-col justify-between space-y-6">
+          <p class="text-body-lg text-light-on-primary-container">“Daily 6:00 PM QA clips and zero-trust clean-room access gave our credit compliance team complete audit confidence.”</p>
+          <div class="pt-4 border-t border-light-on-primary/15 flex items-center justify-between gap-3">
+            <div>
+              <div class="font-title text-title-md font-bold text-light-on-primary">Credit Risk Lead</div>
+              <div class="font-mono text-label-sm text-light-on-primary-container">Regulated NBFC · Bengaluru</div>
+            </div>
+            <span class="rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm px-3 py-1 font-bold">99.4% QA</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pod Tier & SLA Governance Matrix -->
+  <section class="py-16 px-6 max-w-7xl mx-auto space-y-8">
+    <div class="text-center max-w-2xl mx-auto space-y-2">
+      <span class="font-mono text-label-sm uppercase text-light-secondary block">Commercial Architecture</span>
+      <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Pod Tiers &amp; Governance Specifications</h2>
+    </div>
+    <div class="card-3d rounded-3xl bg-light-surface border border-light-outline-variant overflow-hidden">
+      <div class="overflow-x-auto">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-light-primary text-light-on-primary font-mono text-label-sm uppercase">
+              <th class="p-5">Specification</th>
+              <th class="p-5">Pilot Pod (10 Seats)</th>
+              <th class="p-5 text-light-secondary-container">Growth Pod (25 Seats)</th>
+              <th class="p-5">Enterprise Floor (50+ Seats)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-light-outline-variant text-body-md">
+            <tr class="bg-light-surface">
+              <td class="p-5 font-bold text-light-primary">Mobilization Window</td>
+              <td class="p-5 text-light-on-surface-variant">14 Calendar Days</td>
+              <td class="p-5 font-semibold text-light-primary">14 Calendar Days</td>
+              <td class="p-5 text-light-on-surface-variant">21 Calendar Days</td>
+            </tr>
+            <tr class="bg-light-surface-container-low">
+              <td class="p-5 font-bold text-light-primary">Floor Supervision</td>
+              <td class="p-5 text-light-on-surface-variant">1 Dedicated Floor Lead</td>
+              <td class="p-5 font-semibold text-light-primary">2 Leads + 1 QA Supervisor</td>
+              <td class="p-5 text-light-on-surface-variant">4 Leads + Dedicated QA Desk</td>
+            </tr>
+            <tr class="bg-light-surface">
+              <td class="p-5 font-bold text-light-primary">QA Audit Cadence</td>
+              <td class="p-5 text-light-on-surface-variant">440 Audits / Month</td>
+              <td class="p-5 font-semibold text-light-primary">1,100 Audits / Month</td>
+              <td class="p-5 text-light-on-surface-variant">2,200+ Dual-Scored Audits</td>
+            </tr>
+            <tr class="bg-light-surface-container-low">
+              <td class="p-5 font-bold text-light-primary">Telemetry &amp; Reporting</td>
+              <td class="p-5 text-light-on-surface-variant">Daily 6:00 PM IST Digest</td>
+              <td class="p-5 font-semibold text-light-primary">Hourly Queue + Daily Digest</td>
+              <td class="p-5 text-light-on-surface-variant">Live API / BI Feed + Weekly QBR</td>
+            </tr>
+            <tr class="bg-light-surface">
+              <td class="p-5 font-bold text-light-primary">Statutory &amp; Security</td>
+              <td class="p-5 text-light-on-surface-variant">PF/ESIC + Role-Based CRM</td>
+              <td class="p-5 font-semibold text-light-primary">PF/ESIC + Clean-Room Bay</td>
+              <td class="p-5 text-light-on-surface-variant">Isolated Biometric Wing + NDA</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Executive FAQ Accordion -->
+  <section class="py-12 px-6 max-w-4xl mx-auto space-y-8">
+    <div class="text-center space-y-2">
+      <span class="font-mono text-label-sm uppercase text-light-secondary block">Procurement &amp; SLA FAQs</span>
+      <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Common Questions from Leadership</h2>
+    </div>
+    <div class="space-y-3" id="v6-faq-list">
+      <div class="card-3d rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-5">
+        <button type="button" class="faq-toggle w-full flex items-center justify-between text-left font-title text-title-md font-bold text-light-primary">
+          <span>How quickly can a dedicated 10-seat pod go live?</span>
+          <span class="faq-icon font-mono text-light-secondary">−</span>
+        </button>
+        <p class="faq-body text-body-md text-light-on-surface-variant mt-3">14 calendar days from SOP sign-off, covering candidate calibration, mock audits, and live CRM integration.</p>
+      </div>
+      <div class="card-3d rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-5">
+        <button type="button" class="faq-toggle w-full flex items-center justify-between text-left font-title text-title-md font-bold text-light-primary">
+          <span>Can your team work inside our existing Salesforce or KYC tools?</span>
+          <span class="faq-icon font-mono text-light-secondary">+</span>
+        </button>
+        <p class="faq-body hidden text-body-md text-light-on-surface-variant mt-3">Yes. Our associates operate directly inside your CRM, ticketing, or proprietary verification portals via role-based access.</p>
+      </div>
+      <div class="card-3d rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-5">
+        <button type="button" class="faq-toggle w-full flex items-center justify-between text-left font-title text-title-md font-bold text-light-primary">
+          <span>How do you handle statutory payroll and compliance?</span>
+          <span class="faq-icon font-mono text-light-secondary">+</span>
+        </button>
+        <p class="faq-body hidden text-body-md text-light-on-surface-variant mt-3">We manage full PF, ESIC, onboarding documentation, and monthly consolidated invoicing under a single vendor MSA.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Full-Width Conversion Banner -->
+  <section class="py-12 px-6 max-w-7xl mx-auto">
+    <div class="card-3d-dark rounded-3xl bg-light-primary text-light-on-primary p-10 lg:p-12 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+      <div class="space-y-2 max-w-2xl">
+        <span class="font-mono text-label-sm uppercase text-light-secondary-container block">Ready in 14 Days</span>
+        <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-primary">Launch Your Pan-India Operations Pod</h2>
+        <p class="text-body-lg text-light-on-primary-container">Get a custom SLA matrix, seat pricing, and candidate voice samples within 24 hours.</p>
+      </div>
+      <a href="/quote" class="shrink-0 rounded-full bg-light-secondary-container text-light-on-secondary-container px-8 py-4 text-label-lg font-bold hover:opacity-95">
+        Get a Quote →
+      </a>
+    </div>
+  </section>
+
+  <!-- Deep Slate Navy Footer -->
+  <footer class="bg-light-primary text-light-on-primary pt-14 pb-10 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-10 pb-10 border-b border-light-on-primary/15">
+      <div class="md:col-span-2 space-y-3">
+        <a href="/" class="flex items-center gap-3">
+          <img src="/homepage/photo-0.webp" alt="A and H Monogram" class="w-9 h-9 rounded-full object-cover border border-light-secondary-container/50">
+          <span class="font-display text-title-lg font-bold text-light-on-primary">A &amp; H Solutions</span>
+        </a>
+        <p class="text-body-md text-light-on-primary-container max-w-md">Headquartered in Srinagar, A&amp;H Solutions supports merchant onboarding, BPO, banking, and government projects across India.</p>
+      </div>
+      <div class="space-y-2 text-body-md">
+        <span class="font-mono text-label-sm uppercase text-light-secondary-container block mb-2">Company</span>
+        <a href="/services" class="block text-light-on-primary-container hover:text-light-on-primary">Services</a>
+        <a href="/projects" class="block text-light-on-primary-container hover:text-light-on-primary">Projects</a>
+        <a href="/about" class="block text-light-on-primary-container hover:text-light-on-primary">About</a>
+        <a href="/careers" class="block text-light-on-primary-container hover:text-light-on-primary">Careers</a>
+      </div>
+      <div class="space-y-2 text-body-md">
+        <span class="font-mono text-label-sm uppercase text-light-secondary-container block mb-2">Connect</span>
+        <a href="/contact" class="block text-light-on-primary-container hover:text-light-on-primary">Contact</a>
+        <a href="/quote" class="block text-light-secondary-container font-bold">Get a Quote →</a>
+        <a href="/legal" class="block text-light-on-primary-container hover:text-light-on-primary">Privacy &amp; Terms</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-label-sm text-light-on-primary-container">
+      <span>© 2026 A and H Solutions · Karan Nagar, Srinagar 190001</span>
+      <span>hello@aandhsolutions.in</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('close-banner')?.addEventListener('click', () => document.getElementById('top-banner')?.classList.add('hidden'));
+    document.getElementById('v6-menu-btn')?.addEventListener('click', () => document.getElementById('v6-mobile-menu')?.classList.toggle('hidden'));
+    const dashData = {
+      fintech: { title: 'Fintech Merchant KYC Pod', m1: '3.2×', m2: '99.4%', m3: '14d' },
+      voice: { title: 'Telecalling & Reactivation Desk', m1: '+34%', m2: '98.4%', m3: '14d' },
+      bfsi: { title: 'Banking & BFSI Clean-Room', m1: '-42%', m2: '100%', m3: '21d' }
+    };
+    document.querySelectorAll('.dash-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const d = dashData[btn.dataset.tab];
+        document.getElementById('dash-title').textContent = d.title;
+        document.getElementById('dash-m1').textContent = d.m1;
+        document.getElementById('dash-m2').textContent = d.m2;
+        document.getElementById('dash-m3').textContent = d.m3;
+        document.querySelectorAll('.dash-tab').forEach((b) => {
+          b.className = b === btn
+            ? 'dash-tab rounded-full px-3 py-1 text-label-sm font-bold bg-light-primary text-light-on-primary'
+            : 'dash-tab rounded-full px-3 py-1 text-label-sm font-bold bg-light-surface-container text-light-on-surface-variant';
+        });
+      });
+    });
+    const stages = [
+      { badge: 'STAGE 01 · DAYS 01–03', title: 'Discovery & SOP Blueprint', kpi: '72h Sign-off', desc: 'We audit your call scripts, KYC rejection codes, and escalation trees—compiling a versioned SOP playbook signed off by your operations lead.', deliv: 'Signed SLA & Matrix', owner: 'Ahmad Hassan · Founder' },
+      { badge: 'STAGE 02 · DAYS 04–08', title: 'Talent Sourcing & Screening', kpi: 'Top 8% Selected', desc: 'Candidates undergo voice clarity, domain compliance, and rapid-triage simulations in our Karan Nagar assessment lab before final roster lock.', deliv: 'Vetted Pod Roster', owner: 'Talent Assessment Desk' },
+      { badge: 'STAGE 03 · DAYS 09–11', title: 'Calibration & Mock Audits', kpi: '98.4% QA Gate', desc: 'Shadow-floor drills run against real edge cases with dual-scoring between your QA lead and our floor supervisors.', deliv: 'QA Rubric Sign-off', owner: 'Floor QA Lead' },
+      { badge: 'STAGE 04 · DAYS 12–14', title: 'Live Floor & Telemetry', kpi: 'Day-14 Go-Live', desc: 'Full production launch with hourly SLA dashboards, call-recording audits, and daily executive digest reporting.', deliv: 'Live SLA Dashboard', owner: 'Dedicated Pod Lead' }
+    ];
+    document.querySelectorAll('.v6-st-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.st);
+        const s = stages[idx];
+        document.getElementById('v6-st-badge').textContent = s.badge;
+        document.getElementById('v6-st-title').textContent = s.title;
+        document.getElementById('v6-st-kpi').textContent = s.kpi;
+        document.getElementById('v6-st-desc').textContent = s.desc;
+        document.getElementById('v6-st-deliv').textContent = s.deliv;
+        document.getElementById('v6-st-owner').textContent = s.owner;
+        document.querySelectorAll('.v6-st-btn').forEach((b, i) => {
+          const spans = b.querySelectorAll('span');
+          if (i === idx) {
+            b.className = 'v6-st-btn w-full text-left rounded-2xl p-4 bg-light-primary text-light-on-primary font-bold flex items-center justify-between';
+            if (spans[1]) spans[1].className = 'font-mono text-label-sm text-light-secondary-container';
+          } else {
+            b.className = 'v6-st-btn w-full text-left rounded-2xl p-4 bg-light-surface-container-low border border-light-outline-variant text-light-primary font-bold flex items-center justify-between';
+            if (spans[1]) spans[1].className = 'font-mono text-label-sm text-light-secondary';
+          }
+        });
+      });
+    });
+    const capMap = {
+      10: { hrs: '1,760', qa: '440', lead: '1 Lead' },
+      25: { hrs: '4,400', qa: '1,100', lead: '2 Leads' },
+      50: { hrs: '8,800', qa: '2,200', lead: '4 Leads' }
+    };
+    document.querySelectorAll('.v6-cap-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const c = capMap[btn.dataset.seats];
+        document.getElementById('v6-cap-hrs').textContent = c.hrs;
+        document.getElementById('v6-cap-qa').textContent = c.qa;
+        document.getElementById('v6-cap-lead').textContent = c.lead;
+        document.querySelectorAll('.v6-cap-btn').forEach((b) => {
+          b.className = b === btn
+            ? 'v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-primary text-light-on-primary'
+            : 'v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary';
+        });
+      });
+    });
+    document.querySelectorAll('.faq-toggle').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const body = btn.nextElementSibling;
+        const icon = btn.querySelector('.faq-icon');
+        const isHidden = body.classList.toggle('hidden');
+        if (icon) icon.textContent = isHidden ? '+' : '−';
+      });
+    });
+  </script>
+
+
+</body></html>

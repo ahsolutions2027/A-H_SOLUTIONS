@@ -1,0 +1,8 @@
+{
+  "name": "@ah/adapters",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@ah/domain": "workspace:*"
+  }
+}

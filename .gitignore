@@ -1,0 +1,16 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+.turbo/
+.open-next/
+.wrangler/
+.firebase/
+.secret.local
+.dev.vars*
+*.log
+test-results/
+
+.DS_Store
+ah-solutions.zip

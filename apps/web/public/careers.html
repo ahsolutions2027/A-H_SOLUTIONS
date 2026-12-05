@@ -1,0 +1,305 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A&amp;H Solutions — Careers</title>
+  <meta name="description" content="Explore current openings at the Srinagar hub and email the hiring desk about a listed role.">
+  <link rel="stylesheet" href="/homepage/home.css">
+  <style>
+    body { background-color: #FFFFFF; color: #0E2235; overflow-x: hidden; }
+    .bg-arch-grid {
+      background-image:
+        linear-gradient(to right, rgba(226, 232, 240, 0.55) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(226, 232, 240, 0.55) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+    .card-3d {
+      box-shadow: 0 2px 4px rgba(14, 34, 53, 0.04), 0 12px 24px -6px rgba(14, 34, 53, 0.08), 0 24px 48px -12px rgba(14, 34, 53, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+      transform: perspective(1000px) translateY(0) rotateX(0deg);
+      transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+    }
+    .card-3d:hover {
+      transform: perspective(1000px) translateY(-5px) rotateX(1.5deg);
+      box-shadow: 0 6px 12px rgba(14, 34, 53, 0.06), 0 20px 38px -8px rgba(14, 34, 53, 0.14), 0 32px 64px -16px rgba(14, 34, 53, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+    }
+    .card-3d-dark {
+      box-shadow: 0 14px 32px -8px rgba(14, 34, 53, 0.38), 0 28px 56px -14px rgba(14, 34, 53, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      transform: perspective(1000px) translateY(0) rotateX(0deg);
+      transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+    }
+    .card-3d-dark:hover {
+      transform: perspective(1000px) translateY(-5px) rotateX(1.5deg);
+      box-shadow: 0 20px 42px -8px rgba(14, 34, 53, 0.45), 0 36px 72px -14px rgba(14, 34, 53, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+  </style>
+<script src="/homepage/motion.js" defer></script></head>
+<body class="font-body text-body-md text-light-on-surface antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Top Announcement Bar -->
+  <div id="top-banner" class="bg-light-primary text-light-on-primary px-6 py-2.5 text-label-lg relative">
+    <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 text-center pr-8">
+      <span class="font-mono text-label-sm font-bold text-light-secondary-container uppercase">NEW:</span>
+      <span>Field teams, telecalling desks, and hub operations across India.</span>
+      <a href="/contact" class="underline font-semibold hover:text-light-secondary-container transition-colors">Book a live walkthrough.</a>
+    </div>
+    <button id="close-banner" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-light-on-primary/10 text-light-on-primary text-label-sm flex items-center justify-center hover:bg-light-on-primary/20" aria-label="Dismiss">×</button>
+  </div>
+
+  <!-- Segmented Pure White Navigation -->
+  <header class="lg:sticky lg:top-0 z-50 bg-light-surface border-b border-light-outline-variant" style="font-family: &#39;PT Sans&#39;, sans-serif;">
+    <div class="max-w-7xl mx-auto px-6 h-18 flex items-center justify-between gap-6">
+      <a href="/" title="Home — A and H Solutions" class="flex items-center gap-3 py-3 shrink-0">
+        <img src="/homepage/photo-0.webp" alt="A and H Solutions Home" class="w-9 h-9 rounded-full object-cover border border-light-outline-variant">
+        <span class="text-title-lg font-bold text-light-primary tracking-tight">A&amp;H Solutions</span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-label-lg font-bold text-light-on-surface">
+        <a href="/services" class="hover:text-light-secondary transition-colors">Services</a>
+        <a href="/projects" class="hover:text-light-secondary transition-colors">Projects</a>
+        <a href="/about" class="hover:text-light-secondary transition-colors">About</a>
+        <a href="/careers" class="text-light-secondary">Careers</a>
+        <a href="/contact" class="hover:text-light-secondary transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="/contact" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-5 sm:px-6 py-2.5 sm:py-3 text-label-lg font-bold hover:opacity-95 shrink-0">
+          Get a Quote
+        </a>
+        <button id="v6-menu-btn" type="button" class="lg:hidden rounded-full border border-light-outline-variant p-2.5 text-light-primary" aria-label="Toggle Menu">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+        </button>
+      </div>
+    </div>
+    <div id="v6-mobile-menu" class="hidden lg:hidden bg-light-surface border-t border-light-outline-variant px-6 py-4 space-y-3">
+      <a href="/services" class="block font-semibold text-light-primary">Services</a>
+      <a href="/projects" class="block font-semibold text-light-primary">Projects</a>
+      <a href="/about" class="block font-semibold text-light-primary">About</a>
+      <a href="/careers" class="block font-semibold text-light-secondary">Careers</a>
+      <a href="/contact" class="block font-semibold text-light-primary">Contact</a>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero -->
+    <section class="relative py-16 px-6 bg-light-surface border-b border-light-outline-variant overflow-hidden">
+      <div class="absolute inset-0 bg-arch-grid pointer-events-none opacity-60"></div>
+      <div class="max-w-4xl mx-auto text-center space-y-5 relative z-10">
+        <span class="font-mono text-label-sm uppercase tracking-widest text-light-secondary block">KARAN NAGAR HUB · HIRING</span>
+        <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-primary text-balance">
+          Build Your Career on <span class="text-light-secondary">a High-Trust Floor</span>
+        </h1>
+        <p data-design-text-token="body-lg" class="text-body-lg text-light-on-surface-variant max-w-2xl mx-auto text-balance">
+          Join Srinagar’s premier enterprise operations hub with full PF/ESIC benefits, structured coaching, and clear promotion pathways to Floor Lead.
+        </p>
+        <div class="grid sm:grid-cols-3 gap-4 pt-4 text-left">
+          <div class="card-3d rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-4">
+            <span class="font-mono text-label-sm text-light-secondary block">BENEFITS</span>
+            <span class="font-title text-title-md font-bold text-light-primary">PF &amp; ESIC Covered</span>
+          </div>
+          <div class="card-3d rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-4">
+            <span class="font-mono text-label-sm text-light-secondary block">GROWTH</span>
+            <span class="font-title text-title-md font-bold text-light-primary">90-Day QA Track</span>
+          </div>
+          <div class="card-3d rounded-2xl bg-light-surface-container-low border border-light-outline-variant p-4">
+            <span class="font-mono text-label-sm text-light-secondary block">LOCATION</span>
+            <span class="font-title text-title-md font-bold text-light-primary">Karan Nagar, 190001</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Roles (3D Cards) -->
+    <section class="py-16 px-6 max-w-5xl mx-auto space-y-8">
+      <div class="flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <span class="font-mono text-label-sm uppercase text-light-secondary block">Open Positions</span>
+          <h2 class="font-headline text-headline-md text-light-primary">Current Srinagar Roles</h2>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-rfilter="all" class="role-filter rounded-full px-4 py-1.5 text-label-lg font-bold bg-light-primary text-light-on-primary">All Roles</button>
+          <button type="button" data-rfilter="ops" class="role-filter rounded-full px-4 py-1.5 text-label-lg font-bold bg-light-surface-container-low border border-light-outline-variant text-light-primary">Operations</button>
+          <button type="button" data-rfilter="qa" class="role-filter rounded-full px-4 py-1.5 text-label-lg font-bold bg-light-surface-container-low border border-light-outline-variant text-light-primary">Quality &amp; Training</button>
+        </div>
+      </div>
+
+      <div class="space-y-4">
+        <div data-rcat="ops" class="role-card card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <span class="font-mono text-label-sm uppercase text-light-secondary">OPERATIONS · FULL-TIME</span>
+            <h3 class="font-title text-title-lg font-bold text-light-primary">Fintech KYC Verification Specialist</h3>
+            <p class="text-body-md text-light-on-surface-variant">Karan Nagar, Srinagar · Day Shift · Merchant onboarding &amp; document compliance</p>
+          </div>
+          <a href="mailto:careers@aandhsolutions.in?subject=Application%20for%20Fintech%20KYC%20Verification%20Specialist" class="shrink-0 rounded-full bg-light-secondary-container text-light-on-secondary-container px-6 py-3 text-label-lg font-bold hover:opacity-95 text-center">Apply by Email →</a>
+        </div>
+
+        <div data-rcat="ops" class="role-card card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <span class="font-mono text-label-sm uppercase text-light-secondary">VOICE OPS · FULL-TIME</span>
+            <h3 class="font-title text-title-lg font-bold text-light-primary">Bilingual Customer &amp; Retention Executive</h3>
+            <p class="text-body-md text-light-on-surface-variant">Karan Nagar, Srinagar · Day Shift · English &amp; Hindi outbound care</p>
+          </div>
+          <a href="mailto:careers@aandhsolutions.in?subject=Application%20for%20Bilingual%20Customer%20%26%20Retention%20Executive" class="shrink-0 rounded-full bg-light-secondary-container text-light-on-secondary-container px-6 py-3 text-label-lg font-bold hover:opacity-95 text-center">Apply by Email →</a>
+        </div>
+
+        <div data-rcat="qa" class="role-card card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <span class="font-mono text-label-sm uppercase text-light-secondary">QUALITY · LEADERSHIP</span>
+            <h3 class="font-title text-title-lg font-bold text-light-primary">Floor QA Lead &amp; Calibration Trainer</h3>
+            <p class="text-body-md text-light-on-surface-variant">Karan Nagar, Srinagar · 3+ yrs BPO/Fintech QA · Dual-scoring &amp; SLA coaching</p>
+          </div>
+          <a href="mailto:careers@aandhsolutions.in?subject=Application%20for%20Floor%20QA%20Lead%20%26%20Calibration%20Trainer" class="shrink-0 rounded-full bg-light-secondary-container text-light-on-secondary-container px-6 py-3 text-label-lg font-bold hover:opacity-95 text-center">Apply by Email →</a>
+        </div>
+
+        <div data-rcat="ops" class="role-card card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="space-y-1">
+            <span class="font-mono text-label-sm uppercase text-light-secondary">BFSI · FULL-TIME</span>
+            <h3 class="font-title text-title-lg font-bold text-light-primary">Loan Pre-Screening Analyst</h3>
+            <p class="text-body-md text-light-on-surface-variant">Karan Nagar, Srinagar · Clean-Room Floor · NBFC underwriting support</p>
+          </div>
+          <a href="mailto:careers@aandhsolutions.in?subject=Application%20for%20Loan%20Pre-Screening%20Analyst" class="shrink-0 rounded-full bg-light-secondary-container text-light-on-secondary-container px-6 py-3 text-label-lg font-bold hover:opacity-95 text-center">Apply by Email →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Stage Hiring & Calibration Process -->
+    <section class="bg-light-surface-container-low border-y border-light-outline-variant py-16 px-6">
+      <div class="max-w-7xl mx-auto space-y-10">
+        <div class="text-center max-w-2xl mx-auto space-y-2">
+          <span class="font-mono text-label-sm uppercase text-light-secondary block">Hiring Process</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">From Application to Floor in 7 Days</h2>
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="card-3d rounded-3xl bg-light-surface border border-light-outline-variant p-7 space-y-2">
+            <span class="font-mono text-label-sm text-light-secondary uppercase">Stage 01 · Day 1</span>
+            <h3 class="font-title text-title-lg font-bold text-light-primary">Voice &amp; Aptitude Screen</h3>
+            <p class="text-body-md text-light-on-surface-variant">15-minute clarity, typing accuracy, and scenario-triage assessment at our Karan Nagar hub.</p>
+          </div>
+          <div class="card-3d rounded-3xl bg-light-surface border border-light-outline-variant p-7 space-y-2">
+            <span class="font-mono text-label-sm text-light-secondary uppercase">Stage 02 · Days 2–4</span>
+            <h3 class="font-title text-title-lg font-bold text-light-primary">Paid 3-Day Calibration</h3>
+            <p class="text-body-md text-light-on-surface-variant">Hands-on SOP training and mock-queue drills led by our Floor QA Supervisors.</p>
+          </div>
+          <div class="card-3d-dark rounded-3xl bg-light-primary text-light-on-primary p-7 space-y-2">
+            <span class="font-mono text-label-sm text-light-secondary-container uppercase">Stage 03 · Day 7</span>
+            <h3 class="font-title text-title-lg font-bold text-light-on-primary">Live Pod Placement</h3>
+            <p class="text-body-md text-light-on-primary-container">Full-time onboarding with PF/ESIC enrollment, NDA sign-off, and dedicated pod assignment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Employee Perks & Growth Strip -->
+    <section class="py-16 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-6">
+        <img src="/homepage/photo-6.webp" alt="A and H Solutions Srinagar Team" class="card-3d rounded-3xl w-full h-72 object-cover border border-light-outline-variant">
+      </div>
+      <div class="lg:col-span-6 space-y-4">
+        <span class="font-mono text-label-sm uppercase text-light-secondary block">Why Associates Stay</span>
+        <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Day-Shift Stability &amp; Merit Promotions</h2>
+        <p class="text-body-lg text-light-on-surface-variant">94% of our team stays year-over-year thanks to predictable day shifts, on-time statutory payroll, and internal promotions into QA and Floor Lead roles.</p>
+        <div class="pt-2">
+          <a href="mailto:careers@aandhsolutions.in?subject=Resume" class="inline-block rounded-full bg-light-primary text-light-on-primary px-7 py-3.5 text-label-lg font-bold">Email Your Resume →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compensation & Promotion Ladder -->
+    <section class="bg-light-surface-container-low border-y border-light-outline-variant py-16 px-6">
+      <div class="max-w-7xl mx-auto space-y-10">
+        <div class="text-center max-w-2xl mx-auto space-y-2">
+          <span class="font-mono text-label-sm uppercase text-light-secondary block">Career Progression</span>
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Transparent Growth from Day 1 to Floor Lead</h2>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant border-t-4 border-t-light-primary p-6 space-y-2">
+            <span class="font-mono text-label-sm text-light-secondary font-bold">MONTHS 01–03</span>
+            <h3 class="font-title text-title-md font-bold text-light-primary">Operations Associate</h3>
+            <p class="text-body-md text-light-on-surface-variant">Paid calibration, full PF/ESIC enrollment, and day-shift pod onboarding.</p>
+          </div>
+          <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant border-t-4 border-t-light-secondary-container p-6 space-y-2">
+            <span class="font-mono text-label-sm text-light-secondary font-bold">MONTHS 04–06</span>
+            <h3 class="font-title text-title-md font-bold text-light-primary">Senior Specialist</h3>
+            <p class="text-body-md text-light-on-surface-variant">Merit-based SLA incentives and complex exception-handling authority.</p>
+          </div>
+          <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant border-t-4 border-t-light-primary p-6 space-y-2">
+            <span class="font-mono text-label-sm text-light-secondary font-bold">MONTHS 07–12</span>
+            <h3 class="font-title text-title-md font-bold text-light-primary">Floor QA Supervisor</h3>
+            <p class="text-body-md text-light-on-surface-variant">Lead dual-scored audits and coach new cohort waves in Karan Nagar.</p>
+          </div>
+          <div class="card-3d-dark rounded-2xl bg-light-primary text-light-on-primary p-6 space-y-2">
+            <span class="font-mono text-label-sm text-light-secondary-container font-bold">YEAR 1+</span>
+            <h3 class="font-title text-title-md font-bold text-light-on-primary">Dedicated Pod Manager</h3>
+            <p class="text-body-md text-light-on-primary-container">Own client SLA digests, shift rosters, and multi-pod expansion.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Associate Voices -->
+    <section class="py-16 px-6 max-w-7xl mx-auto space-y-8">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="font-mono text-label-sm uppercase text-light-secondary block">Karan Nagar Floor</span>
+        <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Voices from Our Srinagar Team</h2>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-7 space-y-4">
+          <p class="text-body-lg text-light-primary">“I joined as a KYC Verification Specialist and moved into Floor QA within four months. Having predictable day shifts in Srinagar makes a huge difference.”</p>
+          <div class="font-mono text-label-sm text-light-secondary uppercase">Floor QA Lead · Fintech Verification Pod</div>
+        </div>
+        <div class="card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-7 space-y-4">
+          <p class="text-body-lg text-light-primary">“Every rubric is crystal clear—we know our daily targets, get immediate coaching, and never have to guess where we stand.”</p>
+          <div class="font-mono text-label-sm text-light-secondary uppercase">Senior Retention Executive · Telecom Care Pod</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Deep Slate Navy Footer -->
+  <footer class="bg-light-primary text-light-on-primary pt-14 pb-10 px-6">
+    <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-10 pb-10 border-b border-light-on-primary/15">
+      <div class="md:col-span-2 space-y-3">
+        <a href="/" class="flex items-center gap-3">
+          <img src="/homepage/photo-0.webp" alt="A and H Monogram" class="w-9 h-9 rounded-full object-cover border border-light-secondary-container/50">
+          <span class="font-display text-title-lg font-bold text-light-on-primary">A &amp; H Solutions</span>
+        </a>
+        <p class="text-body-md text-light-on-primary-container max-w-md">Headquartered in Srinagar, A&amp;H Solutions supports merchant onboarding, BPO, banking, and government projects across India.</p>
+      </div>
+      <div class="space-y-2 text-body-md">
+        <span class="font-mono text-label-sm uppercase text-light-secondary-container block mb-2">Company</span>
+        <a href="/services" class="block text-light-on-primary-container hover:text-light-on-primary">Services</a>
+        <a href="/projects" class="block text-light-on-primary-container hover:text-light-on-primary">Projects</a>
+        <a href="/about" class="block text-light-on-primary-container hover:text-light-on-primary">About</a>
+        <a href="/careers" class="block text-light-on-primary-container hover:text-light-on-primary">Careers</a>
+      </div>
+      <div class="space-y-2 text-body-md">
+        <span class="font-mono text-label-sm uppercase text-light-secondary-container block mb-2">Connect</span>
+        <a href="/contact" class="block text-light-on-primary-container hover:text-light-on-primary">Contact</a>
+        <a href="/contact" class="block text-light-secondary-container font-bold">Get a Quote →</a>
+        <a href="/legal" class="block text-light-on-primary-container hover:text-light-on-primary">Privacy &amp; Terms</a>
+      </div>
+    </div>
+    <div class="max-w-7xl mx-auto pt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-label-sm text-light-on-primary-container">
+      <span>© 2026 A and H Solutions · Karan Nagar, Srinagar 190001</span>
+      <span>hello@aandhsolutions.in</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('close-banner')?.addEventListener('click', () => document.getElementById('top-banner')?.classList.add('hidden'));
+    document.getElementById('v6-menu-btn')?.addEventListener('click', () => document.getElementById('v6-mobile-menu')?.classList.toggle('hidden'));
+    document.querySelectorAll('.role-filter').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const f = btn.dataset.rfilter;
+        document.querySelectorAll('.role-filter').forEach((b) => {
+          b.className = b === btn
+            ? 'role-filter rounded-full px-4 py-1.5 text-label-lg font-bold bg-light-primary text-light-on-primary'
+            : 'role-filter rounded-full px-4 py-1.5 text-label-lg font-bold bg-light-surface-container-low border border-light-outline-variant text-light-primary';
+        });
+        document.querySelectorAll('.role-card').forEach((card) => {
+          card.classList.toggle('hidden', f !== 'all' && card.dataset.rcat !== f);
+        });
+      });
+    });
+  </script>
+
+
+</body></html>

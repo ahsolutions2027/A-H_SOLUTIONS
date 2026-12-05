@@ -1,0 +1,7 @@
+.panel{border:1px solid #dce3e9;border-radius:1rem 1rem 0 0;overflow:hidden;text-align:left;background:white;box-shadow:0 12px 28px #0e223512}
+.title{display:flex;align-items:center;justify-content:space-between;background:var(--ink);color:white;padding:.75rem 1.25rem}
+.title span{font:.68rem 'Spline Sans Mono',monospace;color:#d3e3f5}
+.sheet{padding:1rem 1.25rem 1.3rem}.tabs{display:flex;gap:.4rem;border-bottom:1px solid var(--line);padding-bottom:.75rem}
+.tabs button{border:1px solid var(--line);border-radius:2rem;font:600 .8rem inherit;font-family:inherit;background:white;padding:.45rem .8rem;cursor:pointer;color:var(--ink)}
+.tabs button[data-state=active]{border-color:var(--ink);background:var(--ink);color:white}
+.content h2{font-size:1.1rem;letter-spacing:0;margin:.9rem 0 .3rem}.content p{font-size:.84rem;margin:.25rem 0 .65rem}.content a{font-size:.85rem;font-weight:700}

@@ -1,0 +1,38 @@
+{
+  "ink": {
+    "value": "oklch(24% .047 249)"
+  },
+  "slate": {
+    "value": "oklch(33% .05 244)"
+  },
+  "paper": {
+    "value": "oklch(98.5% .007 85)"
+  },
+  "mist": {
+    "value": "oklch(95% .009 85)"
+  },
+  "line": {
+    "value": "oklch(83% .01 78)"
+  },
+  "coral": {
+    "value": "oklch(49% .165 36)"
+  },
+  "gold": {
+    "value": "oklch(76% .15 83)"
+  },
+  "caption": {
+    "value": "oklch(41% .035 244)"
+  },
+  "gutter": {
+    "value": "clamp(1rem,5vw,5rem)"
+  },
+  "section": {
+    "value": "clamp(3rem,7vw,6rem)"
+  },
+  "radius": {
+    "value": "1.45rem"
+  },
+  "pill": {
+    "value": "100rem"
+  }
+}

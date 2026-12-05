@@ -1,0 +1,16 @@
+{
+  "name": "ah-platform",
+  "private": true,
+  "packageManager": "pnpm@10.28.0",
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm claims:check && pnpm --filter web build",
+    "test": "node --test scripts/*.test.mjs",
+    "claims:check": "node scripts/check-claims.mjs",
+    "typecheck": "pnpm --filter web typecheck",
+    "worker:build": "pnpm --filter web cf:build"
+  },
+  "devDependencies": {
+    "turbo": "2.11.13"
+  }
+}

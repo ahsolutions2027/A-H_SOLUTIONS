@@ -1,0 +1,12 @@
+{
+  "name": "@ah/motion",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "gsap": "3.13.0"
+  },
+  "peerDependencies": {
+    "react": "19.1.10",
+    "next": "15.5.29"
+  }
+}
