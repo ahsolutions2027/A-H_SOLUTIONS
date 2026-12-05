@@ -12,6 +12,9 @@ jobs:
         with:
           node-version: 22
       - run: pnpm install --frozen-lockfile
+      - run: pnpm cms:build
+      - name: Generated CMS files are up to date
+        run: git diff --exit-code -- apps/web/cms/generated
       - run: node scripts/boundaries.mjs
       - run: pnpm claims:check
       - run: pnpm test

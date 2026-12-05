@@ -1,0 +1,5730 @@
+[
+ {
+  "key": "home-wfvbb9",
+  "page": "home",
+  "area": "Search & sharing",
+  "kind": "Page title",
+  "text": "A&H Solutions — Home",
+  "long": false
+ },
+ {
+  "key": "home-10oe11r",
+  "page": "home",
+  "area": "Search & sharing",
+  "kind": "Meta description",
+  "text": "Pan-India merchant onboarding, BPO telecalling, banking and government projects delivered by field teams, remote desks and the Srinagar hub.",
+  "long": true
+ },
+ {
+  "key": "global-1wr91ld",
+  "page": "global",
+  "area": "Announcement bar",
+  "kind": "Text",
+  "text": "NEW:",
+  "long": false
+ },
+ {
+  "key": "global-1o25wql",
+  "page": "global",
+  "area": "Announcement bar",
+  "kind": "Text",
+  "text": "Field teams, telecalling desks, and hub operations across India.",
+  "long": false
+ },
+ {
+  "key": "global-177t381",
+  "page": "global",
+  "area": "Announcement bar",
+  "kind": "Link",
+  "text": "Book a live walkthrough.",
+  "long": false
+ },
+ {
+  "key": "global-rnv8lx",
+  "page": "global",
+  "area": "Header & menu",
+  "kind": "Link",
+  "text": "Services",
+  "long": false
+ },
+ {
+  "key": "global-s0roif",
+  "page": "global",
+  "area": "Header & menu",
+  "kind": "Link",
+  "text": "Projects",
+  "long": false
+ },
+ {
+  "key": "global-onrqou",
+  "page": "global",
+  "area": "Header & menu",
+  "kind": "Link",
+  "text": "About",
+  "long": false
+ },
+ {
+  "key": "global-2o6tyw",
+  "page": "global",
+  "area": "Header & menu",
+  "kind": "Link",
+  "text": "Careers",
+  "long": false
+ },
+ {
+  "key": "global-w3fq2r",
+  "page": "global",
+  "area": "Header & menu",
+  "kind": "Link",
+  "text": "Contact",
+  "long": false
+ },
+ {
+  "key": "global-1in3w0",
+  "page": "global",
+  "area": "Header & menu",
+  "kind": "Link",
+  "text": "Get a Quote",
+  "long": false
+ },
+ {
+  "key": "home-t7cjno",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Fintech KYC Pod",
+  "long": false
+ },
+ {
+  "key": "home-z2fgpe",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "PAN-INDIA MANAGED OPERATIONS & ENTERPRISE EXECUTION",
+  "long": false
+ },
+ {
+  "key": "home-1709cvl",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Heading",
+  "text": "Great service",
+  "long": false
+ },
+ {
+  "key": "home-1uaypym",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "is practised,",
+  "long": false
+ },
+ {
+  "key": "home-1o5ombx",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Heading",
+  "text": "not promised.",
+  "long": false
+ },
+ {
+  "key": "home-19md26n",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Paragraph",
+  "text": "Pan-India FinTech merchant onboarding, end-to-end BPO telecalling, Banking & BFSI sales, and Government/Semi-Government execution pods—built for rapid scale across on-ground field teams and Work-from-Home desks.",
+  "long": true
+ },
+ {
+  "key": "home-1irrubq",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "home-te7bit",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Link",
+  "text": "Explore Open Roles",
+  "long": false
+ },
+ {
+  "key": "home-1ulvb7r",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "A&H Command",
+  "long": false
+ },
+ {
+  "key": "home-wjv8p5",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "LIVE SLA",
+  "long": false
+ },
+ {
+  "key": "home-p7sf8i",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Karan Nagar Hub · 190001",
+  "long": false
+ },
+ {
+  "key": "home-1mgv4yk",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Fintech Merchant KYC Pod",
+  "long": false
+ },
+ {
+  "key": "home-v7shp2",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Button",
+  "text": "Fintech",
+  "long": false
+ },
+ {
+  "key": "home-1blytn3",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Button",
+  "text": "Telecalling",
+  "long": false
+ },
+ {
+  "key": "home-1701ldh",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Button",
+  "text": "BFSI",
+  "long": false
+ },
+ {
+  "key": "home-1631f5r",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "THROUGHPUT",
+  "long": false
+ },
+ {
+  "key": "home-etbuxb",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "3.2×",
+  "long": false
+ },
+ {
+  "key": "home-1jnza2m",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "AUDIT QA",
+  "long": false
+ },
+ {
+  "key": "home-yssvig",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "99.4%",
+  "long": false
+ },
+ {
+  "key": "home-nfrm1y",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "LAUNCH",
+  "long": false
+ },
+ {
+  "key": "home-imugt0",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "14d",
+  "long": false
+ },
+ {
+  "key": "home-1dg1uhc",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Telecom Care Pod",
+  "long": false
+ },
+ {
+  "key": "home-18gxk7k",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Text",
+  "text": "Specialized Practices",
+  "long": false
+ },
+ {
+  "key": "home-1jiatgv",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Heading",
+  "text": "Four Core Verticals",
+  "long": false
+ },
+ {
+  "key": "home-5o7r5b",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Link",
+  "text": "Explore All Services →",
+  "long": false
+ },
+ {
+  "key": "home-13jrtfu",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Text",
+  "text": "01 · FinTech",
+  "long": false
+ },
+ {
+  "key": "home-1aq6r9",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Heading",
+  "text": "FinTech & Merchant Onboarding",
+  "long": false
+ },
+ {
+  "key": "home-7qxyd6",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Paragraph",
+  "text": "Pan-India QR & Soundbox deployment, merchant revisits, KYC/KYB verification, and payment ecosystem expansion.",
+  "long": true
+ },
+ {
+  "key": "home-12fxnbh",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Text",
+  "text": "02 · BPO",
+  "long": false
+ },
+ {
+  "key": "home-r3lqbe",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Heading",
+  "text": "BPO & Telecalling Ops",
+  "long": false
+ },
+ {
+  "key": "home-1a61fcg",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Paragraph",
+  "text": "High-volume outbound sales, customer acquisition, reactivation, and multilingual voice workflows (Remote/WFH & Hub-based).",
+  "long": true
+ },
+ {
+  "key": "home-bacch3",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Text",
+  "text": "03 · BFSI",
+  "long": false
+ },
+ {
+  "key": "home-nah6xd",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Heading",
+  "text": "Banking, BFSI & Finance",
+  "long": false
+ },
+ {
+  "key": "home-7os39p",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Paragraph",
+  "text": "Current/Savings account opening, Credit Card sourcing, and retail/business loan distribution across regions.",
+  "long": true
+ },
+ {
+  "key": "home-zr8w1v",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Text",
+  "text": "04 · Government",
+  "long": false
+ },
+ {
+  "key": "home-1xofrow",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Heading",
+  "text": "Government & Semi-Government Projects",
+  "long": false
+ },
+ {
+  "key": "home-iehp79",
+  "page": "home",
+  "area": "Four Core Verticals",
+  "kind": "Paragraph",
+  "text": "Election outreach & voter verification, MSME registration drives, and public-sector awareness campaigns.",
+  "long": true
+ },
+ {
+  "key": "home-1vf494q",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "Deployment Protocol",
+  "long": false
+ },
+ {
+  "key": "home-3zutbh",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Heading",
+  "text": "From Brief to Live Floor in 14 Days",
+  "long": false
+ },
+ {
+  "key": "home-1uhm5yi",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "01 · Discovery & SOP Blueprint",
+  "long": false
+ },
+ {
+  "key": "home-n7zitv",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "Days 01–03",
+  "long": false
+ },
+ {
+  "key": "home-bb0u84",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "02 · Talent Sourcing & Screening",
+  "long": false
+ },
+ {
+  "key": "home-58mke3",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "Days 04–08",
+  "long": false
+ },
+ {
+  "key": "home-pet575",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "03 · Calibration & Mock Audits",
+  "long": false
+ },
+ {
+  "key": "home-6u1kc4",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "Days 09–11",
+  "long": false
+ },
+ {
+  "key": "home-p4dxdt",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "04 · Live Floor & Telemetry",
+  "long": false
+ },
+ {
+  "key": "home-n5scfj",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "Days 12–14",
+  "long": false
+ },
+ {
+  "key": "home-paywc5",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "STAGE 01 · DAYS 01–03",
+  "long": false
+ },
+ {
+  "key": "home-1dt60hq",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Heading",
+  "text": "Discovery & SOP Blueprint",
+  "long": false
+ },
+ {
+  "key": "home-111alst",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "72h Sign-off",
+  "long": false
+ },
+ {
+  "key": "home-12hqi7u",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Paragraph",
+  "text": "We audit your call scripts, KYC rejection codes, and escalation trees—compiling a versioned SOP playbook signed off by your operations lead.",
+  "long": true
+ },
+ {
+  "key": "home-5bbzia",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "Deliverable",
+  "long": false
+ },
+ {
+  "key": "home-19aa9rm",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "Signed SLA & Matrix",
+  "long": false
+ },
+ {
+  "key": "home-1o9awpq",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "Governance Owner",
+  "long": false
+ },
+ {
+  "key": "home-1t5ktkq",
+  "page": "home",
+  "area": "From Brief to Live Floor in 14 Days",
+  "kind": "Text",
+  "text": "Ahmad Hassan · Founder",
+  "long": false
+ },
+ {
+  "key": "home-1694oo3",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Text",
+  "text": "Transparent Reporting",
+  "long": false
+ },
+ {
+  "key": "home-1fzqcmm",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Heading",
+  "text": "What Every Client Receives Daily",
+  "long": false
+ },
+ {
+  "key": "home-gaobqo",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Text",
+  "text": "6:00 PM IST DIGEST",
+  "long": false
+ },
+ {
+  "key": "home-1q224ie",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Text",
+  "text": "01 · Hourly Throughput",
+  "long": false
+ },
+ {
+  "key": "home-1xmq4fw",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Heading",
+  "text": "Queue & Disposition Logs",
+  "long": false
+ },
+ {
+  "key": "home-123bvgj",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Paragraph",
+  "text": "Real-time seat utilization, average handle time, and verified ticket counts broken down by shift.",
+  "long": true
+ },
+ {
+  "key": "home-pshoft",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Text",
+  "text": "02 · Dual-Scored QA",
+  "long": false
+ },
+ {
+  "key": "home-1t36l9q",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Heading",
+  "text": "Call & KYC Audit Clips",
+  "long": false
+ },
+ {
+  "key": "home-yglyal",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Paragraph",
+  "text": "Annotated recordings and KYC exception logs scored by our Srinagar floor QA leads against your rubric.",
+  "long": true
+ },
+ {
+  "key": "home-w33ah3",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Text",
+  "text": "03 · Escalation Control",
+  "long": false
+ },
+ {
+  "key": "home-1gkfznm",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Heading",
+  "text": "Zero-Surprise SLA Alerts",
+  "long": false
+ },
+ {
+  "key": "home-1h3bbl9",
+  "page": "home",
+  "area": "What Every Client Receives Daily",
+  "kind": "Paragraph",
+  "text": "Automated threshold alerts and same-shift coaching whenever queue complexity spikes.",
+  "long": false
+ },
+ {
+  "key": "home-n9t7sg",
+  "page": "home",
+  "area": "3.2× faster merchant KYC onboarding in 21 days",
+  "kind": "Text",
+  "text": "Verified Client Outcome · Karan Nagar HQ",
+  "long": false
+ },
+ {
+  "key": "home-lhcv6d",
+  "page": "home",
+  "area": "3.2× faster merchant KYC onboarding in 21 days",
+  "kind": "Heading",
+  "text": "3.2× faster merchant KYC onboarding in 21 days",
+  "long": false
+ },
+ {
+  "key": "home-tx9brm",
+  "page": "home",
+  "area": "3.2× faster merchant KYC onboarding in 21 days",
+  "kind": "Paragraph",
+  "text": "Led by Founder & Director Ahmad Hassan, our 18-seat Srinagar verification pod reduced client onboarding backlogs from 6 days to under 4 hours.",
+  "long": true
+ },
+ {
+  "key": "home-11tv9ku",
+  "page": "home",
+  "area": "3.2× faster merchant KYC onboarding in 21 days",
+  "kind": "Link",
+  "text": "Explore Projects",
+  "long": false
+ },
+ {
+  "key": "home-hjl807",
+  "page": "home",
+  "area": "3.2× faster merchant KYC onboarding in 21 days",
+  "kind": "Link",
+  "text": "About Ahmad Hassan",
+  "long": false
+ },
+ {
+  "key": "home-1pjtne6",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Text",
+  "text": "Pod Capacity Estimator",
+  "long": false
+ },
+ {
+  "key": "home-1gaa5fh",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Heading",
+  "text": "Scale Seats Without Overhead",
+  "long": false
+ },
+ {
+  "key": "home-1irca22",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Button",
+  "text": "10 Seats",
+  "long": false
+ },
+ {
+  "key": "home-r2o206",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Button",
+  "text": "25 Seats",
+  "long": false
+ },
+ {
+  "key": "home-1odd1d2",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Button",
+  "text": "50 Seats",
+  "long": false
+ },
+ {
+  "key": "home-fr81nf",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Text",
+  "text": "1,760",
+  "long": false
+ },
+ {
+  "key": "home-1q06yyd",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Text",
+  "text": "Monthly Hrs",
+  "long": false
+ },
+ {
+  "key": "home-9hvbbz",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Text",
+  "text": "440",
+  "long": false
+ },
+ {
+  "key": "home-570yip",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Text",
+  "text": "QA Audits",
+  "long": false
+ },
+ {
+  "key": "home-e9qe0i",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Text",
+  "text": "1 Lead",
+  "long": false
+ },
+ {
+  "key": "home-1lfvri1",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Text",
+  "text": "Floor Lead",
+  "long": false
+ },
+ {
+  "key": "home-8eut2i",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Text",
+  "text": "Founder & Director",
+  "long": false
+ },
+ {
+  "key": "home-1g9sonk",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Heading",
+  "text": "Ahmad Hassan",
+  "long": false
+ },
+ {
+  "key": "home-1w4p1k7",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Text",
+  "text": "Karan Nagar, Srinagar 190001",
+  "long": false
+ },
+ {
+  "key": "home-1ry0y0p",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Paragraph",
+  "text": "“We build dedicated, auditable operations pods that perform like your own internal floor—from day fourteen.”",
+  "long": true
+ },
+ {
+  "key": "home-1irrubq-1",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "home-1yc4ybw",
+  "page": "home",
+  "area": "Built for regulated, high-volume teams",
+  "kind": "Text",
+  "text": "Cross-Sector Reliability",
+  "long": false
+ },
+ {
+  "key": "home-1gdy6mq",
+  "page": "home",
+  "area": "Built for regulated, high-volume teams",
+  "kind": "Heading",
+  "text": "Built for regulated, high-volume teams",
+  "long": false
+ },
+ {
+  "key": "home-1uomanq",
+  "page": "home",
+  "area": "Built for regulated, high-volume teams",
+  "kind": "Text",
+  "text": "FinTech",
+  "long": false
+ },
+ {
+  "key": "home-1yfe9me",
+  "page": "home",
+  "area": "Built for regulated, high-volume teams",
+  "kind": "Text",
+  "text": "Merchant Onboarding",
+  "long": false
+ },
+ {
+  "key": "home-18k3ksg",
+  "page": "home",
+  "area": "Built for regulated, high-volume teams",
+  "kind": "Text",
+  "text": "BPO",
+  "long": false
+ },
+ {
+  "key": "home-1i9h9f8",
+  "page": "home",
+  "area": "Built for regulated, high-volume teams",
+  "kind": "Text",
+  "text": "Multilingual Telecalling",
+  "long": false
+ },
+ {
+  "key": "home-ibisg1",
+  "page": "home",
+  "area": "Built for regulated, high-volume teams",
+  "kind": "Text",
+  "text": "Banking",
+  "long": false
+ },
+ {
+  "key": "home-ngho09",
+  "page": "home",
+  "area": "Built for regulated, high-volume teams",
+  "kind": "Text",
+  "text": "Accounts, Cards & Loans",
+  "long": false
+ },
+ {
+  "key": "home-zc9cvq",
+  "page": "home",
+  "area": "Built for regulated, high-volume teams",
+  "kind": "Text",
+  "text": "Government",
+  "long": false
+ },
+ {
+  "key": "home-1om44fc",
+  "page": "home",
+  "area": "Built for regulated, high-volume teams",
+  "kind": "Text",
+  "text": "Civic Outreach & MSME",
+  "long": false
+ },
+ {
+  "key": "home-8wycwj",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "Text",
+  "text": "Why Enterprises Switch",
+  "long": false
+ },
+ {
+  "key": "home-uiiuzy",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "Heading",
+  "text": "Dedicated Pods vs. Legacy Outsourcing",
+  "long": false
+ },
+ {
+  "key": "home-1n5oisi",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "Text",
+  "text": "Legacy BPO Vendors",
+  "long": false
+ },
+ {
+  "key": "home-1tngmsf",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "Heading",
+  "text": "Shared Pools & Slow Ramps",
+  "long": false
+ },
+ {
+  "key": "home-1e6twuw",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "List item",
+  "text": "• 45–60 day hiring & onboarding cycles",
+  "long": false
+ },
+ {
+  "key": "home-15a2xa6",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "List item",
+  "text": "• High agent churn (35%+ annual attrition)",
+  "long": false
+ },
+ {
+  "key": "home-11mz6k6",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "List item",
+  "text": "• Generic weekly summary spreadsheets",
+  "long": false
+ },
+ {
+  "key": "home-16pvfy2",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "List item",
+  "text": "• Shared multi-client seating without isolation",
+  "long": false
+ },
+ {
+  "key": "home-1c4kccl",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "Text",
+  "text": "A&H Dedicated Pods",
+  "long": false
+ },
+ {
+  "key": "home-1u5ue7i",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "Heading",
+  "text": "14-Day Mobilization & Live QA",
+  "long": false
+ },
+ {
+  "key": "home-s2y13m",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "List item",
+  "text": "✓ 14-day launch from signed SOP to live floor",
+  "long": false
+ },
+ {
+  "key": "home-ca5dn9",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "List item",
+  "text": "✓ 94% annual associate retention in Srinagar",
+  "long": false
+ },
+ {
+  "key": "home-16rf08r",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "List item",
+  "text": "✓ Daily telemetry & dual-scored call/KYC audits",
+  "long": false
+ },
+ {
+  "key": "home-ogwh5u",
+  "page": "home",
+  "area": "Dedicated Pods vs. Legacy Outsourcing",
+  "kind": "List item",
+  "text": "✓ Clean-room role-based CRM & NDA governance",
+  "long": false
+ },
+ {
+  "key": "home-kicwyy",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Infrastructure & Security",
+  "long": false
+ },
+ {
+  "key": "home-1pey74m",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Heading",
+  "text": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "long": false
+ },
+ {
+  "key": "home-oweolt",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Paragraph",
+  "text": "Our on-site associates work from our monitored Srinagar operations hub with zero-trust CRM access, encrypted audit logs, and dedicated floor supervisors.",
+  "long": true
+ },
+ {
+  "key": "home-bjsnfv",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "ACCESS",
+  "long": false
+ },
+ {
+  "key": "home-hgb34n",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Role-Based",
+  "long": false
+ },
+ {
+  "key": "home-i31v5c",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "CONTRACTS",
+  "long": false
+ },
+ {
+  "key": "home-1l66rqj",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "NDA-Bound",
+  "long": false
+ },
+ {
+  "key": "home-1co9b4w",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "TELEMETRY",
+  "long": false
+ },
+ {
+  "key": "home-ocf3ia",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Daily Audits",
+  "long": false
+ },
+ {
+  "key": "home-n7571u",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Text",
+  "text": "Pre-Launch Readiness",
+  "long": false
+ },
+ {
+  "key": "home-ugzjfc",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Heading",
+  "text": "All We Need to Start Your 14-Day Clock",
+  "long": false
+ },
+ {
+  "key": "home-1hwwevi",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Text",
+  "text": "01 · SOP DRAFT",
+  "long": false
+ },
+ {
+  "key": "home-oo11sa",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Heading",
+  "text": "Workflow & Scripts",
+  "long": false
+ },
+ {
+  "key": "home-1az6uf9",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Paragraph",
+  "text": "Existing call scripts, KYC rules, or escalation notes.",
+  "long": false
+ },
+ {
+  "key": "home-vejhk9",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Text",
+  "text": "02 · SEAT TIER",
+  "long": false
+ },
+ {
+  "key": "home-14fswo4",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Heading",
+  "text": "Headcount & Shift",
+  "long": false
+ },
+ {
+  "key": "home-1547vnq",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Paragraph",
+  "text": "10, 25, or 50+ seats with IST/UK/US coverage.",
+  "long": false
+ },
+ {
+  "key": "home-50suli",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Text",
+  "text": "03 · SANDBOX",
+  "long": false
+ },
+ {
+  "key": "home-1daleqj",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Heading",
+  "text": "Role-Based Access",
+  "long": false
+ },
+ {
+  "key": "home-1087rfk",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Paragraph",
+  "text": "Staging CRM or portal credentials for calibration.",
+  "long": false
+ },
+ {
+  "key": "home-mhvulz",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Text",
+  "text": "04 · QA RUBRIC",
+  "long": false
+ },
+ {
+  "key": "home-1q2xglr",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Heading",
+  "text": "SLA Targets",
+  "long": false
+ },
+ {
+  "key": "home-mgfq0j",
+  "page": "home",
+  "area": "All We Need to Start Your 14-Day Clock",
+  "kind": "Paragraph",
+  "text": "Signed turnaround and accuracy benchmarks.",
+  "long": false
+ },
+ {
+  "key": "home-1wakoyw",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "Executive Feedback",
+  "long": false
+ },
+ {
+  "key": "home-1b03lg0",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Heading",
+  "text": "Trusted by Operations & Risk Leaders",
+  "long": false
+ },
+ {
+  "key": "home-kv0xk1",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "AUDITED CLIENT DEPLOYMENTS · 2026",
+  "long": false
+ },
+ {
+  "key": "home-1k0f6fj",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Paragraph",
+  "text": "“Our merchant KYC backlog dropped from 6 days to under 4 hours within three weeks of launching the 18-seat Srinagar pod.”",
+  "long": true
+ },
+ {
+  "key": "home-qs2ggz",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "VP Operations",
+  "long": false
+ },
+ {
+  "key": "home-1o6xspx",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "Payments Aggregator · Mumbai",
+  "long": false
+ },
+ {
+  "key": "home-1lk9dwp",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "3.2× SLA",
+  "long": false
+ },
+ {
+  "key": "home-30tigt",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Paragraph",
+  "text": "“Unlike metro call centers, A&H’s bilingual retention team kept 94% of the same agents on our queue all quarter.”",
+  "long": true
+ },
+ {
+  "key": "home-ba8892",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "Head of Retention",
+  "long": false
+ },
+ {
+  "key": "home-sh3bbx",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "Enterprise Telecom · NCR",
+  "long": false
+ },
+ {
+  "key": "home-15mwyj1",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "+34% Lift",
+  "long": false
+ },
+ {
+  "key": "home-qdeha4",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Paragraph",
+  "text": "“Daily 6:00 PM QA clips and zero-trust clean-room access gave our credit compliance team complete audit confidence.”",
+  "long": true
+ },
+ {
+  "key": "home-ym7g4n",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "Credit Risk Lead",
+  "long": false
+ },
+ {
+  "key": "home-oapdxt",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "Regulated NBFC · Bengaluru",
+  "long": false
+ },
+ {
+  "key": "home-v7fbpa",
+  "page": "home",
+  "area": "Trusted by Operations & Risk Leaders",
+  "kind": "Text",
+  "text": "99.4% QA",
+  "long": false
+ },
+ {
+  "key": "home-fm4j5a",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Text",
+  "text": "Commercial Architecture",
+  "long": false
+ },
+ {
+  "key": "home-hcyyxp",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Heading",
+  "text": "Pod Tiers & Governance Specifications",
+  "long": false
+ },
+ {
+  "key": "home-8dt79e",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Specification",
+  "long": false
+ },
+ {
+  "key": "home-1kvdeks",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Pilot Pod (10 Seats)",
+  "long": false
+ },
+ {
+  "key": "home-xfqg51",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Growth Pod (25 Seats)",
+  "long": false
+ },
+ {
+  "key": "home-11ayf8z",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Enterprise Floor (50+ Seats)",
+  "long": false
+ },
+ {
+  "key": "home-4u1xgc",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Mobilization Window",
+  "long": false
+ },
+ {
+  "key": "home-yb6voh",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "14 Calendar Days",
+  "long": false
+ },
+ {
+  "key": "home-yb6voh-1",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "14 Calendar Days",
+  "long": false
+ },
+ {
+  "key": "home-rf75wd",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "21 Calendar Days",
+  "long": false
+ },
+ {
+  "key": "home-1681kre",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Floor Supervision",
+  "long": false
+ },
+ {
+  "key": "home-1d4x0xv",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "1 Dedicated Floor Lead",
+  "long": false
+ },
+ {
+  "key": "home-d8d4v8",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "2 Leads + 1 QA Supervisor",
+  "long": false
+ },
+ {
+  "key": "home-1cjb16z",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "4 Leads + Dedicated QA Desk",
+  "long": false
+ },
+ {
+  "key": "home-1vyjbab",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "QA Audit Cadence",
+  "long": false
+ },
+ {
+  "key": "home-1wgaqdm",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "440 Audits / Month",
+  "long": false
+ },
+ {
+  "key": "home-13y275a",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "1,100 Audits / Month",
+  "long": false
+ },
+ {
+  "key": "home-1wh7mg9",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "2,200+ Dual-Scored Audits",
+  "long": false
+ },
+ {
+  "key": "home-1saskys",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Telemetry & Reporting",
+  "long": false
+ },
+ {
+  "key": "home-1gnu92n",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Daily 6:00 PM IST Digest",
+  "long": false
+ },
+ {
+  "key": "home-bb850h",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Hourly Queue + Daily Digest",
+  "long": false
+ },
+ {
+  "key": "home-1syg4s4",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Live API / BI Feed + Weekly QBR",
+  "long": false
+ },
+ {
+  "key": "home-1iwrrc2",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Statutory & Security",
+  "long": false
+ },
+ {
+  "key": "home-rah1el",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "PF/ESIC + Role-Based CRM",
+  "long": false
+ },
+ {
+  "key": "home-177sybw",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "PF/ESIC + Clean-Room Bay",
+  "long": false
+ },
+ {
+  "key": "home-25yd0v",
+  "page": "home",
+  "area": "Pod Tiers & Governance Specifications",
+  "kind": "Table cell",
+  "text": "Isolated Biometric Wing + NDA",
+  "long": false
+ },
+ {
+  "key": "home-1knsj6q",
+  "page": "home",
+  "area": "Common Questions from Leadership",
+  "kind": "Text",
+  "text": "Procurement & SLA FAQs",
+  "long": false
+ },
+ {
+  "key": "home-1hydfqm",
+  "page": "home",
+  "area": "Common Questions from Leadership",
+  "kind": "Heading",
+  "text": "Common Questions from Leadership",
+  "long": false
+ },
+ {
+  "key": "home-18q4cwc",
+  "page": "home",
+  "area": "Common Questions from Leadership",
+  "kind": "Text",
+  "text": "How quickly can a dedicated 10-seat pod go live?",
+  "long": false
+ },
+ {
+  "key": "home-pfwd2j",
+  "page": "home",
+  "area": "Common Questions from Leadership",
+  "kind": "Paragraph",
+  "text": "14 calendar days from SOP sign-off, covering candidate calibration, mock audits, and live CRM integration.",
+  "long": true
+ },
+ {
+  "key": "home-1ecesz0",
+  "page": "home",
+  "area": "Common Questions from Leadership",
+  "kind": "Text",
+  "text": "Can your team work inside our existing Salesforce or KYC tools?",
+  "long": false
+ },
+ {
+  "key": "home-48vkcy",
+  "page": "home",
+  "area": "Common Questions from Leadership",
+  "kind": "Paragraph",
+  "text": "Yes. Our associates operate directly inside your CRM, ticketing, or proprietary verification portals via role-based access.",
+  "long": true
+ },
+ {
+  "key": "home-26wlzs",
+  "page": "home",
+  "area": "Common Questions from Leadership",
+  "kind": "Text",
+  "text": "How do you handle statutory payroll and compliance?",
+  "long": false
+ },
+ {
+  "key": "home-1k8j2ep",
+  "page": "home",
+  "area": "Common Questions from Leadership",
+  "kind": "Paragraph",
+  "text": "We manage full PF, ESIC, onboarding documentation, and monthly consolidated invoicing under a single vendor MSA.",
+  "long": true
+ },
+ {
+  "key": "home-j3wzvj",
+  "page": "home",
+  "area": "Launch Your Pan-India Operations Pod",
+  "kind": "Text",
+  "text": "Ready in 14 Days",
+  "long": false
+ },
+ {
+  "key": "home-1m81br9",
+  "page": "home",
+  "area": "Launch Your Pan-India Operations Pod",
+  "kind": "Heading",
+  "text": "Launch Your Pan-India Operations Pod",
+  "long": false
+ },
+ {
+  "key": "home-1ir28b4",
+  "page": "home",
+  "area": "Launch Your Pan-India Operations Pod",
+  "kind": "Paragraph",
+  "text": "Get a custom SLA matrix, seat pricing, and candidate voice samples within 24 hours.",
+  "long": false
+ },
+ {
+  "key": "home-1irrubq-2",
+  "page": "home",
+  "area": "Launch Your Pan-India Operations Pod",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "global-8tw0yu",
+  "page": "global",
+  "area": "Footer",
+  "kind": "Text",
+  "text": "A & H Solutions",
+  "long": false
+ },
+ {
+  "key": "global-183twwh",
+  "page": "global",
+  "area": "Footer",
+  "kind": "Paragraph",
+  "text": "Headquartered in Srinagar, A&H Solutions supports merchant onboarding, BPO, banking, and government projects across India.",
+  "long": true
+ },
+ {
+  "key": "global-1hra0d8",
+  "page": "global",
+  "area": "Footer",
+  "kind": "Text",
+  "text": "Company",
+  "long": false
+ },
+ {
+  "key": "global-1owwfx5",
+  "page": "global",
+  "area": "Footer",
+  "kind": "Text",
+  "text": "Connect",
+  "long": false
+ },
+ {
+  "key": "global-1irrubq",
+  "page": "global",
+  "area": "Footer",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "global-1d0umam",
+  "page": "global",
+  "area": "Footer",
+  "kind": "Link",
+  "text": "Privacy & Terms",
+  "long": false
+ },
+ {
+  "key": "global-18wzrk5",
+  "page": "global",
+  "area": "Footer",
+  "kind": "Text",
+  "text": "© 2026 A and H Solutions · Karan Nagar, Srinagar 190001",
+  "long": false
+ },
+ {
+  "key": "global-afkw3u",
+  "page": "global",
+  "area": "Footer",
+  "kind": "Text",
+  "text": "hello@aandhsolutions.in",
+  "long": false
+ },
+ {
+  "key": "services-l4xmie",
+  "page": "services",
+  "area": "Search & sharing",
+  "kind": "Page title",
+  "text": "A&H Solutions — Services",
+  "long": false
+ },
+ {
+  "key": "services-1d8dk2o",
+  "page": "services",
+  "area": "Search & sharing",
+  "kind": "Meta description",
+  "text": "Explore four Pan-India practices covering FinTech merchants, outbound telecalling, financial distribution and government or MSME projects.",
+  "long": true
+ },
+ {
+  "key": "services-pqw2h0",
+  "page": "services",
+  "area": "Hero · Four Specialized Operations Desks",
+  "kind": "Text",
+  "text": "MANAGED PRACTICES",
+  "long": false
+ },
+ {
+  "key": "services-1vpfe1g",
+  "page": "services",
+  "area": "Hero · Four Specialized Operations Desks",
+  "kind": "Heading",
+  "text": "Four Specialized",
+  "long": false
+ },
+ {
+  "key": "services-pwcu15",
+  "page": "services",
+  "area": "Hero · Four Specialized Operations Desks",
+  "kind": "Text",
+  "text": "Operations Desks",
+  "long": false
+ },
+ {
+  "key": "services-69p22r",
+  "page": "services",
+  "area": "Hero · Four Specialized Operations Desks",
+  "kind": "Paragraph",
+  "text": "Our field teams, remote calling desks, and Srinagar operations hub support enterprise and public-sector projects across India.",
+  "long": true
+ },
+ {
+  "key": "services-1hc2g4i",
+  "page": "services",
+  "area": "Hero · Four Specialized Operations Desks",
+  "kind": "Button",
+  "text": "All Practices",
+  "long": false
+ },
+ {
+  "key": "services-1uomanq",
+  "page": "services",
+  "area": "Hero · Four Specialized Operations Desks",
+  "kind": "Button",
+  "text": "FinTech",
+  "long": false
+ },
+ {
+  "key": "services-18k3ksg",
+  "page": "services",
+  "area": "Hero · Four Specialized Operations Desks",
+  "kind": "Button",
+  "text": "BPO",
+  "long": false
+ },
+ {
+  "key": "services-1701ldh",
+  "page": "services",
+  "area": "Hero · Four Specialized Operations Desks",
+  "kind": "Button",
+  "text": "BFSI",
+  "long": false
+ },
+ {
+  "key": "services-zc9cvq",
+  "page": "services",
+  "area": "Hero · Four Specialized Operations Desks",
+  "kind": "Button",
+  "text": "Government",
+  "long": false
+ },
+ {
+  "key": "services-13jrtfu",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Text",
+  "text": "01 · FinTech",
+  "long": false
+ },
+ {
+  "key": "services-2ipg3e",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Heading",
+  "text": "FinTech & Merchant Operations",
+  "long": false
+ },
+ {
+  "key": "services-e35ccu",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Paragraph",
+  "text": "High-velocity on-ground field sales and merchant lifecycle management for India’s leading payment networks across multiple states.",
+  "long": true
+ },
+ {
+  "key": "services-6r27bz",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ New merchant onboarding & digital payment activation",
+  "long": false
+ },
+ {
+  "key": "services-1p0c3o8",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ Smart Soundbox installation, activation & merchant revisit drives",
+  "long": false
+ },
+ {
+  "key": "services-amwjfo",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ KYC/KYB document compliance and merchant retention support",
+  "long": false
+ },
+ {
+  "key": "services-1irrubq",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "services-12fxnbh",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Text",
+  "text": "02 · BPO",
+  "long": false
+ },
+ {
+  "key": "services-kor4ra",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Heading",
+  "text": "BPO & Outbound Telecalling",
+  "long": false
+ },
+ {
+  "key": "services-4p45l5",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Paragraph",
+  "text": "Scalable voice operations running across pan-India Work-from-Home (WFH) remote desks and centralized operational hubs.",
+  "long": true
+ },
+ {
+  "key": "services-1fck6on",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ Outbound customer acquisition & broadband/telecom reactivation",
+  "long": false
+ },
+ {
+  "key": "services-16k1g83",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ Regional & multilingual translation calling desks across India",
+  "long": false
+ },
+ {
+  "key": "services-1tcw8gs",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ Election survey, awareness, and voter verification telecalling",
+  "long": false
+ },
+ {
+  "key": "services-1ruh74i",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ 100% call recording, QA audit rubrics, and daily CRM reporting",
+  "long": false
+ },
+ {
+  "key": "services-1irrubq-1",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "services-bacch3",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Text",
+  "text": "03 · BFSI",
+  "long": false
+ },
+ {
+  "key": "services-1cs9dia",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Heading",
+  "text": "Banking, BFSI & Financial Distribution",
+  "long": false
+ },
+ {
+  "key": "services-1trkz53",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Paragraph",
+  "text": "Regulated financial product sourcing backed by trained field executives and strict compliance checks nationwide.",
+  "long": true
+ },
+ {
+  "key": "services-1p4cpbr",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ Digital & assisted Bank Account Opening",
+  "long": false
+ },
+ {
+  "key": "services-hxymzo",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ Credit Card sourcing, lead qualification & card activation",
+  "long": false
+ },
+ {
+  "key": "services-1fdffpb",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ Personal, Business & MSME Loan lead generation and pre-screening",
+  "long": false
+ },
+ {
+  "key": "services-1irrubq-2",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "services-zr8w1v",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Text",
+  "text": "04 · Government",
+  "long": false
+ },
+ {
+  "key": "services-mhgrw2",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Heading",
+  "text": "Government, Semi-Government & MSME Projects",
+  "long": false
+ },
+ {
+  "key": "services-5p4q5t",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Paragraph",
+  "text": "Structured execution partner for large-scale civic, institutional, and enterprise affiliation programs across India.",
+  "long": true
+ },
+ {
+  "key": "services-937tm1",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ Election campaign tele-outreach & ground coordination",
+  "long": false
+ },
+ {
+  "key": "services-1keve9n",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ MSME onboarding, Udyam facilitation & merchant formalization",
+  "long": false
+ },
+ {
+  "key": "services-cz4oqv",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "List item",
+  "text": "✓ Multi-project affiliated deployments across districts and states",
+  "long": false
+ },
+ {
+  "key": "services-1irrubq-3",
+  "page": "services",
+  "area": "FinTech & Merchant Operations",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "services-1hu2gqk",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Text",
+  "text": "Engagement Models",
+  "long": false
+ },
+ {
+  "key": "services-156wfxl",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Heading",
+  "text": "Three Ways to Deploy",
+  "long": false
+ },
+ {
+  "key": "services-m4l7ip",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Text",
+  "text": "Model 01",
+  "long": false
+ },
+ {
+  "key": "services-1b5luu8",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Heading",
+  "text": "Dedicated Seat Pod",
+  "long": false
+ },
+ {
+  "key": "services-3m9sqw",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Paragraph",
+  "text": "10 to 50+ full-time associates working exclusively inside your tools with a dedicated Srinagar floor lead.",
+  "long": true
+ },
+ {
+  "key": "services-6mfa0h",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Text",
+  "text": "Model 02 · Most Popular",
+  "long": false
+ },
+ {
+  "key": "services-1r727t4",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Heading",
+  "text": "Managed SLA Outcome",
+  "long": false
+ },
+ {
+  "key": "services-67vgvv",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Paragraph",
+  "text": "Fixed per-ticket or per-verification pricing backed by contractual turnaround and quality guarantees.",
+  "long": true
+ },
+ {
+  "key": "services-lkm04r",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Text",
+  "text": "Model 03",
+  "long": false
+ },
+ {
+  "key": "services-182d4ep",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Heading",
+  "text": "Build-Operate-Scale",
+  "long": false
+ },
+ {
+  "key": "services-1pylsjs",
+  "page": "services",
+  "area": "Three Ways to Deploy",
+  "kind": "Paragraph",
+  "text": "Start with a 10-seat pilot pod and scale seamlessly to 100+ seats with zero recruitment overhead.",
+  "long": true
+ },
+ {
+  "key": "services-tu051v",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "Zero Migration Friction",
+  "long": false
+ },
+ {
+  "key": "services-1b1uo4r",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Heading",
+  "text": "We Operate Inside Your Existing Stack",
+  "long": false
+ },
+ {
+  "key": "services-1gfp5mq",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "Salesforce",
+  "long": false
+ },
+ {
+  "key": "services-112yatu",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "CRM & Leads",
+  "long": false
+ },
+ {
+  "key": "services-j30smc",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "HubSpot",
+  "long": false
+ },
+ {
+  "key": "services-yrfc3i",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "Outbound SDR",
+  "long": false
+ },
+ {
+  "key": "services-v3a802",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "Freshdesk",
+  "long": false
+ },
+ {
+  "key": "services-i2dm23",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "Ticket Triage",
+  "long": false
+ },
+ {
+  "key": "services-b04aw7",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "Zoho One",
+  "long": false
+ },
+ {
+  "key": "services-svpi92",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "Ops & Billing",
+  "long": false
+ },
+ {
+  "key": "services-16rhjdz",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "Custom KYC",
+  "long": false
+ },
+ {
+  "key": "services-57qvxb",
+  "page": "services",
+  "area": "We Operate Inside Your Existing Stack",
+  "kind": "Text",
+  "text": "Role-Based VPN",
+  "long": false
+ },
+ {
+  "key": "services-sovjjl",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Text",
+  "text": "Operational Benchmarks",
+  "long": false
+ },
+ {
+  "key": "services-8zpm0b",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Heading",
+  "text": "Srinagar Desk Benchmarks",
+  "long": false
+ },
+ {
+  "key": "services-602ugg",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Text",
+  "text": "AUDITED MONTHLY",
+  "long": false
+ },
+ {
+  "key": "services-cwednt",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Srinagar Desk",
+  "long": false
+ },
+ {
+  "key": "services-10a8o82",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Target Turnaround",
+  "long": false
+ },
+ {
+  "key": "services-0mgo2n",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "QA Pass Gate",
+  "long": false
+ },
+ {
+  "key": "services-1wxip04",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Supervisor Ratio",
+  "long": false
+ },
+ {
+  "key": "services-1xgz263",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Shift Coverage",
+  "long": false
+ },
+ {
+  "key": "services-1gnj902",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Telecalling & Reactivation",
+  "long": false
+ },
+ {
+  "key": "services-zy3kwk",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "120+ Dial / Seat / Day",
+  "long": false
+ },
+ {
+  "key": "services-1oakoo2",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "98.4% Script & Tone",
+  "long": false
+ },
+ {
+  "key": "services-179sjnj",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "1 Lead : 10 Seats",
+  "long": false
+ },
+ {
+  "key": "services-ovy60d",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "IST / UK Overlap",
+  "long": false
+ },
+ {
+  "key": "services-1o3svam",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Fintech & Payment Ops",
+  "long": false
+ },
+ {
+  "key": "services-1ncyetv",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "< 4 Hours KYC SLA",
+  "long": false
+ },
+ {
+  "key": "services-1vyt59b",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "99.4% Doc Accuracy",
+  "long": false
+ },
+ {
+  "key": "services-wces5l",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "1 Lead : 12 Seats",
+  "long": false
+ },
+ {
+  "key": "services-1xu9vvt",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Mon–Sat Rotational",
+  "long": false
+ },
+ {
+  "key": "services-1xtdwyo",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Staffing support · recruitment desk",
+  "long": false
+ },
+ {
+  "key": "services-uih9k3",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "7-Day Shortlist",
+  "long": false
+ },
+ {
+  "key": "services-n7g5wf",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "94% 12-Mo Retention",
+  "long": false
+ },
+ {
+  "key": "services-1w1y49x",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Dedicated Account Lead",
+  "long": false
+ },
+ {
+  "key": "services-tsjw1r",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "09:00–19:00 IST",
+  "long": false
+ },
+ {
+  "key": "services-1wfvipb",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Banking · loan pre-screening desk",
+  "long": false
+ },
+ {
+  "key": "services-163757e",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Same-Day File Triage",
+  "long": false
+ },
+ {
+  "key": "services-19x8ag0",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "100% Audit Trail",
+  "long": false
+ },
+ {
+  "key": "services-15n1l38",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "1 QA : 15 Seats",
+  "long": false
+ },
+ {
+  "key": "services-1jbxwic",
+  "page": "services",
+  "area": "Srinagar Desk Benchmarks",
+  "kind": "Table cell",
+  "text": "Clean-Room Day Shift",
+  "long": false
+ },
+ {
+  "key": "services-1pxrktb",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Text",
+  "text": "Security & Governance",
+  "long": false
+ },
+ {
+  "key": "services-1fy2yuv",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Heading",
+  "text": "Four-Layer Clean-Room Protection",
+  "long": false
+ },
+ {
+  "key": "services-11o0c79",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Text",
+  "text": "LAYER 01",
+  "long": false
+ },
+ {
+  "key": "services-1p6vxnr",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Heading",
+  "text": "Biometric Floor Entry",
+  "long": false
+ },
+ {
+  "key": "services-d9y31j",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Paragraph",
+  "text": "Restricted wing access in Karan Nagar with zero personal-device policy on BFSI/KYC floors.",
+  "long": false
+ },
+ {
+  "key": "services-10u1j4c",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Text",
+  "text": "LAYER 02",
+  "long": false
+ },
+ {
+  "key": "services-pz93kf",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Heading",
+  "text": "Zero-Trust VDI & VPN",
+  "long": false
+ },
+ {
+  "key": "services-qqpl9b",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Paragraph",
+  "text": "Associates work strictly inside client-hosted portals with local download and USB ports disabled.",
+  "long": true
+ },
+ {
+  "key": "services-11414tb",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Text",
+  "text": "LAYER 03",
+  "long": false
+ },
+ {
+  "key": "services-1d0nnss",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Heading",
+  "text": "Individual NDA & KYC",
+  "long": false
+ },
+ {
+  "key": "services-8jn834",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Paragraph",
+  "text": "Background-verified staff bound by individual confidentiality agreements and statutory PF/ESIC.",
+  "long": true
+ },
+ {
+  "key": "services-10a2bqe",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Text",
+  "text": "LAYER 04",
+  "long": false
+ },
+ {
+  "key": "services-1mluogf",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Heading",
+  "text": "Encrypted Audit Logs",
+  "long": false
+ },
+ {
+  "key": "services-1sxqa7n",
+  "page": "services",
+  "area": "Four-Layer Clean-Room Protection",
+  "kind": "Paragraph",
+  "text": "100% call recording and timestamped disposition logs retained for compliance reviews.",
+  "long": false
+ },
+ {
+  "key": "services-j3wzvj",
+  "page": "services",
+  "area": "Get a Custom SLA & Seat Proposal",
+  "kind": "Text",
+  "text": "Ready in 14 Days",
+  "long": false
+ },
+ {
+  "key": "services-smnh7i",
+  "page": "services",
+  "area": "Get a Custom SLA & Seat Proposal",
+  "kind": "Heading",
+  "text": "Get a Custom SLA & Seat Proposal",
+  "long": false
+ },
+ {
+  "key": "services-172peqw",
+  "page": "services",
+  "area": "Get a Custom SLA & Seat Proposal",
+  "kind": "Paragraph",
+  "text": "Receive seat pricing, SOP timelines, and candidate voice samples within 24 hours.",
+  "long": false
+ },
+ {
+  "key": "services-1irrubq-4",
+  "page": "services",
+  "area": "Get a Custom SLA & Seat Proposal",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "projects-01whqg",
+  "page": "projects",
+  "area": "Search & sharing",
+  "kind": "Page title",
+  "text": "A&H Solutions — Projects",
+  "long": false
+ },
+ {
+  "key": "projects-1498uep",
+  "page": "projects",
+  "area": "Search & sharing",
+  "kind": "Meta description",
+  "text": "Explore merchant expansion, broadband reactivation, banking acquisition and government outreach deployments across India.",
+  "long": true
+ },
+ {
+  "key": "projects-1u1f002",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Text",
+  "text": "VERIFIED OUTCOMES",
+  "long": false
+ },
+ {
+  "key": "projects-57hbre",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Heading",
+  "text": "Measurable Impact",
+  "long": false
+ },
+ {
+  "key": "projects-uldoop",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Text",
+  "text": "on Every Floor",
+  "long": false
+ },
+ {
+  "key": "projects-zpjct3",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Paragraph",
+  "text": "Explore our active field and voice projects across India and a featured merchant KYC case study from our Srinagar hub.",
+  "long": true
+ },
+ {
+  "key": "projects-etbuxb",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Text",
+  "text": "3.2×",
+  "long": false
+ },
+ {
+  "key": "projects-1sziiog",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Text",
+  "text": "KYC Throughput",
+  "long": false
+ },
+ {
+  "key": "projects-yssvig",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Text",
+  "text": "99.4%",
+  "long": false
+ },
+ {
+  "key": "projects-1hkjij1",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Text",
+  "text": "Audit Accuracy",
+  "long": false
+ },
+ {
+  "key": "projects-imugt0",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Text",
+  "text": "14d",
+  "long": false
+ },
+ {
+  "key": "projects-tb76f9",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Text",
+  "text": "Pod Mobilization",
+  "long": false
+ },
+ {
+  "key": "projects-gavc8v",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Text",
+  "text": "94%",
+  "long": false
+ },
+ {
+  "key": "projects-nwrnkb",
+  "page": "projects",
+  "area": "Hero · Measurable Impact on Every Floor",
+  "kind": "Text",
+  "text": "Staff Retention",
+  "long": false
+ },
+ {
+  "key": "projects-b1e2ox",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Text",
+  "text": "FEATURED CASE · FINTECH",
+  "long": false
+ },
+ {
+  "key": "projects-113tob3",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Heading",
+  "text": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "long": false
+ },
+ {
+  "key": "projects-1v5uff3",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Paragraph",
+  "text": "A high-growth payments aggregator partnered with A and H Solutions to clear 14,000+ pending merchant onboarding files while maintaining 99.4% compliance accuracy.",
+  "long": true
+ },
+ {
+  "key": "projects-a3hze8",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Text",
+  "text": "4 hrs",
+  "long": false
+ },
+ {
+  "key": "projects-kway3z",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Text",
+  "text": "New SLA",
+  "long": false
+ },
+ {
+  "key": "projects-16by35e",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Text",
+  "text": "18 Seats",
+  "long": false
+ },
+ {
+  "key": "projects-1vggj3z",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Text",
+  "text": "Srinagar Hub",
+  "long": false
+ },
+ {
+  "key": "projects-14f5i8n",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Text",
+  "text": "21 Days",
+  "long": false
+ },
+ {
+  "key": "projects-11rq3ys",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Text",
+  "text": "Full Ramp",
+  "long": false
+ },
+ {
+  "key": "projects-s0roif",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Projects",
+  "long": false
+ },
+ {
+  "key": "projects-1bcu1ii",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Heading",
+  "text": "Active Pan-India Deployments",
+  "long": false
+ },
+ {
+  "key": "projects-wnjk2s",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Button",
+  "text": "All",
+  "long": false
+ },
+ {
+  "key": "projects-1uomanq",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Button",
+  "text": "FinTech",
+  "long": false
+ },
+ {
+  "key": "projects-1suseom",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Button",
+  "text": "Telecom",
+  "long": false
+ },
+ {
+  "key": "projects-1ufq8il",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Button",
+  "text": "Banking & BFSI",
+  "long": false
+ },
+ {
+  "key": "projects-zc9cvq",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Button",
+  "text": "Government",
+  "long": false
+ },
+ {
+  "key": "projects-1uomanq-1",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "FinTech",
+  "long": false
+ },
+ {
+  "key": "projects-1d44bf5",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Heading",
+  "text": "FinTech Merchant Expansion & Revisit Drives (Google Pay, Amazon Pay & MPay)",
+  "long": false
+ },
+ {
+  "key": "projects-rpvfkb",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Scope",
+  "long": false
+ },
+ {
+  "key": "projects-1eaue2z",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Paragraph",
+  "text": "· Merchant onboarding, Soundbox deployment, QR activation, and periodic merchant revisit audits across key territories.",
+  "long": true
+ },
+ {
+  "key": "projects-n44ilu",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Mode",
+  "long": false
+ },
+ {
+  "key": "projects-te6tvm",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Paragraph",
+  "text": "· Pan-India On-Ground Field Sales & Territory Teams",
+  "long": false
+ },
+ {
+  "key": "projects-1suseom-1",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Telecom",
+  "long": false
+ },
+ {
+  "key": "projects-v8j8kb",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Heading",
+  "text": "Telecom & Broadband Reactivation Desk (Jio / Jio AirFiber)",
+  "long": false
+ },
+ {
+  "key": "projects-rpvfkb-1",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Scope",
+  "long": false
+ },
+ {
+  "key": "projects-1lkb18q",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Paragraph",
+  "text": "· High-volume outbound telecalling for broadband lead generation, plan upgrades, and dormant customer reactivation.",
+  "long": true
+ },
+ {
+  "key": "projects-n44ilu-1",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Mode",
+  "long": false
+ },
+ {
+  "key": "projects-plljzw",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Paragraph",
+  "text": "· Pan-India Work-from-Home (WFH) & Hub Operations",
+  "long": false
+ },
+ {
+  "key": "projects-1ufq8il-1",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Banking & BFSI",
+  "long": false
+ },
+ {
+  "key": "projects-1mmq6jh",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Heading",
+  "text": "Banking & Credit Card Acquisition Program",
+  "long": false
+ },
+ {
+  "key": "projects-rpvfkb-2",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Scope",
+  "long": false
+ },
+ {
+  "key": "projects-1660cbv",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Paragraph",
+  "text": "· End-to-end sourcing for retail Credit Cards, savings/current accounts, and consumer finance products.",
+  "long": true
+ },
+ {
+  "key": "projects-n44ilu-2",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Mode",
+  "long": false
+ },
+ {
+  "key": "projects-1y1mslg",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Paragraph",
+  "text": "· Field Sales & Tele-Verification",
+  "long": false
+ },
+ {
+  "key": "projects-zc9cvq-1",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Government",
+  "long": false
+ },
+ {
+  "key": "projects-5adr61",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Heading",
+  "text": "Election & Semi-Government Outreach Operations",
+  "long": false
+ },
+ {
+  "key": "projects-rpvfkb-3",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Scope",
+  "long": false
+ },
+ {
+  "key": "projects-3rgx5l",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Paragraph",
+  "text": "· Citizen awareness calling, data verification, MSME registration support, and multi-project affiliated field execution.",
+  "long": true
+ },
+ {
+  "key": "projects-n44ilu-3",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Text",
+  "text": "Mode",
+  "long": false
+ },
+ {
+  "key": "projects-x3tbf1",
+  "page": "projects",
+  "area": "Active Pan-India Deployments",
+  "kind": "Paragraph",
+  "text": "· Dedicated Pan-India Voice & Ground Taskforce",
+  "long": false
+ },
+ {
+  "key": "projects-agub1q",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Text",
+  "text": "Audited Telemetry",
+  "long": false
+ },
+ {
+  "key": "projects-hs98ef",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Heading",
+  "text": "Before vs. Day-30 A&H Pod",
+  "long": false
+ },
+ {
+  "key": "projects-52o7sg",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Text",
+  "text": "KYC Turnaround",
+  "long": false
+ },
+ {
+  "key": "projects-akygd5",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Text",
+  "text": "6 Days → 4 Hours",
+  "long": false
+ },
+ {
+  "key": "projects-1gh1cpi",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Paragraph",
+  "text": "Eliminated merchant drop-off during peak onboarding cycles.",
+  "long": false
+ },
+ {
+  "key": "projects-1muc8x6",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Text",
+  "text": "QA Compliance",
+  "long": false
+ },
+ {
+  "key": "projects-1l3uuj9",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Text",
+  "text": "86.0% → 99.4%",
+  "long": false
+ },
+ {
+  "key": "projects-1xc713k",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Paragraph",
+  "text": "Daily dual-scored audits with immediate floor supervisor coaching.",
+  "long": false
+ },
+ {
+  "key": "projects-8iwbzk",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Text",
+  "text": "Annual Churn",
+  "long": false
+ },
+ {
+  "key": "projects-uxkjyg",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Text",
+  "text": "38% → 6%",
+  "long": false
+ },
+ {
+  "key": "projects-1lehfj7",
+  "page": "projects",
+  "area": "Before vs. Day-30 A&H Pod",
+  "kind": "Paragraph",
+  "text": "94% Srinagar associate retention preserves domain knowledge.",
+  "long": false
+ },
+ {
+  "key": "projects-1fxl5fv",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Text",
+  "text": "Deployment Anatomy",
+  "long": false
+ },
+ {
+  "key": "projects-1b4auh8",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Heading",
+  "text": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "long": false
+ },
+ {
+  "key": "projects-l2whsi",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Text",
+  "text": "DAYS 01–04",
+  "long": false
+ },
+ {
+  "key": "projects-vtck70",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Heading",
+  "text": "SOP & Edge-Case Audit",
+  "long": false
+ },
+ {
+  "key": "projects-p01mey",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Paragraph",
+  "text": "Mapped 24 merchant rejection codes and built a visual verification checklist.",
+  "long": false
+ },
+ {
+  "key": "projects-cs1xyr",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Text",
+  "text": "DAYS 05–10",
+  "long": false
+ },
+ {
+  "key": "projects-k2r7p3",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Heading",
+  "text": "Roster & Lab Drills",
+  "long": false
+ },
+ {
+  "key": "projects-1yduwo3",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Paragraph",
+  "text": "Selected 18 analysts from 140+ Srinagar applicants via live document-triage tests.",
+  "long": false
+ },
+ {
+  "key": "projects-7x4h54",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Text",
+  "text": "DAYS 11–14",
+  "long": false
+ },
+ {
+  "key": "projects-uawxgh",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Heading",
+  "text": "Shadow Queue Launch",
+  "long": false
+ },
+ {
+  "key": "projects-18argmf",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Paragraph",
+  "text": "Processed 1,200 sandbox merchant files at 99.1% dual-scored QA accuracy.",
+  "long": false
+ },
+ {
+  "key": "projects-w3drrq",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Text",
+  "text": "DAY 21 · STEADY STATE",
+  "long": false
+ },
+ {
+  "key": "projects-1qn61jb",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Heading",
+  "text": "3.2× Throughput",
+  "long": false
+ },
+ {
+  "key": "projects-anqi3k",
+  "page": "projects",
+  "area": "How the 18-Seat KYC Pod Scaled in 21 Days",
+  "kind": "Paragraph",
+  "text": "Cleared 14,000+ backlog files and locked sub-4-hour ongoing onboarding SLA.",
+  "long": false
+ },
+ {
+  "key": "projects-11ifbkr",
+  "page": "projects",
+  "area": "How We Sustain 99.4% Audit Accuracy",
+  "kind": "Text",
+  "text": "Verification Standard",
+  "long": false
+ },
+ {
+  "key": "projects-1krkja3",
+  "page": "projects",
+  "area": "How We Sustain 99.4% Audit Accuracy",
+  "kind": "Heading",
+  "text": "How We Sustain 99.4% Audit Accuracy",
+  "long": false
+ },
+ {
+  "key": "projects-brbybl",
+  "page": "projects",
+  "area": "How We Sustain 99.4% Audit Accuracy",
+  "kind": "Paragraph",
+  "text": "Every pod operates with an independent Floor QA Desk that reports directly to client compliance leads—never hiding exceptions.",
+  "long": true
+ },
+ {
+  "key": "projects-1vj8kbe",
+  "page": "projects",
+  "area": "How We Sustain 99.4% Audit Accuracy",
+  "kind": "Text",
+  "text": "01 · BLIND DUAL-SCORING",
+  "long": false
+ },
+ {
+  "key": "projects-1po0kqk",
+  "page": "projects",
+  "area": "How We Sustain 99.4% Audit Accuracy",
+  "kind": "Heading",
+  "text": "25% Random Sample",
+  "long": false
+ },
+ {
+  "key": "projects-vsuocx",
+  "page": "projects",
+  "area": "How We Sustain 99.4% Audit Accuracy",
+  "kind": "Paragraph",
+  "text": "One in four completed tickets or calls is re-verified independently by a Floor QA Supervisor.",
+  "long": true
+ },
+ {
+  "key": "projects-1ooce01",
+  "page": "projects",
+  "area": "How We Sustain 99.4% Audit Accuracy",
+  "kind": "Text",
+  "text": "02 · SAME-SHIFT COACHING",
+  "long": false
+ },
+ {
+  "key": "projects-1xkw21k",
+  "page": "projects",
+  "area": "How We Sustain 99.4% Audit Accuracy",
+  "kind": "Heading",
+  "text": "Zero-Drift Feedback",
+  "long": false
+ },
+ {
+  "key": "projects-1s13hwn",
+  "page": "projects",
+  "area": "How We Sustain 99.4% Audit Accuracy",
+  "kind": "Paragraph",
+  "text": "Error patterns trigger immediate 15-minute floor huddles before the next shift block begins.",
+  "long": true
+ },
+ {
+  "key": "projects-j3wzvj",
+  "page": "projects",
+  "area": "Launch Your Own Verified Pod",
+  "kind": "Text",
+  "text": "Ready in 14 Days",
+  "long": false
+ },
+ {
+  "key": "projects-7hdido",
+  "page": "projects",
+  "area": "Launch Your Own Verified Pod",
+  "kind": "Heading",
+  "text": "Launch Your Own Verified Pod",
+  "long": false
+ },
+ {
+  "key": "projects-1vekmhz",
+  "page": "projects",
+  "area": "Launch Your Own Verified Pod",
+  "kind": "Paragraph",
+  "text": "Request a tailored SLA benchmark and pilot timeline for your operations team.",
+  "long": false
+ },
+ {
+  "key": "projects-1irrubq",
+  "page": "projects",
+  "area": "Launch Your Own Verified Pod",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "about-1jafxbn",
+  "page": "about",
+  "area": "Search & sharing",
+  "kind": "Page title",
+  "text": "A&H Solutions — About",
+  "long": false
+ },
+ {
+  "key": "about-a97brq",
+  "page": "about",
+  "area": "Search & sharing",
+  "kind": "Meta description",
+  "text": "Meet A&H Solutions, a multi-vertical operations and staffing company founded in 2026 and headquartered in Srinagar.",
+  "long": true
+ },
+ {
+  "key": "about-qxk0sn",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "ABOUT A&H SOLUTIONS",
+  "long": false
+ },
+ {
+  "key": "about-1j8bkyv",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Heading",
+  "text": "Built for Pan-India Execution",
+  "long": false
+ },
+ {
+  "key": "about-1kzx5ld",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "& Rapid Scale",
+  "long": false
+ },
+ {
+  "key": "about-1kjwut9",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Paragraph",
+  "text": "Established in 2026 with our headquarters in Srinagar and active operations spanning Pan-India, A&H Solutions is a multi-vertical operations, staffing, and project execution company. We bridge the gap between enterprise targets and ground-level delivery across FinTech merchant onboarding, BPO telecalling, Banking/BFSI, and Government/Semi-Government initiatives. Backed by a compliant third-party payroll system, transparent performance tracking, and a hybrid workforce model, we help brands scale nationwide while creating high-earning career opportunities across India.",
+  "long": true
+ },
+ {
+  "key": "about-1wui4fb",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Link",
+  "text": "Book Leadership Walkthrough →",
+  "long": false
+ },
+ {
+  "key": "about-sm8ne1",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Link",
+  "text": "View Verified Outcomes",
+  "long": false
+ },
+ {
+  "key": "about-pchqte",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "Karan Nagar HQ",
+  "long": false
+ },
+ {
+  "key": "about-10ql75o",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "190001",
+  "long": false
+ },
+ {
+  "key": "about-v7fbpa",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "99.4% QA",
+  "long": false
+ },
+ {
+  "key": "about-hsvxxv",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "2026",
+  "long": false
+ },
+ {
+  "key": "about-tbbay6",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "Founded in Srinagar",
+  "long": false
+ },
+ {
+  "key": "about-gavc8v",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "94%",
+  "long": false
+ },
+ {
+  "key": "about-15jylg4",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "Annual Retention",
+  "long": false
+ },
+ {
+  "key": "about-yssvig",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "99.4%",
+  "long": false
+ },
+ {
+  "key": "about-1sb2qhy",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "Dual-Scored QA",
+  "long": false
+ },
+ {
+  "key": "about-imugt0",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "14d",
+  "long": false
+ },
+ {
+  "key": "about-1rez49g",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Text",
+  "text": "Brief to Live Floor",
+  "long": false
+ },
+ {
+  "key": "about-1g9sonk",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "Ahmad Hassan",
+  "long": false
+ },
+ {
+  "key": "about-38ihdo",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "Founder & Director · Srinagar",
+  "long": false
+ },
+ {
+  "key": "about-rwrq7p",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "“Great service isn’t a slogan—it’s calibrated coaching, clean-room security, and daily telemetry practiced on every shift.”",
+  "long": true
+ },
+ {
+  "key": "about-1hbbbuz",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Link",
+  "text": "Contact the founder’s office →",
+  "long": false
+ },
+ {
+  "key": "about-e95hgt",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Heading",
+  "text": "Operating principles",
+  "long": false
+ },
+ {
+  "key": "about-19t1y3w",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "94% Annual Retention",
+  "long": false
+ },
+ {
+  "key": "about-gw4i5a",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "Structured career paths and statutory PF/ESIC benefits keep trained specialists on your account.",
+  "long": true
+ },
+ {
+  "key": "about-1mc0l8k",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "Dual-Scored Audits",
+  "long": false
+ },
+ {
+  "key": "about-12act6v",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "Floor supervisors audit calls and KYC files daily against your exact compliance rubric.",
+  "long": false
+ },
+ {
+  "key": "about-9doyty",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "NDA-Bound Floors",
+  "long": false
+ },
+ {
+  "key": "about-1ofsqax",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "Role-based CRM permissions and monitored on-site workstations protect sensitive customer data.",
+  "long": true
+ },
+ {
+  "key": "about-m4y024",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "14-Day Mobilization",
+  "long": false
+ },
+ {
+  "key": "about-vqm4m3",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Text",
+  "text": "From SOP blueprint sign-off to live production floor in two weeks.",
+  "long": false
+ },
+ {
+  "key": "about-i9c6oc",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "2026 Trajectory",
+  "long": false
+ },
+ {
+  "key": "about-1f6aesi",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Heading",
+  "text": "Built for Long-Term Accountability",
+  "long": false
+ },
+ {
+  "key": "about-1efe8f7",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "01 · Karan Nagar Hub Launch",
+  "long": false
+ },
+ {
+  "key": "about-1fojmdf",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "Q1 2026",
+  "long": false
+ },
+ {
+  "key": "about-1wzmh4t",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "02 · Fintech Clean-Room Lab",
+  "long": false
+ },
+ {
+  "key": "about-12ltous",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "Q2 2026",
+  "long": false
+ },
+ {
+  "key": "about-15gkqr3",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "03 · Telecom & BFSI Expansion",
+  "long": false
+ },
+ {
+  "key": "about-13usaip",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "Q3 2026",
+  "long": false
+ },
+ {
+  "key": "about-1551lo1",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "MILESTONE 01 · Q1 2026",
+  "long": false
+ },
+ {
+  "key": "about-9hmszj",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Heading",
+  "text": "Karan Nagar Hub Launch",
+  "long": false
+ },
+ {
+  "key": "about-1quj32m",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "Founding Cohort",
+  "long": false
+ },
+ {
+  "key": "about-7vomw2",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Paragraph",
+  "text": "Ahmad Hassan established our flagship operations floor in Karan Nagar, Srinagar 190001—combining biometric access, dual-ISP redundancy, and an in-house voice & QA training lab.",
+  "long": true
+ },
+ {
+  "key": "about-1k4nd9o",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "Key Focus",
+  "long": false
+ },
+ {
+  "key": "about-15em3l1",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "Infrastructure & SOP Rigor",
+  "long": false
+ },
+ {
+  "key": "about-1wn8zm2",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "Compliance",
+  "long": false
+ },
+ {
+  "key": "about-1bns7ls",
+  "page": "about",
+  "area": "Built for Long-Term Accountability",
+  "kind": "Text",
+  "text": "Full PF/ESIC & NDA",
+  "long": false
+ },
+ {
+  "key": "about-xtl7qn",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Text",
+  "text": "Command Structure",
+  "long": false
+ },
+ {
+  "key": "about-1waj5wu",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Heading",
+  "text": "Leadership & Floor Governance",
+  "long": false
+ },
+ {
+  "key": "about-8eut2i",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Text",
+  "text": "Founder & Director",
+  "long": false
+ },
+ {
+  "key": "about-1g9sonk-1",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Heading",
+  "text": "Ahmad Hassan",
+  "long": false
+ },
+ {
+  "key": "about-xlf5z9",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Paragraph",
+  "text": "Oversees enterprise client SLAs, SOP architecture, and Srinagar campus expansion.",
+  "long": false
+ },
+ {
+  "key": "about-dvc4ww",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Text",
+  "text": "Quality & Calibration",
+  "long": false
+ },
+ {
+  "key": "about-xxpmxa",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Heading",
+  "text": "Floor QA Desk",
+  "long": false
+ },
+ {
+  "key": "about-107rl3z",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Paragraph",
+  "text": "Runs daily dual-scored call/KYC audits and 3-day pre-launch mock simulations.",
+  "long": false
+ },
+ {
+  "key": "about-1qslrzb",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Text",
+  "text": "People & Compliance",
+  "long": false
+ },
+ {
+  "key": "about-1c6hx4z",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Heading",
+  "text": "Talent & PF/ESIC Desk",
+  "long": false
+ },
+ {
+  "key": "about-13uz6c5",
+  "page": "about",
+  "area": "Leadership & Floor Governance",
+  "kind": "Paragraph",
+  "text": "Manages regional vetting, NDA execution, and statutory payroll governance.",
+  "long": false
+ },
+ {
+  "key": "about-14iy69b",
+  "page": "about",
+  "area": "Retention Economics That Protect Your Domain Knowledge",
+  "kind": "Text",
+  "text": "Why Srinagar 190001",
+  "long": false
+ },
+ {
+  "key": "about-1osp6xi",
+  "page": "about",
+  "area": "Retention Economics That Protect Your Domain Knowledge",
+  "kind": "Heading",
+  "text": "Retention Economics That Protect Your Domain Knowledge",
+  "long": false
+ },
+ {
+  "key": "about-1qfwtu9",
+  "page": "about",
+  "area": "Retention Economics That Protect Your Domain Knowledge",
+  "kind": "Paragraph",
+  "text": "Metro BPO hubs lose 35–45% of trained agents every year, forcing clients to endlessly retrain teams. In Karan Nagar, Srinagar, our graduates stay long-term because we offer stable day shifts, statutory PF/ESIC, and clear Floor Lead progression.",
+  "long": true
+ },
+ {
+  "key": "about-3vwgov",
+  "page": "about",
+  "area": "Retention Economics That Protect Your Domain Knowledge",
+  "kind": "Text",
+  "text": "TALENT PIPELINE",
+  "long": false
+ },
+ {
+  "key": "about-24w0s0",
+  "page": "about",
+  "area": "Retention Economics That Protect Your Domain Knowledge",
+  "kind": "Heading",
+  "text": "Bilingual Graduates",
+  "long": false
+ },
+ {
+  "key": "about-9335p5",
+  "page": "about",
+  "area": "Retention Economics That Protect Your Domain Knowledge",
+  "kind": "Paragraph",
+  "text": "Fluent English, Hindi, and Urdu communication with strong commerce and fintech literacy.",
+  "long": false
+ },
+ {
+  "key": "about-xjwbil",
+  "page": "about",
+  "area": "Retention Economics That Protect Your Domain Knowledge",
+  "kind": "Text",
+  "text": "COST & STABILITY",
+  "long": false
+ },
+ {
+  "key": "about-5m6oll",
+  "page": "about",
+  "area": "Retention Economics That Protect Your Domain Knowledge",
+  "kind": "Heading",
+  "text": "94% Retention",
+  "long": false
+ },
+ {
+  "key": "about-1npeuq4",
+  "page": "about",
+  "area": "Retention Economics That Protect Your Domain Knowledge",
+  "kind": "Paragraph",
+  "text": "Consistent pod rosters mean your QA scores compound month over month.",
+  "long": false
+ },
+ {
+  "key": "about-14acgeq",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Text",
+  "text": "Campus Specifications",
+  "long": false
+ },
+ {
+  "key": "about-sbaxze",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Heading",
+  "text": "Enterprise-Grade Hub Infrastructure",
+  "long": false
+ },
+ {
+  "key": "about-03mhk2",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Text",
+  "text": "CONNECTIVITY",
+  "long": false
+ },
+ {
+  "key": "about-6au044",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Heading",
+  "text": "Dual-ISP Fiber",
+  "long": false
+ },
+ {
+  "key": "about-1ebux2m",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Paragraph",
+  "text": "Automatic failover leased lines with 99.95% floor uptime.",
+  "long": false
+ },
+ {
+  "key": "about-132biue",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Text",
+  "text": "POWER",
+  "long": false
+ },
+ {
+  "key": "about-aw10y9",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Heading",
+  "text": "UPS + DG Backup",
+  "long": false
+ },
+ {
+  "key": "about-17elq7k",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Paragraph",
+  "text": "Uninterrupted shift continuity through all weather conditions.",
+  "long": false
+ },
+ {
+  "key": "about-daseij",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Text",
+  "text": "SECURITY",
+  "long": false
+ },
+ {
+  "key": "about-2ej8zd",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Heading",
+  "text": "Biometric Wings",
+  "long": false
+ },
+ {
+  "key": "about-uukkiv",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Paragraph",
+  "text": "Isolated clean-room bays with CCTV and role-based access.",
+  "long": false
+ },
+ {
+  "key": "about-irkyoz",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Text",
+  "text": "ACOUSTICS",
+  "long": false
+ },
+ {
+  "key": "about-gr49td",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Heading",
+  "text": "Treated Voice Bays",
+  "long": false
+ },
+ {
+  "key": "about-klogq5",
+  "page": "about",
+  "area": "Enterprise-Grade Hub Infrastructure",
+  "kind": "Paragraph",
+  "text": "Noise-canceling headsets and acoustic baffles for crystal clarity.",
+  "long": false
+ },
+ {
+  "key": "about-1xi1oyu",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Text",
+  "text": "Inside Karan Nagar 190001",
+  "long": false
+ },
+ {
+  "key": "about-ykw92l",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Heading",
+  "text": "Where Discipline Meets Daily Execution",
+  "long": false
+ },
+ {
+  "key": "about-17lyniv",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Link",
+  "text": "Join Our Srinagar Team →",
+  "long": false
+ },
+ {
+  "key": "about-48k17i",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Text",
+  "text": "Clean-Room Bay",
+  "long": false
+ },
+ {
+  "key": "about-nv7uvr",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Heading",
+  "text": "Fintech & KYC Pods",
+  "long": false
+ },
+ {
+  "key": "about-16po4a",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Paragraph",
+  "text": "Isolated merchant verification bays with encrypted audit logging.",
+  "long": false
+ },
+ {
+  "key": "about-1fsyr4x",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Text",
+  "text": "Voice Operations",
+  "long": false
+ },
+ {
+  "key": "about-1ah7yp",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Heading",
+  "text": "Bilingual Care Desks",
+  "long": false
+ },
+ {
+  "key": "about-mxugy9",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Paragraph",
+  "text": "Acoustic-treated outbound stations with live supervisor coaching.",
+  "long": false
+ },
+ {
+  "key": "about-18v9eey",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Text",
+  "text": "Calibration Room",
+  "long": false
+ },
+ {
+  "key": "about-i7mehd",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Heading",
+  "text": "Daily SLA Reviews",
+  "long": false
+ },
+ {
+  "key": "about-0u1ggp",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Paragraph",
+  "text": "Joint QA scorecards and daily client telemetry briefings.",
+  "long": false
+ },
+ {
+  "key": "about-h9jcdb",
+  "page": "about",
+  "area": "Tour Our Karan Nagar Operations Hub",
+  "kind": "Text",
+  "text": "Visit or Connect",
+  "long": false
+ },
+ {
+  "key": "about-lezr9y",
+  "page": "about",
+  "area": "Tour Our Karan Nagar Operations Hub",
+  "kind": "Heading",
+  "text": "Tour Our Karan Nagar Operations Hub",
+  "long": false
+ },
+ {
+  "key": "about-1vuwkwz",
+  "page": "about",
+  "area": "Tour Our Karan Nagar Operations Hub",
+  "kind": "Paragraph",
+  "text": "Schedule a live video walkthrough with Ahmad Hassan and our floor QA leads.",
+  "long": false
+ },
+ {
+  "key": "about-1irrubq",
+  "page": "about",
+  "area": "Tour Our Karan Nagar Operations Hub",
+  "kind": "Link",
+  "text": "Get a Quote →",
+  "long": false
+ },
+ {
+  "key": "careers-1jdbwix",
+  "page": "careers",
+  "area": "Search & sharing",
+  "kind": "Page title",
+  "text": "A&H Solutions — Careers",
+  "long": false
+ },
+ {
+  "key": "careers-k4ombz",
+  "page": "careers",
+  "area": "Search & sharing",
+  "kind": "Meta description",
+  "text": "Explore current openings at the Srinagar hub and email the hiring desk about a listed role.",
+  "long": true
+ },
+ {
+  "key": "careers-1avki9m",
+  "page": "careers",
+  "area": "Hero · Build Your Career on a High-Trust Floor",
+  "kind": "Text",
+  "text": "KARAN NAGAR HUB · HIRING",
+  "long": false
+ },
+ {
+  "key": "careers-1q9g2x",
+  "page": "careers",
+  "area": "Hero · Build Your Career on a High-Trust Floor",
+  "kind": "Heading",
+  "text": "Build Your Career on",
+  "long": false
+ },
+ {
+  "key": "careers-1rbi35l",
+  "page": "careers",
+  "area": "Hero · Build Your Career on a High-Trust Floor",
+  "kind": "Text",
+  "text": "a High-Trust Floor",
+  "long": false
+ },
+ {
+  "key": "careers-0gfepi",
+  "page": "careers",
+  "area": "Hero · Build Your Career on a High-Trust Floor",
+  "kind": "Paragraph",
+  "text": "Join Srinagar’s premier enterprise operations hub with full PF/ESIC benefits, structured coaching, and clear promotion pathways to Floor Lead.",
+  "long": true
+ },
+ {
+  "key": "careers-96pcwl",
+  "page": "careers",
+  "area": "Hero · Build Your Career on a High-Trust Floor",
+  "kind": "Text",
+  "text": "BENEFITS",
+  "long": false
+ },
+ {
+  "key": "careers-1ficxql",
+  "page": "careers",
+  "area": "Hero · Build Your Career on a High-Trust Floor",
+  "kind": "Text",
+  "text": "PF & ESIC Covered",
+  "long": false
+ },
+ {
+  "key": "careers-20zjae",
+  "page": "careers",
+  "area": "Hero · Build Your Career on a High-Trust Floor",
+  "kind": "Text",
+  "text": "GROWTH",
+  "long": false
+ },
+ {
+  "key": "careers-bnxr6c",
+  "page": "careers",
+  "area": "Hero · Build Your Career on a High-Trust Floor",
+  "kind": "Text",
+  "text": "90-Day QA Track",
+  "long": false
+ },
+ {
+  "key": "careers-bjb4h2",
+  "page": "careers",
+  "area": "Hero · Build Your Career on a High-Trust Floor",
+  "kind": "Text",
+  "text": "LOCATION",
+  "long": false
+ },
+ {
+  "key": "careers-1ivv8bu",
+  "page": "careers",
+  "area": "Hero · Build Your Career on a High-Trust Floor",
+  "kind": "Text",
+  "text": "Karan Nagar, 190001",
+  "long": false
+ },
+ {
+  "key": "careers-yj66pt",
+  "page": "careers",
+  "area": "Current Srinagar Roles",
+  "kind": "Text",
+  "text": "Open Positions",
+  "long": false
+ },
+ {
+  "key": "careers-zbp7ka",
+  "page": "careers",
+  "area": "Current Srinagar Roles",
+  "kind": "Heading",
+  "text": "Current Srinagar Roles",
+  "long": false
+ },
+ {
+  "key": "careers-xzcidh",
+  "page": "careers",
+  "area": "Current Srinagar Roles",
+  "kind": "Button",
+  "text": "All Roles",
+  "long": false
+ },
+ {
+  "key": "careers-1ahoaq7",
+  "page": "careers",
+  "area": "Current Srinagar Roles",
+  "kind": "Button",
+  "text": "Operations",
+  "long": false
+ },
+ {
+  "key": "careers-jaoe5e",
+  "page": "careers",
+  "area": "Current Srinagar Roles",
+  "kind": "Button",
+  "text": "Quality & Training",
+  "long": false
+ },
+ {
+  "key": "careers-1uxrkd",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Text",
+  "text": "Hiring Process",
+  "long": false
+ },
+ {
+  "key": "careers-1yfmc5z",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Heading",
+  "text": "From Application to Floor in 7 Days",
+  "long": false
+ },
+ {
+  "key": "careers-xcfe58",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Text",
+  "text": "Stage 01 · Day 1",
+  "long": false
+ },
+ {
+  "key": "careers-155q52l",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Heading",
+  "text": "Voice & Aptitude Screen",
+  "long": false
+ },
+ {
+  "key": "careers-1ik4ix2",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Paragraph",
+  "text": "15-minute clarity, typing accuracy, and scenario-triage assessment at our Karan Nagar hub.",
+  "long": false
+ },
+ {
+  "key": "careers-1wz93ee",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Text",
+  "text": "Stage 02 · Days 2–4",
+  "long": false
+ },
+ {
+  "key": "careers-1g3fk15",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Heading",
+  "text": "Paid 3-Day Calibration",
+  "long": false
+ },
+ {
+  "key": "careers-xbglr3",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Paragraph",
+  "text": "Hands-on SOP training and mock-queue drills led by our Floor QA Supervisors.",
+  "long": false
+ },
+ {
+  "key": "careers-uuce2k",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Text",
+  "text": "Stage 03 · Day 7",
+  "long": false
+ },
+ {
+  "key": "careers-sf674b",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Heading",
+  "text": "Live Pod Placement",
+  "long": false
+ },
+ {
+  "key": "careers-xxwzz6",
+  "page": "careers",
+  "area": "From Application to Floor in 7 Days",
+  "kind": "Paragraph",
+  "text": "Full-time onboarding with PF/ESIC enrollment, NDA sign-off, and dedicated pod assignment.",
+  "long": false
+ },
+ {
+  "key": "careers-1utt7yl",
+  "page": "careers",
+  "area": "Day-Shift Stability & Merit Promotions",
+  "kind": "Text",
+  "text": "Why Associates Stay",
+  "long": false
+ },
+ {
+  "key": "careers-1lvye4e",
+  "page": "careers",
+  "area": "Day-Shift Stability & Merit Promotions",
+  "kind": "Heading",
+  "text": "Day-Shift Stability & Merit Promotions",
+  "long": false
+ },
+ {
+  "key": "careers-1aiachk",
+  "page": "careers",
+  "area": "Day-Shift Stability & Merit Promotions",
+  "kind": "Paragraph",
+  "text": "94% of our team stays year-over-year thanks to predictable day shifts, on-time statutory payroll, and internal promotions into QA and Floor Lead roles.",
+  "long": true
+ },
+ {
+  "key": "careers-1qdrpe3",
+  "page": "careers",
+  "area": "Day-Shift Stability & Merit Promotions",
+  "kind": "Link",
+  "text": "Email Your Resume →",
+  "long": false
+ },
+ {
+  "key": "careers-1c52410",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Text",
+  "text": "Career Progression",
+  "long": false
+ },
+ {
+  "key": "careers-1dzdtdu",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Heading",
+  "text": "Transparent Growth from Day 1 to Floor Lead",
+  "long": false
+ },
+ {
+  "key": "careers-zvv48b",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Text",
+  "text": "MONTHS 01–03",
+  "long": false
+ },
+ {
+  "key": "careers-1j7fca5",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Heading",
+  "text": "Operations Associate",
+  "long": false
+ },
+ {
+  "key": "careers-mubb75",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Paragraph",
+  "text": "Paid calibration, full PF/ESIC enrollment, and day-shift pod onboarding.",
+  "long": false
+ },
+ {
+  "key": "careers-1oy86jx",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Text",
+  "text": "MONTHS 04–06",
+  "long": false
+ },
+ {
+  "key": "careers-1xe2tf6",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Heading",
+  "text": "Senior Specialist",
+  "long": false
+ },
+ {
+  "key": "careers-buq6w7",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Paragraph",
+  "text": "Merit-based SLA incentives and complex exception-handling authority.",
+  "long": false
+ },
+ {
+  "key": "careers-1k9gk9j",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Text",
+  "text": "MONTHS 07–12",
+  "long": false
+ },
+ {
+  "key": "careers-ak5n85",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Heading",
+  "text": "Floor QA Supervisor",
+  "long": false
+ },
+ {
+  "key": "careers-66r1qf",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Paragraph",
+  "text": "Lead dual-scored audits and coach new cohort waves in Karan Nagar.",
+  "long": false
+ },
+ {
+  "key": "careers-1eqt34s",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Text",
+  "text": "YEAR 1+",
+  "long": false
+ },
+ {
+  "key": "careers-bbp2ne",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Heading",
+  "text": "Dedicated Pod Manager",
+  "long": false
+ },
+ {
+  "key": "careers-68odf8",
+  "page": "careers",
+  "area": "Transparent Growth from Day 1 to Floor Lead",
+  "kind": "Paragraph",
+  "text": "Own client SLA digests, shift rosters, and multi-pod expansion.",
+  "long": false
+ },
+ {
+  "key": "careers-c5fuz1",
+  "page": "careers",
+  "area": "Voices from Our Srinagar Team",
+  "kind": "Text",
+  "text": "Karan Nagar Floor",
+  "long": false
+ },
+ {
+  "key": "careers-lmxzpa",
+  "page": "careers",
+  "area": "Voices from Our Srinagar Team",
+  "kind": "Heading",
+  "text": "Voices from Our Srinagar Team",
+  "long": false
+ },
+ {
+  "key": "careers-utz4jh",
+  "page": "careers",
+  "area": "Voices from Our Srinagar Team",
+  "kind": "Paragraph",
+  "text": "“I joined as a KYC Verification Specialist and moved into Floor QA within four months. Having predictable day shifts in Srinagar makes a huge difference.”",
+  "long": true
+ },
+ {
+  "key": "careers-1ovtikn",
+  "page": "careers",
+  "area": "Voices from Our Srinagar Team",
+  "kind": "Text",
+  "text": "Floor QA Lead · Fintech Verification Pod",
+  "long": false
+ },
+ {
+  "key": "careers-1w5zsgm",
+  "page": "careers",
+  "area": "Voices from Our Srinagar Team",
+  "kind": "Paragraph",
+  "text": "“Every rubric is crystal clear—we know our daily targets, get immediate coaching, and never have to guess where we stand.”",
+  "long": true
+ },
+ {
+  "key": "careers-2u9435",
+  "page": "careers",
+  "area": "Voices from Our Srinagar Team",
+  "kind": "Text",
+  "text": "Senior Retention Executive · Telecom Care Pod",
+  "long": false
+ },
+ {
+  "key": "contact-h792c2",
+  "page": "contact",
+  "area": "Search & sharing",
+  "kind": "Page title",
+  "text": "A&H Solutions — Contact",
+  "long": false
+ },
+ {
+  "key": "contact-wvx7nv",
+  "page": "contact",
+  "area": "Search & sharing",
+  "kind": "Meta description",
+  "text": "Request a project quote for field, remote or hub operations across India, or contact the Srinagar headquarters.",
+  "long": true
+ },
+ {
+  "key": "contact-90mpfr",
+  "page": "contact",
+  "area": "Hero · Request a Custom Pod Proposal",
+  "kind": "Text",
+  "text": "14-DAY LAUNCH DESK",
+  "long": false
+ },
+ {
+  "key": "contact-s4mz98",
+  "page": "contact",
+  "area": "Hero · Request a Custom Pod Proposal",
+  "kind": "Heading",
+  "text": "Request a Custom",
+  "long": false
+ },
+ {
+  "key": "contact-1trueyq",
+  "page": "contact",
+  "area": "Hero · Request a Custom Pod Proposal",
+  "kind": "Text",
+  "text": "Pod Proposal",
+  "long": false
+ },
+ {
+  "key": "contact-1ef9jd0",
+  "page": "contact",
+  "area": "Hero · Request a Custom Pod Proposal",
+  "kind": "Paragraph",
+  "text": "Email your project brief to",
+  "long": false
+ },
+ {
+  "key": "contact-afkw3u",
+  "page": "contact",
+  "area": "Hero · Request a Custom Pod Proposal",
+  "kind": "Link",
+  "text": "hello@aandhsolutions.in",
+  "long": false
+ },
+ {
+  "key": "contact-113cilo",
+  "page": "contact",
+  "area": "Hero · Request a Custom Pod Proposal",
+  "kind": "Paragraph",
+  "text": "or call",
+  "long": false
+ },
+ {
+  "key": "contact-57lxeh",
+  "page": "contact",
+  "area": "Hero · Request a Custom Pod Proposal",
+  "kind": "Link",
+  "text": "91035 47706",
+  "long": false
+ },
+ {
+  "key": "contact-1l3376n",
+  "page": "contact",
+  "area": "Hero · Request a Custom Pod Proposal",
+  "kind": "Paragraph",
+  "text": ". Use the form below to prepare a draft in your email app.",
+  "long": false
+ },
+ {
+  "key": "contact-1qapdhm",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Inquiry Type",
+  "long": false
+ },
+ {
+  "key": "contact-nnbmgt",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Button",
+  "text": "Request Pod Quote",
+  "long": false
+ },
+ {
+  "key": "contact-8qdjwp",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Button",
+  "text": "Book Hub Walkthrough",
+  "long": false
+ },
+ {
+  "key": "contact-u9bq7i",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Button",
+  "text": "General & Partnerships",
+  "long": false
+ },
+ {
+  "key": "contact-1k3wqk5",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Form label",
+  "text": "Full Name *",
+  "long": false
+ },
+ {
+  "key": "contact-1lvckpi",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Form label",
+  "text": "Work Email *",
+  "long": false
+ },
+ {
+  "key": "contact-pki13y",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Form label",
+  "text": "Phone / WhatsApp *",
+  "long": false
+ },
+ {
+  "key": "contact-u1bp2c",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Form label",
+  "text": "Company & Role *",
+  "long": false
+ },
+ {
+  "key": "contact-1uv8lfm",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Form label",
+  "text": "Primary Practice",
+  "long": false
+ },
+ {
+  "key": "contact-2ipg3e",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "FinTech & Merchant Operations",
+  "long": false
+ },
+ {
+  "key": "contact-kor4ra",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "BPO & Outbound Telecalling",
+  "long": false
+ },
+ {
+  "key": "contact-1cs9dia",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Banking, BFSI & Financial Distribution",
+  "long": false
+ },
+ {
+  "key": "contact-mhgrw2",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Government, Semi-Government & MSME Projects",
+  "long": false
+ },
+ {
+  "key": "contact-x6ycgt",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Form label",
+  "text": "Pod Size",
+  "long": false
+ },
+ {
+  "key": "contact-k9m5l2",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "10 Seats (Pilot Pod)",
+  "long": false
+ },
+ {
+  "key": "contact-euky2l",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "25 Seats (Growth Pod)",
+  "long": false
+ },
+ {
+  "key": "contact-1nsqymt",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "50+ Seats (Enterprise Floor)",
+  "long": false
+ },
+ {
+  "key": "contact-1amqs3f",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Custom Headcount",
+  "long": false
+ },
+ {
+  "key": "contact-1d1r2ht",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Form label",
+  "text": "Target Launch Window",
+  "long": false
+ },
+ {
+  "key": "contact-h3rthw",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Immediate (14-Day Mobilization)",
+  "long": false
+ },
+ {
+  "key": "contact-yfxbaw",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Within 30 Days",
+  "long": false
+ },
+ {
+  "key": "contact-60e6ik",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Next Quarter",
+  "long": false
+ },
+ {
+  "key": "contact-1cuzufi",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Form label",
+  "text": "Commercial Model",
+  "long": false
+ },
+ {
+  "key": "contact-1b5luu8",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Dedicated Seat Pod",
+  "long": false
+ },
+ {
+  "key": "contact-1r727t4",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Managed SLA Outcome",
+  "long": false
+ },
+ {
+  "key": "contact-182d4ep",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Build-Operate-Scale",
+  "long": false
+ },
+ {
+  "key": "contact-lmdofj",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Form label",
+  "text": "States, districts & delivery mode",
+  "long": false
+ },
+ {
+  "key": "contact-rfp7rx",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Form label",
+  "text": "Operations Brief & Target SLAs",
+  "long": false
+ },
+ {
+  "key": "contact-1e8762c",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Send a mutual NDA prior to our discovery walkthrough",
+  "long": false
+ },
+ {
+  "key": "contact-mmcfw6",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "I agree to A and H Solutions’ Privacy Policy for proposal follow-up",
+  "long": false
+ },
+ {
+  "key": "contact-we8esg",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Button",
+  "text": "Open Email Draft →",
+  "long": false
+ },
+ {
+  "key": "contact-vetz5i",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Paragraph",
+  "text": "Send the draft from your email app. If it did not open, email hello@aandhsolutions.in directly.",
+  "long": true
+ },
+ {
+  "key": "contact-1mx5fby",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Headquarters",
+  "long": false
+ },
+ {
+  "key": "contact-xcjnaq",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Heading",
+  "text": "Karan Nagar, Srinagar",
+  "long": false
+ },
+ {
+  "key": "contact-1cr2slv",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Paragraph",
+  "text": "A and H Solutions · Karan Nagar, Srinagar 190001, Jammu & Kashmir",
+  "long": false
+ },
+ {
+  "key": "contact-k534ui",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "EMAIL: hello@aandhsolutions.in",
+  "long": false
+ },
+ {
+  "key": "contact-1uqfbs6",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "HOURS: Mon–Sat · 09:00–20:00 IST",
+  "long": false
+ },
+ {
+  "key": "contact-1g24ned",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "SLA RESPONSE: Under 24 Hours",
+  "long": false
+ },
+ {
+  "key": "contact-u7xfy4",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Direct Channels",
+  "long": false
+ },
+ {
+  "key": "contact-7eu9wh",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Enterprise SLA Desk",
+  "long": false
+ },
+ {
+  "key": "contact-afkw3u-1",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "hello@aandhsolutions.in",
+  "long": false
+ },
+ {
+  "key": "contact-ygtfzn",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "< 2h",
+  "long": false
+ },
+ {
+  "key": "contact-mp889w",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Executive Leadership",
+  "long": false
+ },
+ {
+  "key": "contact-1t5ktkq",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Ahmad Hassan · Founder",
+  "long": false
+ },
+ {
+  "key": "contact-10l6loh",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "24h",
+  "long": false
+ },
+ {
+  "key": "contact-1o3e17n",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "Talent & Hiring Desk",
+  "long": false
+ },
+ {
+  "key": "contact-m2qoe5",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "careers@aandhsolutions.in",
+  "long": false
+ },
+ {
+  "key": "contact-1mc9zez",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Text",
+  "text": "48h",
+  "long": false
+ },
+ {
+  "key": "contact-1a1vs1r",
+  "page": "contact",
+  "area": "Visit Karan Nagar, Srinagar 190001",
+  "kind": "Text",
+  "text": "Location & Campus Map",
+  "long": false
+ },
+ {
+  "key": "contact-ppa5s2",
+  "page": "contact",
+  "area": "Visit Karan Nagar, Srinagar 190001",
+  "kind": "Heading",
+  "text": "Visit Karan Nagar, Srinagar 190001",
+  "long": false
+ },
+ {
+  "key": "contact-o05819",
+  "page": "contact",
+  "area": "Visit Karan Nagar, Srinagar 190001",
+  "kind": "Paragraph",
+  "text": "Select a landmark pin on the map to inspect transit times, visitor access, and nearby hubs around our Srinagar operations floor.",
+  "long": true
+ },
+ {
+  "key": "contact-9ddn9d",
+  "page": "contact",
+  "area": "Visit Karan Nagar, Srinagar 190001",
+  "kind": "Text",
+  "text": "SELECTED PIN · HQ",
+  "long": false
+ },
+ {
+  "key": "contact-5aosjr",
+  "page": "contact",
+  "area": "Visit Karan Nagar, Srinagar 190001",
+  "kind": "Heading",
+  "text": "A&H Operations Hub",
+  "long": false
+ },
+ {
+  "key": "contact-1m8zfdw",
+  "page": "contact",
+  "area": "Visit Karan Nagar, Srinagar 190001",
+  "kind": "Paragraph",
+  "text": "Karan Nagar, Srinagar 190001 · Clean-room floors, visitor briefing suite & biometric entry.",
+  "long": true
+ },
+ {
+  "key": "contact-1744gql",
+  "page": "contact",
+  "area": "Visit Karan Nagar, Srinagar 190001",
+  "kind": "Button",
+  "text": "A&H Hub",
+  "long": false
+ },
+ {
+  "key": "contact-1sgdtac",
+  "page": "contact",
+  "area": "Visit Karan Nagar, Srinagar 190001",
+  "kind": "Button",
+  "text": "Lal Chowk",
+  "long": false
+ },
+ {
+  "key": "contact-rhx7eu",
+  "page": "contact",
+  "area": "Visit Karan Nagar, Srinagar 190001",
+  "kind": "Button",
+  "text": "Airport (SXR)",
+  "long": false
+ },
+ {
+  "key": "contact-f3gx4p",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Text",
+  "text": "Global Shift Overlap",
+  "long": false
+ },
+ {
+  "key": "contact-bbrl4v",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Heading",
+  "text": "Operational Windows from Srinagar",
+  "long": false
+ },
+ {
+  "key": "contact-ilqc8y",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Text",
+  "text": "India Standard Time",
+  "long": false
+ },
+ {
+  "key": "contact-7b83zk",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Heading",
+  "text": "09:00 – 21:00 IST",
+  "long": false
+ },
+ {
+  "key": "contact-avm7e1",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Paragraph",
+  "text": "Full domestic voice, fintech KYC, and NBFC support coverage.",
+  "long": false
+ },
+ {
+  "key": "contact-19u62c7",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Text",
+  "text": "UK / EMEA Overlap",
+  "long": false
+ },
+ {
+  "key": "contact-1lakk5u",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Heading",
+  "text": "13:30 – 22:30 IST",
+  "long": false
+ },
+ {
+  "key": "contact-1jo29qm",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Paragraph",
+  "text": "Seamless afternoon-to-evening overlap for London & Dubai teams.",
+  "long": false
+ },
+ {
+  "key": "contact-j9s3vg",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Text",
+  "text": "Weekend & SLA Surge",
+  "long": false
+ },
+ {
+  "key": "contact-1xu9vvt",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Heading",
+  "text": "Mon–Sat Rotational",
+  "long": false
+ },
+ {
+  "key": "contact-1qdyxe4",
+  "page": "contact",
+  "area": "Operational Windows from Srinagar",
+  "kind": "Paragraph",
+  "text": "6-day rotational coverage for high-volume merchant onboarding queues.",
+  "long": false
+ },
+ {
+  "key": "contact-1sint9v",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Text",
+  "text": "Zero-Friction Kickoff",
+  "long": false
+ },
+ {
+  "key": "contact-1ot22z7",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Heading",
+  "text": "What to Prepare for Your Discovery Call",
+  "long": false
+ },
+ {
+  "key": "contact-1m880uj",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Text",
+  "text": "01 · VOLUME",
+  "long": false
+ },
+ {
+  "key": "contact-1g4j90u",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Heading",
+  "text": "Daily Queue Size",
+  "long": false
+ },
+ {
+  "key": "contact-1bfctz2",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Paragraph",
+  "text": "Average daily calls, KYC files, or loan applications to size your pod.",
+  "long": false
+ },
+ {
+  "key": "contact-ak8qb0",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Text",
+  "text": "02 · TOOLING",
+  "long": false
+ },
+ {
+  "key": "contact-tqemlh",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Heading",
+  "text": "CRM & VPN Stack",
+  "long": false
+ },
+ {
+  "key": "contact-1naee2w",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Paragraph",
+  "text": "Salesforce, HubSpot, Freshdesk, or custom portal access requirements.",
+  "long": false
+ },
+ {
+  "key": "contact-1et299x",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Text",
+  "text": "03 · LANGUAGE",
+  "long": false
+ },
+ {
+  "key": "contact-1wn2c63",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Heading",
+  "text": "Fluency Mix",
+  "long": false
+ },
+ {
+  "key": "contact-eyyxx9",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Paragraph",
+  "text": "English, Hindi, or regional bilingual calibration needs.",
+  "long": false
+ },
+ {
+  "key": "contact-27c1qj",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Text",
+  "text": "04 · SLA TARGET",
+  "long": false
+ },
+ {
+  "key": "contact-1l3yoxx",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Heading",
+  "text": "Turnaround & QA",
+  "long": false
+ },
+ {
+  "key": "contact-obf7s2",
+  "page": "contact",
+  "area": "What to Prepare for Your Discovery Call",
+  "kind": "Paragraph",
+  "text": "Target response times and compliance accuracy thresholds.",
+  "long": false
+ },
+ {
+  "key": "contact-1ckettj",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Text",
+  "text": "What Happens Next",
+  "long": false
+ },
+ {
+  "key": "contact-9ufgr2",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Heading",
+  "text": "From Inquiry to Blueprint in 24 Hours",
+  "long": false
+ },
+ {
+  "key": "contact-1p25pq2",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Text",
+  "text": "Step 01 · 2 Hours",
+  "long": false
+ },
+ {
+  "key": "contact-1am5jx0",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Heading",
+  "text": "Scope & NDA Triage",
+  "long": false
+ },
+ {
+  "key": "contact-1ktvw9s",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Paragraph",
+  "text": "Our operations lead reviews your workflow brief and dispatches a mutual NDA if requested.",
+  "long": false
+ },
+ {
+  "key": "contact-fbzria",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Text",
+  "text": "Step 02 · 12 Hours",
+  "long": false
+ },
+ {
+  "key": "contact-1h5ent5",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Heading",
+  "text": "SLA & Seat Matrix",
+  "long": false
+ },
+ {
+  "key": "contact-ja716z",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Paragraph",
+  "text": "We prepare shift schedules, per-seat or per-outcome pricing, and anonymized QA sample rubrics.",
+  "long": true
+ },
+ {
+  "key": "contact-192skrq",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Text",
+  "text": "Step 03 · 24 Hours",
+  "long": false
+ },
+ {
+  "key": "contact-1n6kw0i",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Heading",
+  "text": "Live Hub Walkthrough",
+  "long": false
+ },
+ {
+  "key": "contact-17op6sb",
+  "page": "contact",
+  "area": "From Inquiry to Blueprint in 24 Hours",
+  "kind": "Paragraph",
+  "text": "Meet Ahmad Hassan and our floor supervisors to lock your 14-day mobilization calendar.",
+  "long": false
+ },
+ {
+  "key": "contact-8gidsf",
+  "page": "contact",
+  "area": "Procurement & Visit Questions",
+  "kind": "Text",
+  "text": "Quick Answers",
+  "long": false
+ },
+ {
+  "key": "contact-9bu2b1",
+  "page": "contact",
+  "area": "Procurement & Visit Questions",
+  "kind": "Heading",
+  "text": "Procurement & Visit Questions",
+  "long": false
+ },
+ {
+  "key": "contact-5vymvu",
+  "page": "contact",
+  "area": "Procurement & Visit Questions",
+  "kind": "Text",
+  "text": "What is the minimum seat count for a pilot pod?",
+  "long": false
+ },
+ {
+  "key": "contact-rldwia",
+  "page": "contact",
+  "area": "Procurement & Visit Questions",
+  "kind": "Paragraph",
+  "text": "Pilot pods start at 10 dedicated seats, including a shared Floor QA Lead and daily telemetry reporting.",
+  "long": true
+ },
+ {
+  "key": "contact-1gttu61",
+  "page": "contact",
+  "area": "Procurement & Visit Questions",
+  "kind": "Text",
+  "text": "Can our compliance team visit the Karan Nagar hub?",
+  "long": false
+ },
+ {
+  "key": "contact-12j4fd1",
+  "page": "contact",
+  "area": "Procurement & Visit Questions",
+  "kind": "Paragraph",
+  "text": "Yes. Enterprise clients are welcome to inspect our clean-room floors in Karan Nagar, Srinagar 190001 by appointment.",
+  "long": true
+ },
+ {
+  "key": "legal-qhyh65",
+  "page": "legal",
+  "area": "Search & sharing",
+  "kind": "Page title",
+  "text": "A&H Solutions — Privacy, Terms & Site Directory",
+  "long": false
+ },
+ {
+  "key": "legal-48722n",
+  "page": "legal",
+  "area": "Search & sharing",
+  "kind": "Meta description",
+  "text": "Read the privacy, terms and data-handling information for A&H Solutions and find the site directory.",
+  "long": true
+ },
+ {
+  "key": "legal-14k89yg",
+  "page": "legal",
+  "area": "Hero · Privacy, Terms & Site Directory",
+  "kind": "Text",
+  "text": "GOVERNANCE & DIRECTORY",
+  "long": false
+ },
+ {
+  "key": "legal-7vye0s",
+  "page": "legal",
+  "area": "Hero · Privacy, Terms & Site Directory",
+  "kind": "Heading",
+  "text": "Privacy, Terms &",
+  "long": false
+ },
+ {
+  "key": "legal-193b5l5",
+  "page": "legal",
+  "area": "Hero · Privacy, Terms & Site Directory",
+  "kind": "Text",
+  "text": "Site Directory",
+  "long": false
+ },
+ {
+  "key": "legal-1onfkn3",
+  "page": "legal",
+  "area": "Hero · Privacy, Terms & Site Directory",
+  "kind": "Paragraph",
+  "text": "Clean-room data governance standards, statutory compliance disclosures, and full navigation for A and H Solutions.",
+  "long": true
+ },
+ {
+  "key": "legal-ab2tcv",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Button",
+  "text": "Privacy Policy",
+  "long": false
+ },
+ {
+  "key": "legal-1b09hn6",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Button",
+  "text": "Terms of Service",
+  "long": false
+ },
+ {
+  "key": "legal-19zpg3j",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Button",
+  "text": "NDA & Clean-Room",
+  "long": false
+ },
+ {
+  "key": "legal-cti54f",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Heading",
+  "text": "Privacy & Data Protection (2026)",
+  "long": false
+ },
+ {
+  "key": "legal-1273inr",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "A and H Solutions processes enterprise client and applicant data strictly for contracted operations delivery, statutory payroll governance (PF/ESIC), and SLA auditing.",
+  "long": true
+ },
+ {
+  "key": "legal-e4xa9x",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "Our Karan Nagar, Srinagar facility uses role-based, monitored workstations for CRM and KYC work and prohibits unauthorized local storage. For field or work-from-home assignments, ask the operations desk which workflows and access arrangements apply.",
+  "long": true
+ },
+ {
+  "key": "legal-j5h45y",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Text",
+  "text": "Statutory",
+  "long": false
+ },
+ {
+  "key": "legal-1kwbjwd",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Heading",
+  "text": "PF & ESIC Registered",
+  "long": false
+ },
+ {
+  "key": "legal-1826ily",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "Monthly statutory filings included in every dedicated pod MSA.",
+  "long": false
+ },
+ {
+  "key": "legal-1i3q76j",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Text",
+  "text": "Security",
+  "long": false
+ },
+ {
+  "key": "legal-btqv0s",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Heading",
+  "text": "Biometric Clean-Room",
+  "long": false
+ },
+ {
+  "key": "legal-e87i98",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "Zero-trust workstation policies and encrypted audit trails.",
+  "long": false
+ },
+ {
+  "key": "legal-1v55va4",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Text",
+  "text": "Cadence",
+  "long": false
+ },
+ {
+  "key": "legal-1x0qvt3",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Heading",
+  "text": "Quarterly SLA Reviews",
+  "long": false
+ },
+ {
+  "key": "legal-vfegjx",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "Executive compliance sign-offs led by Ahmad Hassan.",
+  "long": false
+ },
+ {
+  "key": "legal-m3ones",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Text",
+  "text": "Data Governance Matrix",
+  "long": false
+ },
+ {
+  "key": "legal-l1kbe8",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Workflow Category",
+  "long": false
+ },
+ {
+  "key": "legal-1rysdlg",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Storage Policy",
+  "long": false
+ },
+ {
+  "key": "legal-ksmo62",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Access Control",
+  "long": false
+ },
+ {
+  "key": "legal-1v3ujap",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Retention",
+  "long": false
+ },
+ {
+  "key": "legal-p61u6v",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Fintech Merchant KYC",
+  "long": false
+ },
+ {
+  "key": "legal-1o30t7h",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Zero Local Storage",
+  "long": false
+ },
+ {
+  "key": "legal-i12huj",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Role-Based VDI / VPN",
+  "long": false
+ },
+ {
+  "key": "legal-1w3xs28",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Client-Hosted Only",
+  "long": false
+ },
+ {
+  "key": "legal-1x5nevh",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Voice & QA Recordings",
+  "long": false
+ },
+ {
+  "key": "legal-cunbw2",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Encrypted Cloud Vault",
+  "long": false
+ },
+ {
+  "key": "legal-18qtswb",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "QA Lead & Client Audit",
+  "long": false
+ },
+ {
+  "key": "legal-1ripg8",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Per MSA Schedule",
+  "long": false
+ },
+ {
+  "key": "legal-mowr5c",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Applicant & Payroll Records",
+  "long": false
+ },
+ {
+  "key": "legal-1b2ylor",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "HRMS Encrypted",
+  "long": false
+ },
+ {
+  "key": "legal-1gfjs8d",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "HR & Statutory Desk",
+  "long": false
+ },
+ {
+  "key": "legal-yylnw1",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Table cell",
+  "text": "Statutory PF/ESIC Term",
+  "long": false
+ },
+ {
+  "key": "legal-36kx5y",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Text",
+  "text": "Compliance & Grievance Officer",
+  "long": false
+ },
+ {
+  "key": "legal-1rh4pa8",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Heading",
+  "text": "Direct Escalation Desk · Ahmad Hassan",
+  "long": false
+ },
+ {
+  "key": "legal-5ehf1h",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "Karan Nagar, Srinagar 190001 · hello@aandhsolutions.in · 24h SLA response",
+  "long": false
+ },
+ {
+  "key": "legal-18kz66a",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Link",
+  "text": "Contact Desk →",
+  "long": false
+ },
+ {
+  "key": "legal-1wt7zj5",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Text",
+  "text": "Complete Sitemap",
+  "long": false
+ },
+ {
+  "key": "legal-tc5xaa",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Link",
+  "text": "01 · Home",
+  "long": false
+ },
+ {
+  "key": "legal-ku4zri",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Link",
+  "text": "02 · Services",
+  "long": false
+ },
+ {
+  "key": "legal-1lxhwh5",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Link",
+  "text": "03 · Projects",
+  "long": false
+ },
+ {
+  "key": "legal-0kyerf",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Link",
+  "text": "04 · About Us",
+  "long": false
+ },
+ {
+  "key": "legal-1ivr3vc",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Link",
+  "text": "05 · Careers",
+  "long": false
+ },
+ {
+  "key": "legal-1fnhyvk",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Link",
+  "text": "06 · Contact & Quote",
+  "long": false
+ }
+]

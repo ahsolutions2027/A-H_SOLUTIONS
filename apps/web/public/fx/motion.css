@@ -1,0 +1,94 @@
+/* A&H Solutions motion layer: additive styles only. Palette and type come from the page (navy #0E2235, gold #D9A426, coral #C83E1D). */
+
+/* Cross-page transitions (Chromium, Safari 18.2+). Other browsers navigate normally. */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: fx-leave .22s cubic-bezier(.4, 0, 1, 1) both; }
+::view-transition-new(root) { animation: fx-enter .5s cubic-bezier(.16, 1, .3, 1) both; }
+@keyframes fx-leave { to { opacity: 0; transform: translateY(-6px); } }
+@keyframes fx-enter { from { opacity: 0; transform: translateY(14px); } }
+
+/* Base polish */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 88px; }
+body { -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: rgba(217, 164, 38, .18); overflow-x: clip; }
+img { max-width: 100%; }
+/* Grid items may shrink below their content width: stops forms and cards pushing the page sideways on phones */
+.grid > * { min-width: 0; }
+/* Long addresses (emails) wrap instead of pushing neighbours out of the row */
+.font-mono { overflow-wrap: anywhere; }
+::selection { background: #D9A426; color: #1E1A00; }
+:focus-visible { outline: 2px solid #D9A426; outline-offset: 3px; border-radius: 6px; }
+a, button { touch-action: manipulation; }
+
+/* Smooth-scroll library requirements */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* Skip link */
+.fx-skip { position: fixed; left: 12px; top: -64px; z-index: 100; background: #0E2235; color: #fff; padding: 10px 16px; border-radius: 999px; font-weight: 700; font-size: 14px; transition: top .2s; }
+.fx-skip:focus { top: 12px; }
+
+/* Reading progress */
+.fx-progress { position: fixed; left: 0; top: 0; height: 3px; width: 100%; background: linear-gradient(90deg, #D9A426, #C83E1D); transform: scaleX(0); transform-origin: 0 50%; z-index: 90; pointer-events: none; }
+
+/* Header: elevation once scrolled, sticky + smart-hide on small screens */
+.fx-header { transition: box-shadow .35s ease, background-color .35s ease, transform .4s cubic-bezier(.16, 1, .3, 1); }
+.fx-header.fx-scrolled { box-shadow: 0 10px 30px -18px rgba(14, 34, 53, .35); background-color: rgba(255, 255, 255, .92); -webkit-backdrop-filter: saturate(160%) blur(14px); backdrop-filter: saturate(160%) blur(14px); }
+@media (max-width: 1023px) {
+  .fx-on .fx-header { position: sticky; top: 0; }
+  .fx-on .fx-header.fx-hide { transform: translateY(-100%); }
+}
+header nav a { position: relative; }
+header nav a::after { content: ""; position: absolute; left: 0; right: 0; bottom: -7px; height: 2px; background: #D9A426; transform: scaleX(0); transform-origin: 0 50%; transition: transform .35s cubic-bezier(.16, 1, .3, 1); }
+header nav a:hover::after, header nav a:focus-visible::after { transform: scaleX(1); }
+
+/* Hero network canvas */
+.fx-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+
+/* Buttons: light sweep */
+.fx-shine { position: relative; overflow: hidden; isolation: isolate; will-change: transform; }
+.fx-shine::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(105deg, transparent 30%, rgba(255, 255, 255, .38) 50%, transparent 70%); transform: translateX(-130%); transition: transform .7s cubic-bezier(.16, 1, .3, 1); }
+.fx-shine:hover::after { transform: translateX(130%); }
+
+/* Cards: cursor spotlight */
+.fx-spot { position: relative; }
+.fx-spot::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .35s; background: radial-gradient(440px circle at var(--mx, 50%) var(--my, 50%), rgba(217, 164, 38, .12), transparent 46%); }
+.fx-spot:hover::after { opacity: 1; }
+.fx-busy, .fx-intro .card-3d, .fx-intro .card-3d-dark { transition: none !important; }
+
+/* Live indicator */
+.fx-live::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 6px; border-radius: 50%; background: #1f9d55; box-shadow: 0 0 0 0 rgba(31, 157, 85, .55); animation: fx-ping 1.8s infinite; vertical-align: 1px; }
+@keyframes fx-ping { 70% { box-shadow: 0 0 0 7px rgba(31, 157, 85, 0); } 100% { box-shadow: 0 0 0 0 rgba(31, 157, 85, 0); } }
+
+/* Small phones: the header row (logo + quote button + menu) overflowed below ~400px */
+@media (max-width: 420px) {
+  #top-banner { padding: 8px 12px; font-size: 13px; line-height: 18px; }
+  #top-banner > div { padding-right: 28px; gap: 4px 6px; flex-wrap: wrap; }
+  header > div:first-child { padding-left: 16px; padding-right: 16px; gap: 10px; }
+  header > div:first-child > a:first-child { gap: 8px; padding-top: 8px; padding-bottom: 8px; }
+  header > div:first-child > a:first-child img { height: 38px !important; width: auto !important; }
+  header > div:first-child > div:last-child { gap: 8px; }
+  header > div:first-child > div:last-child > a { padding-left: 14px; padding-right: 14px; font-size: 13px; }
+  header > div:first-child > div:last-child > button { padding: 9px; }
+}
+@media (max-width: 345px) {
+  header > div:first-child { padding-left: 12px; padding-right: 12px; gap: 8px; }
+  header > div:first-child > a:first-child img { height: 34px !important; }
+  header > div:first-child > div:last-child > a { padding-left: 11px; padding-right: 11px; font-size: 12px; }
+}
+
+/* Phones and tablets */
+@media (max-width: 639px) {
+  .card-3d, .card-3d-dark { transform: none; }
+  .card-3d:hover, .card-3d-dark:hover { transform: none; }
+  button, [role="button"], a.rounded-full { min-height: 44px; }
+}
+@media (hover: none) {
+  .card-3d:hover, .card-3d-dark:hover { transform: perspective(1000px) translateY(0) rotateX(0deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .fx-progress, .fx-canvas { display: none; }
+}
+@media print { .fx-progress, .fx-canvas, .fx-skip { display: none !important; } }

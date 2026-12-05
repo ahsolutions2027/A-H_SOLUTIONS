@@ -1,14 +1,14 @@
 import {entry} from './editorial.mjs';
 import {createHash,randomUUID} from 'node:crypto';
 import {initializeApp} from 'firebase-admin/app';
-import {getFirestore, Timestamp} from 'firebase-admin/firestore';
+import {getFirestore, Timestamp, FieldValue} from 'firebase-admin/firestore';
 import {getStorage} from 'firebase-admin/storage';
 import {onCall,HttpsError,onRequest} from 'firebase-functions/v2/https';
 import {onDocumentCreated} from 'firebase-functions/v2/firestore';
 import {scan} from './scan.mjs';
 import {onSchedule} from 'firebase-functions/v2/scheduler';
 import {defineSecret} from 'firebase-functions/params';
-import {role,inquiry,candidate,pdfBytes,review,queue} from './validation.mjs';
+import {role,inquiry,candidate,pdfBytes,review,queue,siteEdit} from './validation.mjs';
 
 initializeApp();
 const db=getFirestore();
@@ -36,6 +36,11 @@ function available(record){
 }
 export const catalog=onRequest({region},async(req,res)=>{
   if(req.method!=='GET'){res.sendStatus(405);return}
+  if(req.query.kind==='site'){
+    const snapshot=await db.collection('site').doc('text').get();
+    res.set('Cache-Control','public, max-age=0, s-maxage=30, stale-while-revalidate=120').json({values:snapshot.get('values')??{}});
+    return;
+  }
   if(req.query.kind==='content'){
     const snapshot=await db.collection('content').where('published','==',true).get();
     res.set('Cache-Control','no-store').json({entries:snapshot.docs.map(doc=>doc.data())});
@@ -115,7 +120,7 @@ export const submitApplication=onCall(publicIntake,async request=>{
 export const staffDesk=onCall(callable,async request=>{
   staff(request);
   const input=request.data??{};
-  if(!['content','saveContent','roles','saveRole'].includes(input.action)&&request.auth.token.admin!==true)fail('permission-denied','Administrator access required.');
+  if(!['content','saveContent','roles','saveRole','siteText','saveSiteText','stats'].includes(input.action)&&request.auth.token.admin!==true)fail('permission-denied','Administrator access required.');
   async function change(ref,value,merge=false){
     const batch=db.batch();
     batch.set(ref,value,{merge});
@@ -138,6 +143,33 @@ export const staffDesk=onCall(callable,async request=>{
       fail('failed-precondition','This document is unavailable.');
     const [url]=await getStorage().bucket().file(doc.get('resumePath')).getSignedUrl({version:'v4',action:'read',expires:Date.now()+60000,responseDisposition:'attachment; filename="resume.pdf"'});
     return {url};
+  }
+  if(input.action==='siteText'){
+    const snapshot=await db.collection('site').doc('text').get();
+    return {values:snapshot.get('values')??{},updatedAt:snapshot.get('updatedAt')??null};
+  }
+  if(input.action==='saveSiteText'){
+    const {values}=parse(siteEdit,input);
+    const patch={};
+    for(const [key,value] of Object.entries(values))patch[key]=value&&value.trim()?value.trim():FieldValue.delete();
+    const ref=db.collection('site').doc('text'),batch=db.batch();
+    batch.set(ref,{values:patch,updatedAt:now(),updatedBy:request.auth.uid},{merge:true});
+    batch.create(db.collection('audit').doc(),{actor:request.auth.uid,action:'saveSiteText',record:ref.path,keys:Object.keys(values).length,at:now()});
+    await batch.commit();
+    return {saved:Object.keys(values).length};
+  }
+  if(input.action==='stats'){
+    const total=async query=>(await query.count().get()).data().count;
+    const roleDocs=(await db.collection('roles').limit(200).get()).docs.map(d=>d.data());
+    const result={openRoles:roleDocs.filter(available).length,draftRoles:roleDocs.filter(r=>r.published!==true).length,
+      publishedContent:await total(db.collection('content').where('published','==',true)),draftContent:await total(db.collection('content').where('published','==',false))};
+    if(request.auth.token.admin===true){
+      result.newInquiries=await total(db.collection('inquiries').where('status','==','new'));
+      result.newApplications=await total(db.collection('applications').where('status','==','new'));
+      const recent=await db.collection('audit').orderBy('at','desc').limit(8).get();
+      result.recent=recent.docs.map(d=>{const {action,record,at}=d.data();return {action,record,at}});
+    }
+    return result;
   }
   if(input.action==='saveRole'){
     const data=parse(role,input.role);
