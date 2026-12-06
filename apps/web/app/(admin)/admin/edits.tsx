@@ -50,7 +50,7 @@ export function useEditsStore(notify:Notify,enabled:boolean):Edits{
       for(let i=0;i<entries.length;i+=150)await staff({action:'saveSiteText',values:Object.fromEntries(entries.slice(i,i+150))});
       setSaved(prev=>{const next={...prev};for(const [k,v] of entries){if(v===null)delete next[k];else next[k]=v.trim()}return next});
       setDraft({});
-      notify(entries.length+(entries.length===1?' change':' changes')+' published. The live site updates within about 30 seconds.');
+      notify(entries.length+(entries.length===1?' change':' changes')+' published. The live site updates within about two minutes.');
     }catch{notify('Could not save. Check your connection and permissions, then try again.','error')}
     finally{setBusy(false)}
   },[draft,notify]);
