@@ -14,3 +14,17 @@ export const siteEdit=z.object({
 });
 export const queue=z.enum(['inquiries','applications']);
 export const review=z.object({collection:queue,id:z.string().uuid(),status:z.enum(['new','in-review','closed'])});
+
+const url=z.string().trim().max(300).refine(v=>v===''||/^https:\/\/[^\s]+$/i.test(v),{message:'Use a full https:// address.'});
+const link=z.string().trim().max(300).refine(v=>v===''||/^(\/(?!\/)|https:\/\/|mailto:|tel:)\S*$/i.test(v),{message:'Use a page like /contact, a full https:// address, mailto: or tel:.'});
+export const bannerSchema=z.object({
+  enabled:z.boolean(),label:z.string().trim().max(24),message:z.string().trim().max(180),linkText:z.string().trim().max(40),linkUrl:link
+}).refine(b=>!b.enabled||b.message.length>0,{message:'Write the message, or switch the banner off.'});
+export const settingsSchema=z.object({
+  email:z.string().trim().email().max(200),careersEmail:z.string().trim().email().max(200),
+  phoneDisplay:z.string().trim().regex(/^[0-9+()\s-]{7,25}$/),phoneTel:z.string().trim().regex(/^\+?[0-9]{7,15}$/),
+  address:z.string().trim().min(5).max(160),
+  banner:bannerSchema,
+  social:z.object({linkedin:url,facebook:url,instagram:url,x:url,youtube:url,whatsapp:z.string().trim().max(20).refine(v=>v===''||/^\+?[0-9\s-]{7,20}$/.test(v),{message:'Digits only.'})})
+});
+export const publicId=z.string().regex(/^(ah-solutions|ah)\/[A-Za-z0-9_\-/]{1,160}$/);

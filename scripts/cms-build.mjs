@@ -24,20 +24,20 @@ function find(node,test){
 }
 
 const fields=[],templates={},defaults={};
-for(const [page,file] of Object.entries(pages)){
-  const source=readFileSync(new URL('site-src/'+file,root),'utf8');
+const sources={...Object.fromEntries(Object.entries(pages).map(([id,file])=>[id,readFileSync(new URL('site-src/'+file,root),'utf8')]))};
+for(const [page,source] of Object.entries(sources)){
   const tree=parse(source,{sourceCodeLocationInfo:true});
   const edits=[];
   const seen=new Map();
   let sectionNumber=0,order=0;
-  function register(owner,text,raw,start,end,kind,area,mode){
+  function register(owner,text,raw,start,end,kind,area,mode,alt=''){
     const scope=owner==='global'?'global':page;
     const base=scope+'-'+hash(text);
     let key=base;
     if(scope!=='global'){const count=seen.get(base)??0;seen.set(base,count+1);if(count)key=base+'-'+count}
-    if(!fields.some(f=>f.key===key))fields.push({key,page:scope,area,kind,text,order:order++,long:text.length>90});
+    if(!fields.some(f=>f.key===key))fields.push({key,page:scope,area,kind,text,order:order++,long:text.length>90,...(kind==='Image'?{alt}:{})});
     if(!defaults[key])defaults[key]=raw;
-    edits.push({start,end,token:(mode==='attr'?'{{cmsa:':'{{cms:')+key+'}}'});
+    edits.push({start,end,token:(mode==='attr'?'{{cmsa:':mode==='img'?'{{cmsi:':'{{cms:')+key+'}}'});
   }
   function walk(node,ctx){
     const name=node.nodeName;
@@ -56,6 +56,14 @@ for(const [page,file] of Object.entries(pages)){
     if(name==='title'&&node.sourceCodeLocation){
       const t=node.childNodes?.[0];
       if(t&&t.sourceCodeLocation){const loc=t.sourceCodeLocation;register('page',collapse(t.value),source.slice(loc.startOffset,loc.endOffset),loc.startOffset,loc.endOffset,'Page title','Search & sharing','text')}
+      return;
+    }
+    if(name==='img'){
+      const src=attr(node,'src'),loc=node.sourceCodeLocation?.attrs?.src;
+      if(src&&src.startsWith('/homepage/photo-')&&loc){
+        const full=source.slice(loc.startOffset,loc.endOffset),m=/^src=(["'])([\s\S]*)\1$/.exec(full);
+        if(m){const valueStart=loc.startOffset+full.indexOf(m[1])+1;register(ctx.owner??'page',src,m[2],valueStart,valueStart+m[2].length,'Image',ctx.area??'Page','img',attr(node,'alt')??'')}
+      }
       return;
     }
     if(name==='meta'&&attr(node,'name')==='description'){
@@ -104,5 +112,5 @@ writeFileSync(new URL('site-templates.generated.ts',out),
  'export const siteDefaults:Record<string,string>='+JSON.stringify(defaults)+';\n'+
  'export const assetVersion='+JSON.stringify(assetVersion)+';\n');
 writeFileSync(new URL('site-fields.generated.json',out),JSON.stringify(fields.map(({order,...rest})=>rest),null,1)+'\n');
-const pageCount=Object.fromEntries(Object.keys(pages).concat('global').map(p=>[p,fields.filter(f=>f.page===p).length]));
+const pageCount=Object.fromEntries(Object.keys(sources).concat('global').map(p=>[p,fields.filter(f=>f.page===p).length]));
 console.log('CMS templates built:',JSON.stringify(pageCount),'total',fields.length);

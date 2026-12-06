@@ -1,7 +1,9 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // All reads and writes pass through the validated Functions API.
+    // The browser never talks to Firestore. Every read and write goes through the website's own server
+    // (apps/web/server/firestore.ts), which signs in with a service account and so is not subject to these rules.
+    // Anything reaching the database from a browser or an app key is refused.
     match /{document=**} { allow read, write: if false; }
   }
 }

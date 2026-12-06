@@ -1,0 +1,198 @@
+{
+ "services": [
+  {
+   "slug": "payments",
+   "order": 1,
+   "published": true,
+   "category": "fintech",
+   "tag": "FinTech",
+   "name": "FinTech & Merchant Operations",
+   "intro": "High-velocity on-ground field sales and merchant lifecycle management for India’s leading payment networks across multiple states.",
+   "points": [
+    "New merchant onboarding & digital payment activation",
+    "Smart Soundbox installation, activation & merchant revisit drives",
+    "KYC/KYB document compliance and merchant retention support"
+   ]
+  },
+  {
+   "slug": "telecalling",
+   "order": 2,
+   "published": true,
+   "category": "voice",
+   "tag": "BPO",
+   "name": "BPO & Outbound Telecalling",
+   "intro": "Scalable voice operations running across pan-India Work-from-Home (WFH) remote desks and centralized operational hubs.",
+   "points": [
+    "Outbound customer acquisition & broadband/telecom reactivation",
+    "Regional & multilingual translation calling desks across India",
+    "Election survey, awareness, and voter verification telecalling",
+    "100% call recording, QA audit rubrics, and daily CRM reporting"
+   ]
+  },
+  {
+   "slug": "banking",
+   "order": 3,
+   "published": true,
+   "category": "bfsi",
+   "tag": "BFSI",
+   "name": "Banking, BFSI & Financial Distribution",
+   "intro": "Regulated financial product sourcing backed by trained field executives and strict compliance checks nationwide.",
+   "points": [
+    "Digital & assisted Bank Account Opening",
+    "Credit Card sourcing, lead qualification & card activation",
+    "Personal, Business & MSME Loan lead generation and pre-screening"
+   ]
+  },
+  {
+   "slug": "government",
+   "order": 4,
+   "published": true,
+   "category": "government",
+   "tag": "Government",
+   "name": "Government, Semi-Government & MSME Projects",
+   "intro": "Structured execution partner for large-scale civic, institutional, and enterprise affiliation programs across India.",
+   "points": [
+    "Election campaign tele-outreach & ground coordination",
+    "MSME onboarding, Udyam facilitation & merchant formalization",
+    "Multi-project affiliated deployments across districts and states"
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "slug": "kyc-pod-case-study",
+   "order": 1,
+   "published": true,
+   "category": "fintech",
+   "tag": "FinTech",
+   "featured": true,
+   "title": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+   "summary": "A high-growth payments aggregator partnered with A and H Solutions to clear 14,000+ pending merchant onboarding files while maintaining 99.4% compliance accuracy.",
+   "scope": "Merchant onboarding file verification and ongoing KYC compliance for a payments aggregator.",
+   "mode": "18-seat dedicated pod at the Srinagar hub",
+   "image": "/homepage/photo-3.webp",
+   "serviceSlug": "payments",
+   "facts": [
+    {
+     "label": "New SLA",
+     "value": "4 hrs"
+    },
+    {
+     "label": "Srinagar Hub",
+     "value": "18 Seats"
+    },
+    {
+     "label": "Full Ramp",
+     "value": "21 Days"
+    }
+   ],
+   "telemetry": [
+    {
+     "label": "KYC Turnaround",
+     "value": "6 Days → 4 Hours",
+     "text": "Eliminated merchant drop-off during peak onboarding cycles."
+    },
+    {
+     "label": "QA Compliance",
+     "value": "86.0% → 99.4%",
+     "text": "Daily dual-scored audits with immediate floor supervisor coaching."
+    },
+    {
+     "label": "Annual Churn",
+     "value": "38% → 6%",
+     "text": "94% Srinagar associate retention preserves domain knowledge."
+    }
+   ],
+   "ramp": [
+    {
+     "when": "Days 01–04",
+     "title": "SOP & Edge-Case Audit",
+     "text": "Mapped 24 merchant rejection codes and built a visual verification checklist."
+    },
+    {
+     "when": "Days 05–10",
+     "title": "Roster & Lab Drills",
+     "text": "Selected 18 analysts from 140+ Srinagar applicants via live document-triage tests."
+    },
+    {
+     "when": "Days 11–14",
+     "title": "Shadow Queue Launch",
+     "text": "Processed 1,200 sandbox merchant files at 99.1% dual-scored QA accuracy."
+    },
+    {
+     "when": "Day 21 · Steady state",
+     "title": "3.2× Throughput",
+     "text": "Cleared 14,000+ backlog files and locked sub-4-hour ongoing onboarding SLA."
+    }
+   ]
+  },
+  {
+   "slug": "merchant-expansion",
+   "order": 2,
+   "published": true,
+   "category": "fintech",
+   "tag": "FinTech",
+   "featured": false,
+   "title": "FinTech Merchant Expansion & Revisit Drives (Google Pay, Amazon Pay & MPay)",
+   "summary": "Merchant onboarding, Soundbox deployment, QR activation, and periodic merchant revisit audits across key territories.",
+   "scope": "Merchant onboarding, Soundbox deployment, QR activation, and periodic merchant revisit audits across key territories.",
+   "mode": "Pan-India On-Ground Field Sales & Territory Teams",
+   "image": "/homepage/photo-1.webp",
+   "serviceSlug": "payments",
+   "facts": [],
+   "telemetry": [],
+   "ramp": []
+  },
+  {
+   "slug": "broadband-reactivation",
+   "order": 3,
+   "published": true,
+   "category": "telecom",
+   "tag": "Telecom",
+   "featured": false,
+   "title": "Telecom & Broadband Reactivation Desk (Jio / Jio AirFiber)",
+   "summary": "High-volume outbound telecalling for broadband lead generation, plan upgrades, and dormant customer reactivation.",
+   "scope": "High-volume outbound telecalling for broadband lead generation, plan upgrades, and dormant customer reactivation.",
+   "mode": "Pan-India Work-from-Home (WFH) & Hub Operations",
+   "image": "/homepage/photo-6.webp",
+   "serviceSlug": "telecalling",
+   "facts": [],
+   "telemetry": [],
+   "ramp": []
+  },
+  {
+   "slug": "credit-card-acquisition",
+   "order": 4,
+   "published": true,
+   "category": "bfsi",
+   "tag": "Banking & BFSI",
+   "featured": false,
+   "title": "Banking & Credit Card Acquisition Program",
+   "summary": "End-to-end sourcing for retail Credit Cards, savings/current accounts, and consumer finance products.",
+   "scope": "End-to-end sourcing for retail Credit Cards, savings/current accounts, and consumer finance products.",
+   "mode": "Field Sales & Tele-Verification",
+   "image": "/homepage/photo-2.webp",
+   "serviceSlug": "banking",
+   "facts": [],
+   "telemetry": [],
+   "ramp": []
+  },
+  {
+   "slug": "election-outreach",
+   "order": 5,
+   "published": true,
+   "category": "government",
+   "tag": "Government",
+   "featured": false,
+   "title": "Election & Semi-Government Outreach Operations",
+   "summary": "Citizen awareness calling, data verification, MSME registration support, and multi-project affiliated field execution.",
+   "scope": "Citizen awareness calling, data verification, MSME registration support, and multi-project affiliated field execution.",
+   "mode": "Dedicated Pan-India Voice & Ground Taskforce",
+   "image": "/homepage/photo-1.webp",
+   "serviceSlug": "government",
+   "facts": [],
+   "telemetry": [],
+   "ramp": []
+  }
+ ]
+}

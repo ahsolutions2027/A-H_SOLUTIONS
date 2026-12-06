@@ -1,15 +1,47 @@
-# Operations
+# Operations guide
 
-Use separate Firebase projects and Worker settings for staging and production. Choose the Functions region before deployment. This source defaults to us-central1. Set the catalog URL to that region’s catalog HTTPS endpoint. Supply the web app’s public Firebase settings and Enterprise reCAPTCHA App Check site key before building. Configure email/password sign-in and provision staff identities with a trusted Admin SDK process. The editor custom claim permits editorial work. The admin claim also permits review of inquiries and applications.
+## What runs where
+| Part | Where | Notes |
+|---|---|---|
+| Website and admin ("Studio") | Cloudflare Worker `ah-solutions` (OpenNext build of Next.js 15) | `apps/web/worker.ts` is the entry point: the site plus a daily clean-up job |
+| Database | Firestore, project `ahsolutions085`, free Spark plan | see `docs/FIRESTORE.md` |
+| Staff sign-in | Firebase Auth (email and password), roles in custom claims: `admin`, `editor`, `hr` | people are managed in Studio → Team access |
+| Images | Cloudinary, folders `ah-solutions/site`, `/services`, `/projects`, `/general` | signed uploads straight from the browser |
+| Bot check, alert email, analytics | Cloudflare Turnstile, Resend, Cloudflare Web Analytics | all optional; each switches on when its key is set |
 
-Copy functions/.env.example to an environment-specific Firebase settings file. Configure TURNSTILE_SECRET, RESEND_API_KEY and CLOUDINARY_API_SECRET through Firebase Secret Manager. Configure an image-only signed Cloudinary upload preset with an 8 MB ceiling, and set the cloud name for both Functions and the Worker. Configure a private ClamAV endpoint, the private bucket lifecycle, retention period and approved notice version before enabling intake. Use a bucket lifecycle consistent with the approved retention period to expire abandoned uploads. Configure a verified Resend sender and staff mailbox.
+## Settings (Cloudflare secrets, and `apps/web/.env` for local use)
+Required: `FIREBASE_SERVICE_ACCOUNT` (the service-account JSON; locally `FIREBASE_SERVICE_ACCOUNT_FILE` is a path), `PUBLIC_ORIGIN` (the public address, no trailing slash), `APPLICATIONS_ENABLED=1`.
+Images: `CLOUDINARY_CLOUD_NAME`, `CLOUDINARY_API_KEY`, `CLOUDINARY_API_SECRET`.
+Optional: `TURNSTILE_SECRET_KEY` (and `NEXT_PUBLIC_TURNSTILE_SITE_KEY`, which is baked in at build time), `RESEND_API_KEY`, `STAFF_MAILBOX`, `MAIL_FROM`, `CF_ANALYTICS_TOKEN`.
+`NEXT_PUBLIC_*` values are compiled into the build, so changing one needs a rebuild and deploy. Everything else takes effect on the next request after `wrangler secret bulk`.
 
-To run the integration suite, use Java 21 or newer, Node 22 and the Firebase CLI. In functions/.env.local set INTAKE_ENABLED=1, APPLICATIONS_ENABLED=1, RETENTION_DAYS=1, NOTICE_VERSION=emulator-test and LOCAL_TEST_CHALLENGE=1. In functions/.secret.local set each of the three secret names above to emulator-only. Run the following from the repository root on a fresh emulator instance.
-
+## Deploy (needs Node 22)
 ```sh
-firebase emulators:exec --project demo-ah-solutions --only auth,functions,firestore,storage 'node tests/firebase-emulators.mjs'
+export PATH="$HOME/.nvm/versions/node/v22.23.4/bin:$PATH"
+pnpm cms:build && pnpm worker:build
+cd apps/web && pnpm exec opennextjs-cloudflare deploy
 ```
+Upload or change secrets with `pnpm exec wrangler secret bulk file.json` (delete the file afterwards).
 
-The test uses synthetic records. The scanner requires a separate service. Configure the frontend emulator flag and local catalog endpoint when testing browser sign-in. Turnstile test keys support local form submissions.
+## Before every release
+`pnpm typecheck`, `pnpm test`, `pnpm claims:check`, `node scripts/boundaries.mjs`, then the browser suite against a production build (`pnpm --filter web start -p 3101`, `TEST_ORIGIN=http://127.0.0.1:3101 pnpm --filter e2e test`).
+`pnpm test` includes a guard that every action the admin screens call exists in the staff API.
 
-For a release, build with the intended public configuration, deploy the Firebase rules and functions to the selected project, then publish the Worker from apps/web using its deploy script. Configure PUBLIC_ORIGIN, FIREBASE_CATALOG_URL and the intake flags on the Worker. Keep the previous Worker version and Functions source revision for rollback. Verify DNS, privacy text, email delivery, scanner, actual staff access, signed media and private download before enabling live forms.
+## Routine jobs
+- **Daily 02:17 UTC** (cron in `wrangler.jsonc`): deletes applications and résumés older than 30 days, expired abuse counters and audit entries older than 180 days, then rebuilds the public snapshot. Failures appear in the Worker logs.
+- **Logs:** Worker logging is on. Cloudflare dashboard → the Worker → Observability.
+
+## People and access
+Studio → Team access (administrators only). Roles: Administrator (everything), Editor (website content), HR (applications only: call tracking, notes, résumés, Excel). Removing a person takes effect on their next request; they are signed out. From a terminal, `node scripts/staff-access.mjs list|grant|revoke` does the same.
+
+## Changing the public address
+1. Add the domain to Cloudflare and attach it to the Worker (Workers → ah-solutions → Domains).
+2. Set the secret `PUBLIC_ORIGIN` to the new address and redeploy.
+3. Add the new hostname to the Turnstile widget.
+4. In Resend, verify the domain and set `MAIL_FROM` to an address on it.
+
+## If something looks wrong
+- **Admin screen says a feature is "not connected" or fails:** check the browser's network tab for the `/api/staff` answer. "Unknown action" means a server/admin mismatch (the guard test should catch it).
+- **Changes do not show on the public site:** public pages keep the published snapshot for 30 seconds; open Studio → save again to rebuild it.
+- **Database limit reached (Spark plan):** the site keeps serving its last good copy and the designed defaults; the admin shows errors until the daily quota resets.
+- **Set `FIRESTORE_LOG=1`** when running locally to print the billed reads and writes of every call.

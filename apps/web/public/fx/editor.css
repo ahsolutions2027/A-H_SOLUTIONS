@@ -1,0 +1,15 @@
+/* Visual editor overlay. Only loaded inside the admin preview (?fx-edit=1). */
+html.fx-editing a, html.fx-editing button { cursor: pointer; }
+[data-fx-k] { cursor: text; border-radius: 4px; transition: outline-color .15s, background-color .15s; }
+[data-fx-k]:hover { outline: 2px dashed #D9A426; outline-offset: 3px; background: rgba(217, 164, 38, .1); }
+[data-fx-k].fx-live { outline: 2px solid #D9A426; outline-offset: 3px; background: #fffdf0; color: #0E2235 !important; -webkit-text-fill-color: #0E2235; cursor: text; box-shadow: 0 0 0 6px rgba(217, 164, 38, .2); }
+[data-fx-k].fx-changed { background: rgba(31, 157, 85, .1); outline: 2px solid rgba(31, 157, 85, .55); outline-offset: 3px; }
+img[data-fx-i].fx-changed { outline: 3px solid rgba(31, 157, 85, .7); outline-offset: -3px; }
+.fx-pick { position: fixed; z-index: 2147483000; display: none; align-items: center; gap: 8px; height: 36px; padding: 0 14px; border: 0; border-radius: 999px; background: #0E2235; color: #fff; font: 600 13px/1 Inter, system-ui, sans-serif; box-shadow: 0 10px 30px -8px rgba(10, 24, 38, .6); cursor: pointer; transform: translate(-50%, -50%); }
+.fx-pick.show { display: inline-flex; }
+.fx-pick:hover { background: #1A3A57; }
+.fx-pick svg { width: 16px; height: 16px; }
+.fx-entity { position: fixed; z-index: 2147483000; right: 18px; bottom: 18px; display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 18px; border: 0; border-radius: 999px; background: #D9A426; color: #1E1A00; font: 700 13.5px/1 Inter, system-ui, sans-serif; box-shadow: 0 14px 34px -10px rgba(10, 24, 38, .55); cursor: pointer; }
+.fx-entity:hover { background: #BE8E17; }
+html.fx-editing *, html.fx-editing *::before, html.fx-editing *::after { scroll-behavior: auto !important; }
+html.fx-editing .fx-skip, html.fx-editing .fx-progress { display: none !important; }

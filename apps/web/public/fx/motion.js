@@ -248,7 +248,7 @@
         });
       });
       batchIn($$('span.font-mono.uppercase', sec).filter(function (s) { return !s.closest('button,a,.grid > *') && !s.querySelector('*'); }), { y: 14, duration: 0.7 });
-      $$('.grid', sec).forEach(function (grid) {
+      $$('.grid,.fx-features,.fx-steps,.fx-others,.fx-faqs', sec).forEach(function (grid) {
         if (hidden(grid) || grid.closest('[data-fx-in]') || grid.children.length < 2 || grid.children.length > 24) return;
         var kids = [].slice.call(grid.children).filter(function (k) { return !/(^|\s)(absolute|hidden)(\s|$)/.test(k.className); });
         kids.forEach(function (k) { k.setAttribute('data-fx-in', ''); });
@@ -320,6 +320,12 @@
         if (!e.target.closest || !e.target.closest(sel) || !swaps[sel].length) return;
         var targets = swaps[sel].map(function (s) { return d.querySelector(s); }).filter(Boolean);
         if (targets.length) gsap.fromTo(targets, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.5, stagger: 0.05, ease: 'power3.out', overwrite: true, clearProps: 'transform,opacity' });
+      });
+    });
+    $$('.fx-faq').forEach(function (el) {
+      el.addEventListener('toggle', function () {
+        var p = el.querySelector('p');
+        if (el.open && p) gsap.from(p, { height: 0, opacity: 0, duration: 0.4, ease: 'power2.out', clearProps: 'height,opacity' });
       });
     });
     var menu = d.getElementById('v6-mobile-menu'), btn = d.getElementById('v6-menu-btn');

@@ -1,0 +1,11 @@
+# Cloudflare static-asset caching. (Next's own header rules do not apply to files served from the assets binding.)
+# /fx/* is referenced with a content-hash query string, so it can be cached for a year.
+/fx/*
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+# Photos and brand images keep their file names, so check back daily and refresh quietly in the background.
+/brand/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/homepage/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800

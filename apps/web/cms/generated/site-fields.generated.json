@@ -88,6 +88,15 @@
   "long": false
  },
  {
+  "key": "home-qooy6p",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Image",
+  "text": "/homepage/photo-1.webp",
+  "long": false,
+  "alt": "Fintech KYC Pod at A and H Solutions"
+ },
+ {
   "key": "home-t7cjno",
   "page": "home",
   "area": "Hero · Great service is practised, not promised.",
@@ -254,6 +263,15 @@
   "kind": "Text",
   "text": "14d",
   "long": false
+ },
+ {
+  "key": "home-6a8lli",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Image",
+  "text": "/homepage/photo-2.webp",
+  "long": false,
+  "alt": "Telecom Care Desk at A and H Solutions"
  },
  {
   "key": "home-1dg1uhc",
@@ -624,6 +642,15 @@
   "long": false
  },
  {
+  "key": "home-1d5t3j3",
+  "page": "home",
+  "area": "3.2× faster merchant KYC onboarding in 21 days",
+  "kind": "Image",
+  "text": "/homepage/photo-3.webp",
+  "long": false,
+  "alt": "Fintech Payment Operations Team"
+ },
+ {
   "key": "home-n9t7sg",
   "page": "home",
   "area": "3.2× faster merchant KYC onboarding in 21 days",
@@ -750,6 +777,15 @@
   "kind": "Text",
   "text": "Floor Lead",
   "long": false
+ },
+ {
+  "key": "home-9gapro",
+  "page": "home",
+  "area": "Scale Seats Without Overhead",
+  "kind": "Image",
+  "text": "/homepage/photo-4.webp",
+  "long": false,
+  "alt": "Ahmad Hassan"
  },
  {
   "key": "home-8eut2i",
@@ -1054,6 +1090,24 @@
   "kind": "Text",
   "text": "Daily Audits",
   "long": false
+ },
+ {
+  "key": "home-q8qqyt",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Image",
+  "text": "/homepage/photo-5.webp",
+  "long": false,
+  "alt": "Srinagar Headquarters"
+ },
+ {
+  "key": "home-x3uvvu",
+  "page": "home",
+  "area": "Clean-Room Operations in Karan Nagar, Srinagar",
+  "kind": "Image",
+  "text": "/homepage/photo-6.webp",
+  "long": false,
+  "alt": "Telecom Care Operations Floor"
  },
  {
   "key": "home-n7571u",
@@ -1744,238 +1798,6 @@
   "long": false
  },
  {
-  "key": "services-13jrtfu",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Text",
-  "text": "01 · FinTech",
-  "long": false
- },
- {
-  "key": "services-2ipg3e",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Heading",
-  "text": "FinTech & Merchant Operations",
-  "long": false
- },
- {
-  "key": "services-e35ccu",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Paragraph",
-  "text": "High-velocity on-ground field sales and merchant lifecycle management for India’s leading payment networks across multiple states.",
-  "long": true
- },
- {
-  "key": "services-6r27bz",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ New merchant onboarding & digital payment activation",
-  "long": false
- },
- {
-  "key": "services-1p0c3o8",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ Smart Soundbox installation, activation & merchant revisit drives",
-  "long": false
- },
- {
-  "key": "services-amwjfo",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ KYC/KYB document compliance and merchant retention support",
-  "long": false
- },
- {
-  "key": "services-1irrubq",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Link",
-  "text": "Get a Quote →",
-  "long": false
- },
- {
-  "key": "services-12fxnbh",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Text",
-  "text": "02 · BPO",
-  "long": false
- },
- {
-  "key": "services-kor4ra",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Heading",
-  "text": "BPO & Outbound Telecalling",
-  "long": false
- },
- {
-  "key": "services-4p45l5",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Paragraph",
-  "text": "Scalable voice operations running across pan-India Work-from-Home (WFH) remote desks and centralized operational hubs.",
-  "long": true
- },
- {
-  "key": "services-1fck6on",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ Outbound customer acquisition & broadband/telecom reactivation",
-  "long": false
- },
- {
-  "key": "services-16k1g83",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ Regional & multilingual translation calling desks across India",
-  "long": false
- },
- {
-  "key": "services-1tcw8gs",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ Election survey, awareness, and voter verification telecalling",
-  "long": false
- },
- {
-  "key": "services-1ruh74i",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ 100% call recording, QA audit rubrics, and daily CRM reporting",
-  "long": false
- },
- {
-  "key": "services-1irrubq-1",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Link",
-  "text": "Get a Quote →",
-  "long": false
- },
- {
-  "key": "services-bacch3",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Text",
-  "text": "03 · BFSI",
-  "long": false
- },
- {
-  "key": "services-1cs9dia",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Heading",
-  "text": "Banking, BFSI & Financial Distribution",
-  "long": false
- },
- {
-  "key": "services-1trkz53",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Paragraph",
-  "text": "Regulated financial product sourcing backed by trained field executives and strict compliance checks nationwide.",
-  "long": true
- },
- {
-  "key": "services-1p4cpbr",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ Digital & assisted Bank Account Opening",
-  "long": false
- },
- {
-  "key": "services-hxymzo",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ Credit Card sourcing, lead qualification & card activation",
-  "long": false
- },
- {
-  "key": "services-1fdffpb",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ Personal, Business & MSME Loan lead generation and pre-screening",
-  "long": false
- },
- {
-  "key": "services-1irrubq-2",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Link",
-  "text": "Get a Quote →",
-  "long": false
- },
- {
-  "key": "services-zr8w1v",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Text",
-  "text": "04 · Government",
-  "long": false
- },
- {
-  "key": "services-mhgrw2",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Heading",
-  "text": "Government, Semi-Government & MSME Projects",
-  "long": false
- },
- {
-  "key": "services-5p4q5t",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Paragraph",
-  "text": "Structured execution partner for large-scale civic, institutional, and enterprise affiliation programs across India.",
-  "long": true
- },
- {
-  "key": "services-937tm1",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ Election campaign tele-outreach & ground coordination",
-  "long": false
- },
- {
-  "key": "services-1keve9n",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ MSME onboarding, Udyam facilitation & merchant formalization",
-  "long": false
- },
- {
-  "key": "services-cz4oqv",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "List item",
-  "text": "✓ Multi-project affiliated deployments across districts and states",
-  "long": false
- },
- {
-  "key": "services-1irrubq-3",
-  "page": "services",
-  "area": "FinTech & Merchant Operations",
-  "kind": "Link",
-  "text": "Get a Quote →",
-  "long": false
- },
- {
   "key": "services-1hu2gqk",
   "page": "services",
   "area": "Three Ways to Deploy",
@@ -2520,7 +2342,7 @@
   "long": false
  },
  {
-  "key": "services-1irrubq-4",
+  "key": "services-1irrubq",
   "page": "services",
   "area": "Get a Custom SLA & Seat Proposal",
   "kind": "Link",
@@ -2640,6 +2462,15 @@
   "long": false
  },
  {
+  "key": "projects-1d5t3j3",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Image",
+  "text": "/homepage/photo-3.webp",
+  "long": false,
+  "alt": "Fintech Merchant KYC Pod"
+ },
+ {
   "key": "projects-b1e2ox",
   "page": "projects",
   "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
@@ -2712,6 +2543,14 @@
   "long": false
  },
  {
+  "key": "projects-19og1cx",
+  "page": "projects",
+  "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
+  "kind": "Link",
+  "text": "Read the case study →",
+  "long": false
+ },
+ {
   "key": "projects-s0roif",
   "page": "projects",
   "area": "Active Pan-India Deployments",
@@ -2765,198 +2604,6 @@
   "area": "Active Pan-India Deployments",
   "kind": "Button",
   "text": "Government",
-  "long": false
- },
- {
-  "key": "projects-1uomanq-1",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "FinTech",
-  "long": false
- },
- {
-  "key": "projects-1d44bf5",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Heading",
-  "text": "FinTech Merchant Expansion & Revisit Drives (Google Pay, Amazon Pay & MPay)",
-  "long": false
- },
- {
-  "key": "projects-rpvfkb",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Scope",
-  "long": false
- },
- {
-  "key": "projects-1eaue2z",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Paragraph",
-  "text": "· Merchant onboarding, Soundbox deployment, QR activation, and periodic merchant revisit audits across key territories.",
-  "long": true
- },
- {
-  "key": "projects-n44ilu",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Mode",
-  "long": false
- },
- {
-  "key": "projects-te6tvm",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Paragraph",
-  "text": "· Pan-India On-Ground Field Sales & Territory Teams",
-  "long": false
- },
- {
-  "key": "projects-1suseom-1",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Telecom",
-  "long": false
- },
- {
-  "key": "projects-v8j8kb",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Heading",
-  "text": "Telecom & Broadband Reactivation Desk (Jio / Jio AirFiber)",
-  "long": false
- },
- {
-  "key": "projects-rpvfkb-1",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Scope",
-  "long": false
- },
- {
-  "key": "projects-1lkb18q",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Paragraph",
-  "text": "· High-volume outbound telecalling for broadband lead generation, plan upgrades, and dormant customer reactivation.",
-  "long": true
- },
- {
-  "key": "projects-n44ilu-1",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Mode",
-  "long": false
- },
- {
-  "key": "projects-plljzw",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Paragraph",
-  "text": "· Pan-India Work-from-Home (WFH) & Hub Operations",
-  "long": false
- },
- {
-  "key": "projects-1ufq8il-1",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Banking & BFSI",
-  "long": false
- },
- {
-  "key": "projects-1mmq6jh",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Heading",
-  "text": "Banking & Credit Card Acquisition Program",
-  "long": false
- },
- {
-  "key": "projects-rpvfkb-2",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Scope",
-  "long": false
- },
- {
-  "key": "projects-1660cbv",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Paragraph",
-  "text": "· End-to-end sourcing for retail Credit Cards, savings/current accounts, and consumer finance products.",
-  "long": true
- },
- {
-  "key": "projects-n44ilu-2",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Mode",
-  "long": false
- },
- {
-  "key": "projects-1y1mslg",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Paragraph",
-  "text": "· Field Sales & Tele-Verification",
-  "long": false
- },
- {
-  "key": "projects-zc9cvq-1",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Government",
-  "long": false
- },
- {
-  "key": "projects-5adr61",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Heading",
-  "text": "Election & Semi-Government Outreach Operations",
-  "long": false
- },
- {
-  "key": "projects-rpvfkb-3",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Scope",
-  "long": false
- },
- {
-  "key": "projects-3rgx5l",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Paragraph",
-  "text": "· Citizen awareness calling, data verification, MSME registration support, and multi-project affiliated field execution.",
-  "long": true
- },
- {
-  "key": "projects-n44ilu-3",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Text",
-  "text": "Mode",
-  "long": false
- },
- {
-  "key": "projects-x3tbf1",
-  "page": "projects",
-  "area": "Active Pan-India Deployments",
-  "kind": "Paragraph",
-  "text": "· Dedicated Pan-India Voice & Ground Taskforce",
   "long": false
  },
  {
@@ -3328,6 +2975,15 @@
   "long": false
  },
  {
+  "key": "about-q8qqyt",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Image",
+  "text": "/homepage/photo-5.webp",
+  "long": false,
+  "alt": "A and H Solutions Srinagar Headquarters"
+ },
+ {
   "key": "about-pchqte",
   "page": "about",
   "area": "Hero · Built for Pan-India Execution & Rapid Scale",
@@ -3342,6 +2998,15 @@
   "kind": "Text",
   "text": "190001",
   "long": false
+ },
+ {
+  "key": "about-6a8lli",
+  "page": "about",
+  "area": "Hero · Built for Pan-India Execution & Rapid Scale",
+  "kind": "Image",
+  "text": "/homepage/photo-2.webp",
+  "long": false,
+  "alt": "QA Calibration Floor"
  },
  {
   "key": "about-v7fbpa",
@@ -3414,6 +3079,15 @@
   "kind": "Text",
   "text": "Brief to Live Floor",
   "long": false
+ },
+ {
+  "key": "about-9gapro",
+  "page": "about",
+  "area": "Operating principles",
+  "kind": "Image",
+  "text": "/homepage/photo-4.webp",
+  "long": false,
+  "alt": "Ahmad Hassan"
  },
  {
   "key": "about-1g9sonk",
@@ -3944,6 +3618,15 @@
   "long": false
  },
  {
+  "key": "about-qooy6p",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Image",
+  "text": "/homepage/photo-1.webp",
+  "long": false,
+  "alt": "Fintech KYC Floor"
+ },
+ {
   "key": "about-48k17i",
   "page": "about",
   "area": "Where Discipline Meets Daily Execution",
@@ -3968,6 +3651,15 @@
   "long": false
  },
  {
+  "key": "about-x3uvvu",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Image",
+  "text": "/homepage/photo-6.webp",
+  "long": false,
+  "alt": "Telecom Care Floor"
+ },
+ {
   "key": "about-1fsyr4x",
   "page": "about",
   "area": "Where Discipline Meets Daily Execution",
@@ -3990,6 +3682,15 @@
   "kind": "Paragraph",
   "text": "Acoustic-treated outbound stations with live supervisor coaching.",
   "long": false
+ },
+ {
+  "key": "about-1d5t3j3",
+  "page": "about",
+  "area": "Where Discipline Meets Daily Execution",
+  "kind": "Image",
+  "text": "/homepage/photo-3.webp",
+  "long": false,
+  "alt": "Executive Review Suite"
  },
  {
   "key": "about-18v9eey",
@@ -4270,6 +3971,15 @@
   "kind": "Paragraph",
   "text": "Full-time onboarding with PF/ESIC enrollment, NDA sign-off, and dedicated pod assignment.",
   "long": false
+ },
+ {
+  "key": "careers-x3uvvu",
+  "page": "careers",
+  "area": "Day-Shift Stability & Merit Promotions",
+  "kind": "Image",
+  "text": "/homepage/photo-6.webp",
+  "long": false,
+  "alt": "A and H Solutions Srinagar Team"
  },
  {
   "key": "careers-1utt7yl",
@@ -4926,6 +4636,15 @@
   "kind": "Text",
   "text": "48h",
   "long": false
+ },
+ {
+  "key": "contact-q8qqyt",
+  "page": "contact",
+  "area": "Karan Nagar, Srinagar",
+  "kind": "Image",
+  "text": "/homepage/photo-5.webp",
+  "long": false,
+  "alt": "A and H Solutions Karan Nagar Hub"
  },
  {
   "key": "contact-1a1vs1r",

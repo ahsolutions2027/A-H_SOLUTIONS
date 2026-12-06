@@ -1,9 +1,14 @@
 # Verification status
 
-**Verified in this change (local, Node 20, production build):** the Next.js build succeeds; the production server returns the seven pages, role pages and redirects; every designed page renders byte-identically to its source when no text is overridden; text overrides, live job cards and job pages were exercised against a mock catalog; 54 Playwright checks pass at widths 320, 360, 768, 1024, 1440 and 1920 (no sideways scroll, menu opens, no axe violations other than colour contrast, which was left out so the approved palette stays unchanged); the staff dashboard was driven in demo mode on desktop and phone.
+**Verified on the live deployment (Cloudflare Workers, real Firebase, Cloudinary, Turnstile, Resend), with test data removed afterwards:**
+- Public pages, detail pages, 404 and sitemap; security headers; admin and API access control for administrator, editor and HR roles.
+- Visual editor: text and photo edits publish to the live page and reset cleanly. Company settings, services, projects and jobs: save, appear on the public site, delete.
+- Applications: public form with bot check, PDF validation, rate limit, résumé storage and download, alert email, call tracking, filters, Excel download, deletion, and the 30-day automatic clean-up (tested with a planted 40-day-old record).
+- Cloudinary: signed uploads into the folder structure, listing, delivery and deletion.
+- Team access: invite, change role, remove (a removed person's existing sign-in is refused at once). Forgot-password.
+- Database cost: public page refresh costs 1 read; measured per action in docs/FIRESTORE.md.
+- Browser suite: every page at 320 to 1920 px, menu, sideways scroll, accessibility.
 
-**Backend (Spark plan):** the admin API (`/api/staff`) and the public reads were tested live against the real Firebase project with throwaway test users: 17 checks covering missing, forged and role-less tokens, editor versus administrator access, text save/read/reset showing on the public page, and job create/list/show on the Careers page and its own page. Test data was removed afterwards. The Cloudflare Workers bundle builds, but it could not be run locally because Wrangler needs Node 22 (this machine has Node 20), so the Workers runtime path (token signing and Firestore calls from a Worker) is untested.
+**Not verified:** Lighthouse scores; the daily scheduled run on Cloudflare (the same code was run locally with a test trigger); the Excel file in Microsoft Excel beyond one download check; behaviour on a custom domain (not attached yet).
 
-**Not verified:** the old `functions/` code and its emulator script are no longer used. Real staff sign-in through the browser (needs a password), Turnstile, email, Cloudinary and the intake pipeline remain staging checks; résumé upload needs Cloud Storage, which needs the paid plan. `pnpm test` needs Node 22 (`node:sqlite`) and fails on Node 20. Colour contrast has not been audited. Visual parity on real devices and field performance are outstanding.
-
-**Known limits:** only text is editable from the dashboard (images, links and the strings that scripts swap into the dashboard, stage and legal widgets are not). The contact form still opens the visitor's email app; online intake and the inbox stay off until the providers above are configured. The older Next.js pages under `app/(marketing)` that the designed pages replaced are still in the repository.
+**Known limits:** inline editing covers text and photos on the seven main pages; services, projects and jobs are edited as records. Résumés are stored in Firestore (PDF, up to 600 KB) because file storage needs a paid plan. Applications are deleted after 30 days by design. There is no automatic backup of the database.
