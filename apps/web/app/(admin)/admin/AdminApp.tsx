@@ -14,6 +14,9 @@ import {SettingsView} from './views/Settings';
 import {Services} from './views/Services';
 import {TextList} from './views/TextList';
 import {Team} from './views/Team';
+import {ComingSoon} from './ui';
+import {UpdateNotice} from './UpdateNotice';
+import {comingSoon} from '../../../cms/release';
 
 type Session={status:'loading'}|{status:'unconfigured'}|{status:'error';message:string}|{status:'out'}|{status:'denied';email:string}|{status:'ready';email:string;admin:boolean;hr:boolean};
 type View='dashboard'|'editor'|'text'|'services'|'projects'|'jobs'|'settings'|'media'|'applications'|'inquiries'|'team';
@@ -26,6 +29,8 @@ const nav:{label:string;admin?:boolean;items:[View,string][]}[]=[
 ];
 const titles=Object.fromEntries(nav.flatMap(g=>g.items.map(([v,l])=>[v,{label:l,group:g.label}]))) as Record<View,{label:string;group:string}>;
 const allViews=Object.keys(titles) as View[];
+/** Screens held back by cms/release.ts. Your own computer shows everything (NEXT_PUBLIC_SHOW_ALL_SECTIONS=1 in .env.development.local). */
+const held:string[]=process.env.NEXT_PUBLIC_SHOW_ALL_SECTIONS==='1'?[]:comingSoon;
 
 function parse():{view:View;params:Record<string,string>}{
   const raw=typeof location==='undefined'?'':location.hash.replace(/^#\/?/,'');
@@ -133,13 +138,14 @@ function Shell({email,admin,hr,onSignOut}:{email:string;admin:boolean;hr:boolean
   const go=useCallback((view:string,params?:Record<string,string>)=>{location.hash='/'+view+(params&&Object.keys(params).length?'?'+new URLSearchParams(params).toString():'')},[]);
   const clearParams=useCallback(()=>{history.replaceState(null,'','#/'+route.view)},[route.view]);
   const {view,params}=route;
-  const wide=view==='editor';
+  const soon=held.includes(view);
+  const wide=view==='editor'&&!soon;
   return <MediaProvider value={media}><EditsProvider value={edits}>
     <div className="app" data-nav={navOpen?'open':'closed'}>
       <aside className="sidebar" aria-label="Main navigation">
         <Brand/>
         <nav className="nav">{nav.map(g=>({...g,items:hr?g.items.filter(([v])=>v==='applications'):g.items})).filter(g=>hr?g.items.length>0:(!g.admin||admin)).map(g=><div key={g.label}><div className="nav-label">{g.label}</div>
-          {g.items.map(([v,l])=><button key={v} aria-current={view===v?'page':undefined} onClick={()=>go(v)}><Icon name={v}/>{l}{(v==='applications'||v==='inquiries')&&badge>0&&v==='applications'?<span className="count">{badge}</span>:null}</button>)}</div>)}</nav>
+          {g.items.map(([v,l])=><button key={v} aria-current={view===v?'page':undefined} onClick={()=>go(v)}><Icon name={v}/>{l}{held.includes(v)&&<span className="soon-tag">Soon</span>}{(v==='applications'||v==='inquiries')&&badge>0&&v==='applications'?<span className="count">{badge}</span>:null}</button>)}</div>)}</nav>
         <div className="side-foot"><a href="/" target="_blank" rel="noreferrer">View live site<Icon name="external" size={15}/></a></div>
       </aside>
       <div className="scrim" onClick={()=>setNavOpen(false)}/>
@@ -157,17 +163,18 @@ function Shell({email,admin,hr,onSignOut}:{email:string;admin:boolean;hr:boolean
           </div>
         </header>
         <div className={wide?'':'page'}>
-          {view==='dashboard'&&<Dashboard admin={admin} go={go}/>}
-          {view==='editor'&&<Editor notify={notify} initialPath={params.path??'/'} go={go}/>}
-          {view==='text'&&<TextList notify={notify}/>}
-          {view==='services'&&<Services notify={notify} {...(params.edit?{edit:params.edit}:{})} clearEdit={clearParams}/>}
-          {view==='projects'&&<Projects notify={notify} {...(params.edit?{edit:params.edit}:{})} clearEdit={clearParams}/>}
-          {view==='jobs'&&<Jobs notify={notify}/>}
-          {view==='settings'&&<SettingsView notify={notify} admin={admin}/>}
-          {view==='media'&&<MediaView notify={notify} admin={admin}/>}
-          {view==='applications'&&(admin||hr)&&<Applications notify={notify} admin={admin}/>}
-          {view==='inquiries'&&admin&&<Inbox queue="inquiries" notify={notify}/>}
-          {view==='team'&&admin&&<Team notify={notify}/>}
+          {soon&&<ComingSoon title={titles[view].label}/>}
+          {!soon&&view==='dashboard'&&<Dashboard admin={admin} go={go}/>}
+          {!soon&&view==='editor'&&<Editor notify={notify} initialPath={params.path??'/'} go={go}/>}
+          {!soon&&view==='text'&&<TextList notify={notify}/>}
+          {!soon&&view==='services'&&<Services notify={notify} {...(params.edit?{edit:params.edit}:{})} clearEdit={clearParams}/>}
+          {!soon&&view==='projects'&&<Projects notify={notify} {...(params.edit?{edit:params.edit}:{})} clearEdit={clearParams}/>}
+          {!soon&&view==='jobs'&&<Jobs notify={notify}/>}
+          {!soon&&view==='settings'&&<SettingsView notify={notify} admin={admin}/>}
+          {!soon&&view==='media'&&<MediaView notify={notify} admin={admin}/>}
+          {!soon&&view==='applications'&&(admin||hr)&&<Applications notify={notify} admin={admin}/>}
+          {!soon&&view==='inquiries'&&admin&&<Inbox queue="inquiries" notify={notify}/>}
+          {!soon&&view==='team'&&admin&&<Team notify={notify}/>}
         </div>
       </div>
       <div className={'savebar'+(edits.pending?' show':'')} role="region" aria-label="Unsaved changes">
@@ -175,6 +182,7 @@ function Shell({email,admin,hr,onSignOut}:{email:string;admin:boolean;hr:boolean
         <button className="btn sm" onClick={edits.discard} disabled={edits.busy}>Discard</button>
         <button className="btn sm gold" onClick={()=>void edits.save()} disabled={edits.busy}>{edits.busy?'Publishing…':'Publish changes'}</button>
       </div>
+      <UpdateNotice unsaved={edits.pending>0}/>
       <div className="toasts" role="status" aria-live="polite">{toasts.map(t=><div key={t.id} className={'toast '+t.tone}>{t.message}</div>)}</div>
     </div>
   </EditsProvider></MediaProvider>;

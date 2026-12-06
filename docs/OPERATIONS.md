@@ -45,3 +45,9 @@ Studio → Team access (administrators only). Roles: Administrator (everything),
 - **Changes do not show on the public site:** public pages keep the published snapshot for 30 seconds; open Studio → save again to rebuild it.
 - **Database limit reached (Spark plan):** the site keeps serving its last good copy and the designed defaults; the admin shows errors until the daily quota resets.
 - **Set `FIRESTORE_LOG=1`** when running locally to print the billed reads and writes of every call.
+
+## Changing what is released ("Coming soon")
+Open `apps/web/cms/release.ts`. The list `comingSoon` holds Studio screens back: everyone who signs in, administrators included, sees a "Coming soon" page instead. Add a name to hold a screen (`['services', 'projects']`), delete it to open it. Names: editor, text, services, projects, jobs, settings, media, applications, inquiries, team. The Dashboard stays open, and this hides screens only: it does not change data or the public website. Your own computer shows everything (`NEXT_PUBLIC_SHOW_ALL_SECTIONS=1` in `apps/web/.env.development.local`). Then deploy as described above.
+
+## New releases reach open tabs
+Studio checks for a newer release when it opens, when you return to the tab and every five minutes. If one exists, a bar offers **Refresh now**, and Studio also refreshes by itself when you move to another screen (unless there are unsaved changes). The first deploy that includes this needs one manual hard refresh (Cmd + Shift + R).

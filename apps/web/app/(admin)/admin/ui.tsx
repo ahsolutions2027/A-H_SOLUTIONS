@@ -41,4 +41,8 @@ export function PageHead({title,text,children}:{title:string;text?:string;childr
 export function Empty({title,text,children}:{title:string;text?:string;children?:ReactNode}){
   return <div className="empty"><b>{title}</b>{text&&<p>{text}</p>}{children}</div>;
 }
+/** Shown in place of a screen that cms/release.ts holds back. */
+export function ComingSoon({title}:{title:string}){
+  return <div className="coming-soon" role="status"><span className="eyebrow">In progress</span><h2>{title} is coming soon</h2><p>We are finishing this screen. It will open here as soon as it is ready.</p><a className="btn" href="#/dashboard">Back to dashboard</a></div>;
+}
 export const slugify=(text:string)=>text.toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,80);
