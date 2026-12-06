@@ -1,4 +1,5 @@
 import {importPKCS8,SignJWT} from 'jose';
+import {siteKv} from './kv';
 
 type ServiceAccount={project_id:string;client_email:string;private_key:string};
 let account:ServiceAccount|undefined;
@@ -23,6 +24,12 @@ export async function serviceAccount():Promise<ServiceAccount|null>{
 /** OAuth access token for Google APIs (Firestore, Identity Toolkit), cached until shortly before it expires. */
 export async function accessToken():Promise<string>{
   if(cached&&cached.expires>Date.now()+60_000)return cached.token;
+  // A token minted by any recent instance is shared through KV, which saves a new instance a round trip to Google.
+  const kv=await siteKv();
+  if(kv){
+    try{const shared=await kv.get('gtoken','json') as {token:string;expires:number}|null;
+      if(shared&&shared.expires>Date.now()+120_000){cached=shared;return shared.token}}catch{/* mint a new one */}
+  }
   const sa=await serviceAccount();
   if(!sa)throw new Error('Service account is not configured.');
   const key=await importPKCS8(sa.private_key,'RS256');
@@ -36,5 +43,6 @@ export async function accessToken():Promise<string>{
   if(!response.ok)throw new Error('Google sign-in failed ('+response.status+').');
   const data=await response.json() as {access_token:string;expires_in:number};
   cached={token:data.access_token,expires:Date.now()+data.expires_in*1000};
+  if(kv)try{await kv.put('gtoken',JSON.stringify(cached),{expirationTtl:3000})}catch{/* optional */}
   return cached.token;
 }

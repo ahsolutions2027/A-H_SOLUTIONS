@@ -20,7 +20,7 @@ export function SettingsView({notify,admin}:{notify:Notify;admin:boolean}){
   }
   async function save(e:React.FormEvent){
     e.preventDefault();setBusy(true);
-    try{await staff({action:'saveSettings',settings:s});notify('Saved. Every page shows the new details within about 30 seconds.')}
+    try{await staff({action:'saveSettings',settings:s});notify('Saved. Every page shows the new details within about two minutes.')}
     catch(err){notify(err instanceof Error&&err.message!=='Review the submitted fields.'?err.message:'Check the emails, phone numbers and that links start with https://','error')}finally{setBusy(false)}
   }
   return <form onSubmit={save} className="stack" style={{gap:24}}>

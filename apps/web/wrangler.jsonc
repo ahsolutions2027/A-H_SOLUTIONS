@@ -4,6 +4,7 @@
   "compatibility_date": "2026-05-01",
   "compatibility_flags": ["nodejs_compat"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "kv_namespaces": [{ "binding": "SITE_KV", "id": "ee9db6bb89e544048fbf629605718150" }],
   "observability": { "enabled": true },
   "triggers": { "crons": ["17 2 * * *"] },
   "services": [{ "binding": "WORKER_SELF_REFERENCE", "service": "ah-solutions" }]

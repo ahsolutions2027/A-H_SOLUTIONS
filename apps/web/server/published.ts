@@ -1,4 +1,5 @@
 import {commit,getDoc,listDocs} from './firestore';
+import {siteKv} from './kv';
 
 /**
  * Everything the public website needs, stored as ONE document (site/published).
@@ -14,6 +15,7 @@ export type Published={
   projects:Record<string,unknown>[]|null;
 };
 export const PUBLISHED_PATH='site/published';
+const KV_KEY='published';
 const MAX_BYTES=900_000; // a Firestore document may be 1 MiB
 
 const strip=(rows:Record<string,unknown>[])=>rows.map(({_id,...rest})=>{void _id;return rest});
@@ -38,10 +40,19 @@ export async function savePublished():Promise<Published>{
   const snapshot=await buildPublished();
   if(JSON.stringify(snapshot).length>MAX_BYTES)throw new Error('The published snapshot is too large. Remove some content.');
   await commit([{kind:'set',path:PUBLISHED_PATH,data:snapshot as unknown as Record<string,unknown>}]);
+  // The fast copy for new server instances. Firestore stays the source of truth, so a failed KV write is not fatal.
+  try{await (await siteKv())?.put(KV_KEY,JSON.stringify(snapshot))}catch(error){console.error('kv put',error instanceof Error?error.message:error)}
   return snapshot;
 }
 
+/** KV first (milliseconds); Firestore only when KV is empty or unavailable, after which KV is filled for the next instance. */
 export async function readPublished():Promise<Published|null>{
+  const kv=await siteKv();
+  if(kv){
+    try{const hit=await kv.get(KV_KEY,'json') as Published|null;if(hit&&hit.version===1)return hit}catch{/* fall through to Firestore */}
+  }
   const doc=await getDoc(PUBLISHED_PATH);
-  return doc&&doc.version===1?doc as unknown as Published:null;
+  const snapshot=doc&&doc.version===1?doc as unknown as Published:null;
+  if(snapshot&&kv)try{await kv.put(KV_KEY,JSON.stringify(snapshot))}catch{/* optional */}
+  return snapshot;
 }
