@@ -50,7 +50,7 @@ async function notifyStaff(reference:string,role:string,name:string){
 }
 
 export async function POST(request:Request){
-  if(process.env.APPLICATIONS_ENABLED!=='1')return reply({error:'Online applications are closed. Please email careers@aandhsolutions.in.'},403);
+  if(process.env.APPLICATIONS_ENABLED!=='1')return reply({error:'Online applications are closed. Please email careers@ahsolutions.in.'},403);
   let data:FormData;
   try{data=await request.formData()}catch{return reply({error:'Invalid request.'},400)}
   // Bots fill hidden fields and submit instantly; people do neither.
@@ -86,6 +86,6 @@ export async function POST(request:Request){
     return reply({reference});
   }catch(error){
     console.error('apply',error instanceof Error?error.message:error);
-    return reply({error:'We could not save your application. Please try again, or email careers@aandhsolutions.in.'},500);
+    return reply({error:'We could not save your application. Please try again, or email careers@ahsolutions.in.'},500);
   }
 }

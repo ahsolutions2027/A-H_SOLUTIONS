@@ -92,9 +92,27 @@
   "page": "home",
   "area": "Hero · Great service is practised, not promised.",
   "kind": "Image",
-  "text": "/homepage/photo-1.webp",
+  "text": "/homepage/photo-hero-fintech-kyc.webp",
   "long": false,
-  "alt": "Fintech KYC Pod at A and H Solutions"
+  "alt": "Fintech KYC Pod · first photo"
+ },
+ {
+  "key": "home-fkteju",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Image",
+  "text": "/homepage/photo-hero-fintech-kyc-review.webp",
+  "long": false,
+  "alt": "Fintech KYC Pod · second photo"
+ },
+ {
+  "key": "home-0kovyk",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Image",
+  "text": "/homepage/photo-hero-fintech-full-team.webp",
+  "long": false,
+  "alt": "Fintech KYC Pod · third photo"
  },
  {
   "key": "home-t7cjno",
@@ -169,11 +187,11 @@
   "long": false
  },
  {
-  "key": "home-wjv8p5",
+  "key": "home-e6kys1",
   "page": "home",
   "area": "Hero · Great service is practised, not promised.",
   "kind": "Text",
-  "text": "LIVE SLA",
+  "text": "Sample SLA",
   "long": false
  },
  {
@@ -190,6 +208,22 @@
   "area": "Hero · Great service is practised, not promised.",
   "kind": "Text",
   "text": "Fintech Merchant KYC Pod",
+  "long": false
+ },
+ {
+  "key": "home-1umj6sf",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Telecalling & Reactivation Desk",
+  "long": false
+ },
+ {
+  "key": "home-1ejsk85",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Banking & BFSI Operations",
   "long": false
  },
  {
@@ -217,11 +251,11 @@
   "long": false
  },
  {
-  "key": "home-1631f5r",
+  "key": "home-2uuq3j",
   "page": "home",
   "area": "Hero · Great service is practised, not promised.",
   "kind": "Text",
-  "text": "THROUGHPUT",
+  "text": "Throughput",
   "long": false
  },
  {
@@ -233,11 +267,11 @@
   "long": false
  },
  {
-  "key": "home-1jnza2m",
+  "key": "home-699ohq",
   "page": "home",
   "area": "Hero · Great service is practised, not promised.",
   "kind": "Text",
-  "text": "AUDIT QA",
+  "text": "Audit QA",
   "long": false
  },
  {
@@ -249,11 +283,11 @@
   "long": false
  },
  {
-  "key": "home-nfrm1y",
+  "key": "home-fhbsli",
   "page": "home",
   "area": "Hero · Great service is practised, not promised.",
   "kind": "Text",
-  "text": "LAUNCH",
+  "text": "Launch",
   "long": false
  },
  {
@@ -265,13 +299,127 @@
   "long": false
  },
  {
+  "key": "home-2uuq3j-1",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Throughput",
+  "long": false
+ },
+ {
+  "key": "home-1jn6q4o",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "+34%",
+  "long": false
+ },
+ {
+  "key": "home-699ohq-1",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Audit QA",
+  "long": false
+ },
+ {
+  "key": "home-xw6rsx",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "98.4%",
+  "long": false
+ },
+ {
+  "key": "home-fhbsli-1",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Launch",
+  "long": false
+ },
+ {
+  "key": "home-imugt0-1",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "14d",
+  "long": false
+ },
+ {
+  "key": "home-2uuq3j-2",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Throughput",
+  "long": false
+ },
+ {
+  "key": "home-ijpvlx",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "-42%",
+  "long": false
+ },
+ {
+  "key": "home-699ohq-2",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Audit QA",
+  "long": false
+ },
+ {
+  "key": "home-d7e8u3",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "100%",
+  "long": false
+ },
+ {
+  "key": "home-fhbsli-2",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "Launch",
+  "long": false
+ },
+ {
+  "key": "home-tdqe54",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Text",
+  "text": "21d",
+  "long": false
+ },
+ {
   "key": "home-6a8lli",
   "page": "home",
   "area": "Hero · Great service is practised, not promised.",
   "kind": "Image",
-  "text": "/homepage/photo-2.webp",
+  "text": "/homepage/photo-hero-telecom-care.webp",
   "long": false,
-  "alt": "Telecom Care Desk at A and H Solutions"
+  "alt": "Telecom Care Pod · first photo"
+ },
+ {
+  "key": "home-03t1za",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Image",
+  "text": "/homepage/photo-hero-telecom-care-ceo.webp",
+  "long": false,
+  "alt": "Telecom Care Pod · second photo"
+ },
+ {
+  "key": "home-fzjmlc",
+  "page": "home",
+  "area": "Hero · Great service is practised, not promised.",
+  "kind": "Image",
+  "text": "/homepage/photo-hero-telecom-full-team.webp",
+  "long": false,
+  "alt": "Telecom Care Pod · third photo"
  },
  {
   "key": "home-1dg1uhc",
@@ -1698,7 +1846,7 @@
   "page": "global",
   "area": "Footer",
   "kind": "Text",
-  "text": "© 2026 A and H Solutions · Karan Nagar, Srinagar 190001",
+  "text": "© 2026 A&H Solutions · Karan Nagar, Srinagar 190001",
   "long": false
  },
  {
@@ -1706,7 +1854,7 @@
   "page": "global",
   "area": "Footer",
   "kind": "Text",
-  "text": "hello@aandhsolutions.in",
+  "text": "hello@ahsolutions.in",
   "long": false
  },
  {
@@ -2491,7 +2639,7 @@
   "page": "projects",
   "area": "18-Seat Merchant KYC Pod Cuts Backlog from 6 Days to 4 Hours",
   "kind": "Paragraph",
-  "text": "A high-growth payments aggregator partnered with A and H Solutions to clear 14,000+ pending merchant onboarding files while maintaining 99.4% compliance accuracy.",
+  "text": "A high-growth payments aggregator partnered with A&H Solutions to clear 14,000+ pending merchant onboarding files while maintaining 99.4% compliance accuracy.",
   "long": true
  },
  {
@@ -2981,7 +3129,7 @@
   "kind": "Image",
   "text": "/homepage/photo-5.webp",
   "long": false,
-  "alt": "A and H Solutions Srinagar Headquarters"
+  "alt": "A&H Solutions Srinagar Headquarters"
  },
  {
   "key": "about-pchqte",
@@ -3979,7 +4127,7 @@
   "kind": "Image",
   "text": "/homepage/photo-6.webp",
   "long": false,
-  "alt": "A and H Solutions Srinagar Team"
+  "alt": "A&H Solutions Srinagar Team"
  },
  {
   "key": "careers-1utt7yl",
@@ -4226,7 +4374,7 @@
   "page": "contact",
   "area": "Hero · Request a Custom Pod Proposal",
   "kind": "Link",
-  "text": "hello@aandhsolutions.in",
+  "text": "hello@ahsolutions.in",
   "long": false
  },
  {
@@ -4490,7 +4638,7 @@
   "page": "contact",
   "area": "Karan Nagar, Srinagar",
   "kind": "Text",
-  "text": "I agree to A and H Solutions’ Privacy Policy for proposal follow-up",
+  "text": "I agree to A&H Solutions’ Privacy Policy for proposal follow-up",
   "long": false
  },
  {
@@ -4506,7 +4654,7 @@
   "page": "contact",
   "area": "Karan Nagar, Srinagar",
   "kind": "Paragraph",
-  "text": "Send the draft from your email app. If it did not open, email hello@aandhsolutions.in directly.",
+  "text": "Send the draft from your email app. If it did not open, email hello@ahsolutions.in directly.",
   "long": true
  },
  {
@@ -4530,7 +4678,7 @@
   "page": "contact",
   "area": "Karan Nagar, Srinagar",
   "kind": "Paragraph",
-  "text": "A and H Solutions · Karan Nagar, Srinagar 190001, Jammu & Kashmir",
+  "text": "A&H Solutions · Karan Nagar, Srinagar 190001, Jammu & Kashmir",
   "long": false
  },
  {
@@ -4538,7 +4686,7 @@
   "page": "contact",
   "area": "Karan Nagar, Srinagar",
   "kind": "Text",
-  "text": "EMAIL: hello@aandhsolutions.in",
+  "text": "EMAIL: hello@ahsolutions.in",
   "long": false
  },
  {
@@ -4578,7 +4726,7 @@
   "page": "contact",
   "area": "Karan Nagar, Srinagar",
   "kind": "Text",
-  "text": "hello@aandhsolutions.in",
+  "text": "hello@ahsolutions.in",
   "long": false
  },
  {
@@ -4626,7 +4774,7 @@
   "page": "contact",
   "area": "Karan Nagar, Srinagar",
   "kind": "Text",
-  "text": "careers@aandhsolutions.in",
+  "text": "careers@ahsolutions.in",
   "long": false
  },
  {
@@ -4644,7 +4792,7 @@
   "kind": "Image",
   "text": "/homepage/photo-5.webp",
   "long": false,
-  "alt": "A and H Solutions Karan Nagar Hub"
+  "alt": "A&H Solutions Karan Nagar Hub"
  },
  {
   "key": "contact-1a1vs1r",
@@ -5099,7 +5247,7 @@
   "page": "legal",
   "area": "Hero · Privacy, Terms & Site Directory",
   "kind": "Paragraph",
-  "text": "Clean-room data governance standards, statutory compliance disclosures, and full navigation for A and H Solutions.",
+  "text": "Clean-room data governance standards, statutory compliance disclosures, and full navigation for A&H Solutions.",
   "long": true
  },
  {
@@ -5139,7 +5287,7 @@
   "page": "legal",
   "area": "Privacy & Data Protection (2026)",
   "kind": "Paragraph",
-  "text": "A and H Solutions processes enterprise client and applicant data strictly for contracted operations delivery, statutory payroll governance (PF/ESIC), and SLA auditing.",
+  "text": "A&H Solutions processes enterprise client and applicant data strictly for contracted operations delivery, statutory payroll governance (PF/ESIC), and SLA auditing.",
   "long": true
  },
  {
@@ -5148,6 +5296,54 @@
   "area": "Privacy & Data Protection (2026)",
   "kind": "Paragraph",
   "text": "Our Karan Nagar, Srinagar facility uses role-based, monitored workstations for CRM and KYC work and prohibits unauthorized local storage. For field or work-from-home assignments, ask the operations desk which workflows and access arrangements apply.",
+  "long": true
+ },
+ {
+  "key": "legal-1xw69um",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Heading",
+  "text": "Master Services & SLA Terms",
+  "long": false
+ },
+ {
+  "key": "legal-1pb31hb",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "Every dedicated pod operates under a mutually signed Statement of Work defining seat count, 14-day mobilization milestones, and daily QA audit thresholds.",
+  "long": true
+ },
+ {
+  "key": "legal-5ij64y",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "Consolidated monthly invoicing covers full associate compensation, floor supervision, and statutory compliance.",
+  "long": true
+ },
+ {
+  "key": "legal-1opzk03",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Heading",
+  "text": "NDA & Clean-Room Security",
+  "long": false
+ },
+ {
+  "key": "legal-v3ipmu",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "Every floor associate and QA supervisor executes an individual Non-Disclosure Agreement prior to onboarding onto any client pod.",
+  "long": true
+ },
+ {
+  "key": "legal-12g3to3",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "Workstations enforce role-based access, encrypted audit logging, and supervisor-monitored floor protocols.",
   "long": true
  },
  {
@@ -5379,7 +5575,7 @@
   "page": "legal",
   "area": "Privacy & Data Protection (2026)",
   "kind": "Paragraph",
-  "text": "Karan Nagar, Srinagar 190001 · hello@aandhsolutions.in · 24h SLA response",
+  "text": "Karan Nagar, Srinagar 190001 · hello@ahsolutions.in · 24h SLA response",
   "long": false
  },
  {

@@ -3,29 +3,36 @@ export type SocialKey='linkedin'|'facebook'|'instagram'|'x'|'youtube'|'whatsapp'
 /** The strip above the header. Defaults are the designed wording. */
 export type Banner={enabled:boolean;label:string;message:string;linkText:string;linkUrl:string};
 export type Settings={email:string;careersEmail:string;phoneDisplay:string;phoneTel:string;address:string;social:Record<SocialKey,string>;banner:Banner};
-export const bannerDefaults:Banner={enabled:true,label:'NEW:',message:'Field teams, telecalling desks, and hub operations across India.',linkText:'Book a live walkthrough.',linkUrl:'/contact'};
-export const settingDefaults:Settings={email:'hello@aandhsolutions.in',careersEmail:'careers@aandhsolutions.in',phoneDisplay:'91035 47706',phoneTel:'+919103547706',address:'Karan Nagar, Srinagar 190001',
+export const bannerDefaults:Banner={enabled:true,label:'NEW:',message:'Field teams, telecalling desks, and hub operations across India.',linkText:'Book a live walkthrough.',linkUrl:'/contact?inquiry=walkthrough'};
+export const settingDefaults:Settings={email:'hello@ahsolutions.in',careersEmail:'careers@ahsolutions.in',phoneDisplay:'91035 47706',phoneTel:'+919103547706',address:'Karan Nagar, Srinagar 190001',
   social:{linkedin:'',facebook:'',instagram:'',x:'',youtube:'',whatsapp:''},banner:bannerDefaults};
 export const socialKeys:SocialKey[]=['linkedin','facebook','instagram','x','youtube','whatsapp'];
+
+export function normalizeEmailDomain(text:string){
+  return text.replace(/@aandhsolutions\.in(?![a-z0-9-]|\.[a-z0-9-])/gi,'@ahsolutions.in');
+}
 
 export function normalizeSettings(raw:unknown):Settings{
   const source=(raw&&typeof raw==='object'?raw:{}) as Record<string,unknown>;
   const text=(key:Exclude<keyof Settings,'social'|'banner'>)=>typeof source[key]==='string'&&(source[key] as string).trim()?(source[key] as string).trim():settingDefaults[key];
   const social=(source.social&&typeof source.social==='object'?source.social:{}) as Record<string,unknown>;
-  return {email:text('email'),careersEmail:text('careersEmail'),phoneDisplay:text('phoneDisplay'),phoneTel:text('phoneTel'),address:text('address'),
+  return {email:normalizeEmailDomain(text('email')),careersEmail:normalizeEmailDomain(text('careersEmail')),phoneDisplay:text('phoneDisplay'),phoneTel:text('phoneTel'),address:text('address'),
     social:Object.fromEntries(socialKeys.map(k=>[k,typeof social[k]==='string'?(social[k] as string).trim():''])) as Record<SocialKey,string>,
     banner:normalizeBanner(source.banner)};
 }
 export function normalizeBanner(raw:unknown):Banner{
   const b=(raw&&typeof raw==='object'?raw:{}) as Record<string,unknown>;
   const str=(key:keyof Omit<Banner,'enabled'>)=>typeof b[key]==='string'?(b[key] as string).trim():bannerDefaults[key];
-  return {enabled:typeof b.enabled==='boolean'?b.enabled:true,label:str('label'),message:str('message'),linkText:str('linkText'),linkUrl:str('linkUrl')};
+  const linkText=str('linkText'),linkUrl=str('linkUrl');
+  // Retarget previously saved copies of the default walkthrough link.
+  const legacyWalkthrough=linkText===bannerDefaults.linkText&&linkUrl==='/contact';
+  return {enabled:typeof b.enabled==='boolean'?b.enabled:true,label:str('label'),message:str('message'),linkText,linkUrl:legacyWalkthrough?bannerDefaults.linkUrl:linkUrl};
 }
 const escape=(value:string)=>value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
 /** Swap the default company details for the saved ones, in text and in links. */
 export function applySettings(html:string,settings:Settings){
-  let out=html;
+  let out=normalizeEmailDomain(html);
   for(const key of ['email','careersEmail','phoneDisplay','phoneTel','address'] as const){
     if(settings[key]!==settingDefaults[key])out=out.split(settingDefaults[key]).join(escape(settings[key]));
   }
@@ -63,12 +70,12 @@ export function applyBanner(html:string,banner:Banner){
   const link=banner.linkText&&banner.linkUrl?`<a href="${escape(banner.linkUrl)}" class="underline font-semibold hover:text-light-secondary-container transition-colors">${escape(banner.linkText)}</a>`:'';
   const external=/^https?:\/\//i.test(banner.linkUrl);
   const anchor=external?link.replace('<a ','<a target="_blank" rel="noopener noreferrer" '):link;
-  return html.replace(strip,`<div id="top-banner" class="bg-light-primary text-light-on-primary px-6 py-2.5 text-label-lg relative">
+  return html.replace(strip,()=>`<div id="top-banner" class="bg-light-primary text-light-on-primary px-6 py-2.5 text-label-lg relative">
     <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 text-center pr-8">
       ${label}
       <span>${escape(banner.message)}</span>
       ${anchor}
     </div>
-    <button id="close-banner" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-light-on-primary/10 text-light-on-primary text-label-sm flex items-center justify-center hover:bg-light-on-primary/20" aria-label="Dismiss">×</button>
+    <button id="close-banner" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-light-on-primary/10 text-light-on-primary text-label-sm flex items-center justify-center hover:bg-light-on-primary/20" aria-label="Dismiss announcement">×</button>
   </div>`);
 }

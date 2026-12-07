@@ -1,6 +1,7 @@
 import {siteTemplates,siteDefaults,assetVersion} from './generated/site-templates.generated';
-import {applyBanner,applySettings,socialRow,type Settings} from './settings';
+import {applyBanner,applySettings,normalizeEmailDomain,settingDefaults,socialRow,type Settings} from './settings';
 import {imageUrl} from './images';
+import type {PublicHomepageResult} from './homepageResult';
 import {projectCard,projectMain,serviceCard,serviceMain} from './detail';
 import type {ProjectDoc,ServiceDoc} from './catalog';
 
@@ -9,11 +10,10 @@ export const sitePages:Record<string,string>={'/':'home','/services':'services',
 
 export type SiteRole={slug:string;title:string;location:string;summary:string;responsibilities:string;requirements:string;closesAt:string;category?:string|undefined;badge?:string|undefined;updatedAt?:string|undefined};
 /** Everything a render needs: saved text/photo edits, company settings, the catalog and whether this is the editor preview. */
-export type Ctx={overrides:Record<string,string>;settings:Settings;edit:boolean;services:ServiceDoc[];projects:ProjectDoc[]};
+export type Ctx={overrides:Record<string,string>;settings:Settings;homepageResult?:PublicHomepageResult|null;edit:boolean;services:ServiceDoc[];projects:ProjectDoc[]};
 
 const escapeText=(value:string)=>value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const escapeAttr=(value:string)=>escapeText(value).replace(/"/g,'&quot;');
-const CONTACT_EMAIL='careers@aandhsolutions.in';
 
 const scripts=['gsap.min.js','ScrollTrigger.min.js','SplitText.min.js','lenis.min.js'].map(name=>`<script src="/fx/vendor/${name}?v=${assetVersion}" defer></script>`).join('')+`<script src="/fx/motion.js?v=${assetVersion}" defer></script>`;
 const styles=`<link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png"><link rel="apple-touch-icon" href="/brand/apple-touch-icon.png"><link rel="stylesheet" href="/fx/motion.css?v=${assetVersion}"><meta name="theme-color" content="#0E2235">`;
@@ -73,7 +73,8 @@ function finish(html:string,ctx:Ctx,path:string,extra:{head?:string;scripts?:str
   let out=applyBanner(applySettings(html,ctx.settings),ctx.settings.banner);
   const row=socialRow(ctx.settings);
   if(row)out=out.replace(/(<div class="md:col-span-2 space-y-3">[\s\S]*?<\/p>)/,(m)=>m+row);
-  return dress(out,path,ctx,extra);
+  const branded=normalizeEmailDomain(out).replace(/\bA and H Solutions\b/gi,'A&amp;H Solutions');
+  return dress(branded,path,ctx,extra);
 }
 function roleCard(role:SiteRole){
   const detail=escapeText(role.location)+' · '+escapeText(role.summary.length>130?role.summary.slice(0,127).trimEnd()+'…':role.summary);
@@ -89,15 +90,39 @@ function roleCard(role:SiteRole){
 function rolesBlock(roles:SiteRole[]){
   if(!roles.length)return `<div class="card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-6 space-y-2">
           <h3 class="font-title text-title-lg font-bold text-light-primary">No openings right now</h3>
-          <p class="text-body-md text-light-on-surface-variant">New roles are published here first. You can also send your résumé to <a class="underline" href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>.</p>
+          <p class="text-body-md text-light-on-surface-variant">New roles are published here first. You can also send your résumé to <a class="underline" href="mailto:${settingDefaults.careersEmail}">${settingDefaults.careersEmail}</a>.</p>
         </div>`;
   return roles.map(roleCard).join('\n        ');
+}
+
+function homepageResultCard(entry:PublicHomepageResult|null|undefined){
+  if(!entry)return '';
+  const url=imageUrl(entry.image,process.env.CLOUDINARY_CLOUD_NAME,900);
+  if(!url)return '';
+  const date=new Intl.DateTimeFormat('en-IN',{day:'numeric',month:'short',year:'numeric',timeZone:'UTC'}).format(new Date(entry.measuredOn));
+  return `<article class="homepage-result" aria-labelledby="homepage-result-heading">
+    <div class="homepage-result-copy">
+      <p class="homepage-result-meta"><span>Case study</span><time datetime="${escapeAttr(entry.measuredOn)}">${date}</time></p>
+      <h2 id="homepage-result-heading">${escapeText(entry.result)}</h2>
+      <p class="homepage-result-context">${escapeText(entry.context)}</p>
+    </div>
+    <figure>
+      <img src="${escapeAttr(url)}" alt="${escapeAttr(entry.photoAlt)}" width="900" height="560" loading="lazy" decoding="async">
+      <figcaption>${escapeText(entry.photoCaption)}</figcaption>
+    </figure>
+  </article>`;
 }
 
 export function renderSitePage(page:string,ctx:Ctx,roles:SiteRole[]|null){
   const template=siteTemplates[page];
   if(!template)return null;
   let html=fill(template,ctx);
+  if(page==='home'){
+    html=html.replace('<!-- homepage-result -->',()=>homepageResultCard(ctx.homepageResult));
+    // The 4K source is reserved for high pixel densities. Studio replacements keep their own source.
+    html=html.replace(/(<img data-hero-photo(?: data-hero-alternate)? src="\/homepage\/photo-hero-([a-z-]+)\.webp")/g,
+      (tag:string,_source:string,name:string)=>tag+' srcset="/homepage/photo-hero-'+name+'.webp 900w, /homepage/hero-'+name+'-4k.webp 2160w" sizes="(max-width: 1023px) 48vw, 300px"');
+  }
   if(page==='careers'&&roles){
     html=html.replace(/(<div class="space-y-4" data-cms-roles>)[\s\S]*?(<\/div>\s*<\/section>)/,(_m,open:string,close:string)=>open+'\n        '+rolesBlock(roles)+'\n      '+close);
   }
@@ -145,7 +170,7 @@ function applyBlock(role:SiteRole,options:RolePageOptions,subject:string){
       <span class="font-mono text-label-sm uppercase text-light-secondary block">Apply</span>
       <h2 class="font-headline text-headline-md text-light-primary">Send your résumé to the Srinagar hiring desk</h2>
       <p class="text-body-md text-light-on-surface-variant">Mention the role title in your email. Shortlisted candidates are called by the operations team.</p>
-      <a href="mailto:${CONTACT_EMAIL}?subject=${subject}" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-7 py-3.5 text-label-lg font-bold hover:opacity-95">Apply by Email →</a>
+      <a href="mailto:${settingDefaults.careersEmail}?subject=${subject}" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-7 py-3.5 text-label-lg font-bold hover:opacity-95">Apply by Email →</a>
     </div>`;
   }
   const field=(id:string,label:string,control:string,hint='')=>`<div class="fx-field"><label for="${id}">${label}</label>${control}${hint?`<small>${hint}</small>`:''}<span class="fx-error" id="${id}-error" role="alert"></span></div>`;

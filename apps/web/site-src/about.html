@@ -30,6 +30,10 @@
       transform: perspective(1000px) translateY(-5px) rotateX(1.5deg);
       box-shadow: 0 20px 42px -8px rgba(14, 34, 53, 0.45), 0 36px 72px -14px rgba(14, 34, 53, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.22);
     }
+    @media (max-width: 639px) {
+      .hub-caption { flex-wrap: wrap; justify-content: flex-start; gap: .35rem; padding: .45rem .55rem; }
+      .hub-caption > .font-mono { flex-shrink: 0; white-space: nowrap; }
+    }
       .founder-feature { max-width: 76rem; margin: auto; padding: clamp(3rem, 6vw, 6rem) 1.5rem; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; color: #102537; }
     .founder-feature figure { margin: 0; }
     @property --founder-border-angle {
@@ -79,7 +83,7 @@
     <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 text-center pr-8">
       <span class="font-mono text-label-sm font-bold text-light-secondary-container uppercase">NEW:</span>
       <span>Field teams, telecalling desks, and hub operations across India.</span>
-      <a href="/contact" class="underline font-semibold hover:text-light-secondary-container transition-colors">Book a live walkthrough.</a>
+      <a href="/contact?inquiry=walkthrough" class="underline font-semibold hover:text-light-secondary-container transition-colors">Book a live walkthrough.</a>
     </div>
     <button id="close-banner" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-light-on-primary/10 text-light-on-primary text-label-sm flex items-center justify-center hover:bg-light-on-primary/20" aria-label="Dismiss">×</button>
   </div>
@@ -87,8 +91,8 @@
   <!-- Segmented Pure White Navigation -->
   <header class="lg:sticky lg:top-0 z-50 bg-light-surface border-b border-light-outline-variant" style="font-family: &#39;PT Sans&#39;, sans-serif;">
     <div class="max-w-7xl mx-auto px-6 h-18 flex items-center justify-between gap-6">
-      <a href="/" title="Home — A and H Solutions" class="flex items-center gap-3 py-3 shrink-0">
-        <img src="/brand/logo-lockup.webp" alt="A and H Solutions" width="82" height="44" style="height:44px;width:auto" class="shrink-0">
+      <a href="/" title="Home — A&amp;H Solutions" class="flex items-center gap-3 py-3 shrink-0">
+        <img src="/brand/logo-lockup.webp" alt="A&amp;H Solutions" width="82" height="44" style="height:44px;width:auto" class="shrink-0">
       </a>
 
       <nav class="hidden lg:flex items-center gap-8 text-label-lg font-bold text-light-on-surface">
@@ -139,8 +143,8 @@
         <div class="lg:col-span-6 grid grid-cols-12 gap-4 items-center">
           <div class="col-span-7">
             <div class="card-3d relative rounded-3xl overflow-hidden h-80 border border-light-outline-variant">
-              <img src="/homepage/photo-5.webp" alt="A and H Solutions Srinagar Headquarters" class="w-full h-full object-cover">
-              <div class="absolute bottom-4 left-4 right-4 rounded-xl bg-light-surface px-4 py-2.5 border border-light-outline-variant flex items-center justify-between shadow-lg">
+              <img src="/homepage/photo-5.webp" alt="A&amp;H Solutions Srinagar Headquarters" class="w-full h-full object-cover">
+              <div class="hub-caption absolute bottom-4 left-4 right-4 rounded-xl bg-light-surface px-4 py-2.5 border border-light-outline-variant flex items-center justify-between shadow-lg">
                 <span class="font-title text-label-lg font-bold text-light-primary">Karan Nagar HQ</span>
                 <span class="rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm px-2.5 py-0.5 font-bold">190001</span>
               </div>
@@ -382,7 +386,7 @@
     <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-10 pb-10 border-b border-light-on-primary/15">
       <div class="md:col-span-2 space-y-3">
         <a href="/" class="flex items-center gap-3">
-          <img src="/brand/logo-mark.webp" alt="A and H Solutions logo" width="76" height="34" style="height:34px;width:auto;background:#fff;border-radius:8px;padding:4px;box-sizing:content-box" class="shrink-0">
+          <img src="/brand/logo-mark.webp" alt="A&amp;H Solutions logo" width="76" height="34" style="height:34px;width:auto;background:#fff;border-radius:8px;padding:4px;box-sizing:content-box" class="shrink-0">
           <span class="font-display text-title-lg font-bold text-light-on-primary">A &amp; H Solutions</span>
         </a>
         <p class="text-body-md text-light-on-primary-container max-w-md">Headquartered in Srinagar, A&amp;H Solutions supports merchant onboarding, BPO, banking, and government projects across India.</p>
@@ -402,8 +406,8 @@
       </div>
     </div>
     <div class="max-w-7xl mx-auto pt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-label-sm text-light-on-primary-container">
-      <span>© 2026 A and H Solutions · Karan Nagar, Srinagar 190001</span>
-      <span>hello@aandhsolutions.in</span>
+      <span>© 2026 A&amp;H Solutions · Karan Nagar, Srinagar 190001</span>
+      <span>hello@ahsolutions.in</span>
     </div>
   </footer>
 

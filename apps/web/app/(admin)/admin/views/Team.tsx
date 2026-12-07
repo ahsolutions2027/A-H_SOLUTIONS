@@ -41,7 +41,7 @@ export function Team({notify}:{notify:Notify}){
     </div>
     {adding&&<Modal title="Add a person" onClose={()=>setAdding(false)}>
       <form onSubmit={invite} className="stack" style={{gap:14}}>
-        <div className="field"><label htmlFor="inv-email">Email</label><input id="inv-email" className="input" name="email" type="email" required autoComplete="off" placeholder="name@aandhsolutions.in"/></div>
+        <div className="field"><label htmlFor="inv-email">Email</label><input id="inv-email" className="input" name="email" type="email" required autoComplete="off" placeholder="name@ahsolutions.in"/></div>
         <div className="field"><label htmlFor="inv-role">Role</label><select id="inv-role" className="select" name="role" defaultValue="editor"><option value="editor">Editor: content, jobs, services, projects, photos</option><option value="hr">HR: applications only (view, call tracking, Excel, résumés)</option><option value="admin">Administrator: everything, including settings, inbox and team</option></select></div>
         <p className="muted">New people get an email with a link to choose their own password. You never see or set it.</p>
         <div className="row"><button className="btn gold" disabled={busy}>{busy?'Adding…':'Add person'}</button><button type="button" className="btn" onClick={()=>setAdding(false)} disabled={busy}>Cancel</button></div>

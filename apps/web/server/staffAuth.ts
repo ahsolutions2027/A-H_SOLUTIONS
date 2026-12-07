@@ -3,13 +3,14 @@ import {serviceAccount} from './google';
 import {getDoc} from './firestore';
 
 const keys=createRemoteJWKSet(new URL('https://www.googleapis.com/service_accounts/v1/jwk/securetoken@system.gserviceaccount.com'));
-/** When a person's role last changed. Tokens issued before that moment are refused, so removal takes effect at once instead of when the hour-long token expires. */
+/** Cache successful role checks briefly. A failed check must not authorize a session. */
 const changes=new Map<string,{at:number;checked:number}>();
 async function changedAt(uid:string){
   const hit=changes.get(uid);
   if(hit&&Date.now()-hit.checked<5_000)return hit.at;
-  let at=0;
-  try{const doc=await getDoc('staffAccess/'+uid);at=doc&&typeof doc.changedAt==='string'?Date.parse(doc.changedAt)/1000:0}catch{at=0}
+  const doc=await getDoc('staffAccess/'+uid);
+  const at=doc===null?0:Date.parse(String(doc.changedAt))/1000;
+  if(!Number.isFinite(at))throw new Error('Invalid staff access timestamp.');
   changes.set(uid,{at,checked:Date.now()});
   return at;
 }
@@ -27,8 +28,8 @@ export async function verifyStaff(request:Request):Promise<Staff|null>{
   if(!token||!sa)return null;
   try{
     const {payload}=await jwtVerify(token,keys,{issuer:'https://securetoken.google.com/'+sa.project_id,audience:sa.project_id});
-    if(!payload.sub)return null;
-    if(typeof payload.iat==='number'&&await changedAt(payload.sub)>payload.iat)return null;
+    if(!payload.sub||typeof payload.iat!=='number')return null;
+    if(await changedAt(payload.sub)>payload.iat)return null;
     return {uid:payload.sub,email:typeof payload.email==='string'?payload.email:'',admin:payload.admin===true,editor:payload.editor===true,hr:payload.hr===true};
   }catch{return null}
 }

@@ -67,7 +67,6 @@ a[class*="border-light-primary"].rounded-full:hover { background: #0E2235; color
 /* Small phones: the header row (logo + quote button + menu) overflowed below ~400px */
 @media (max-width: 420px) {
   #top-banner { padding: 8px 12px; font-size: 13px; line-height: 18px; }
-  #top-banner > div { padding-right: 28px; gap: 4px 6px; flex-wrap: wrap; }
   header > div:first-child { padding-left: 16px; padding-right: 16px; gap: 10px; }
   header > div:first-child > a:first-child { gap: 8px; padding-top: 8px; padding-bottom: 8px; }
   header > div:first-child > a:first-child img { height: 38px !important; width: auto !important; }
@@ -123,6 +122,12 @@ a[class*="border-light-primary"].rounded-full:hover { background: #0E2235; color
   [data-swipe] > * { flex: 0 0 82%; scroll-snap-align: center; min-width: 0; }
   .grid-cols-3 > div > span.text-label-sm { font-size: 10px; letter-spacing: 0; }
   .grid-cols-3 > div.p-3 { padding: .6rem; }
+  .benchmark-table table { min-width: 36rem; }
+  .benchmark-table :is(th, td) { padding: .85rem; overflow-wrap: normal; }
+  main[data-fx-entity="project:merchant-expansion"] .fx-hero-copy h1 {
+    font-size: clamp(1.5rem, 6.5vw, 1.875rem);
+    line-height: 1.15;
+  }
   /* Every call-to-action button: one consistent, centred, full-width tap target */
   section a.rounded-full, footer a.rounded-full { display: flex; align-items: center; justify-content: center; text-align: center; gap: .4em; width: 100%; max-width: 22rem; min-height: 48px; padding-top: .8rem; padding-bottom: .8rem; line-height: 1.25; }
   .text-center > a.rounded-full, .text-center a.rounded-full, [class*="items-center"][class*="flex-col"] > a.rounded-full { margin-left: auto; margin-right: auto; }
@@ -135,12 +140,19 @@ h1, h2 { text-wrap: balance; }
 .v6-st-btn span:last-child { white-space: nowrap; }
 
 /* Announcement banner: keep the NEW tag on one line */
-#top-banner > div > span:first-child { white-space: nowrap; flex: none; }
+#top-banner > div > span.uppercase:first-child { white-space: nowrap; flex: none; }
 #top-banner .fx-row { display: inline-flex; align-items: center; gap: 10px; padding-right: 56px; white-space: nowrap; flex: none; }
-#top-banner .fx-row > a { padding: 0; }
-#top-banner.fx-ticker-on > div { display: block; overflow: hidden; margin-right: 40px; padding: 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+#top-banner.fx-ticker-on > div { display: block; flex: 1; min-width: 0; overflow: hidden; margin-right: 48px; padding: 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
 #top-banner .fx-track { display: flex; width: max-content; animation: fx-marquee 26s linear infinite; }
 #top-banner:hover .fx-track { animation-play-state: paused; }
+#close-banner { font: 400 20px/1 system-ui, sans-serif; }
+#close-banner:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+@media (max-width: 767px) {
+  #top-banner { min-height: 52px; }
+  #top-banner > div { padding-right: 56px; gap: 4px 8px; flex-wrap: wrap; overflow-wrap: anywhere; }
+  #top-banner.fx-ticker-on:not(.hidden) { display: flex; align-items: center; }
+  #close-banner { right: 8px; width: 44px; height: 44px; }
+}
 @keyframes fx-marquee { to { transform: translateX(-50%); } }
 
 /* Mobile menu: a full-width sheet with numbered rows, a dimmed page behind it and no scrolling underneath */

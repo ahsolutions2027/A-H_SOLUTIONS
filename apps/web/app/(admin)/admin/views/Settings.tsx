@@ -2,6 +2,7 @@
 import {useEffect,useState} from 'react';
 import {staff,type Notify,type Settings} from '../api';
 import {PageHead} from '../ui';
+import {bannerDefaults} from '../../../../cms/settings';
 
 const social:[keyof Settings['social'],string,string][]=[['linkedin','LinkedIn','https://www.linkedin.com/company/…'],['facebook','Facebook','https://www.facebook.com/…'],['instagram','Instagram','https://www.instagram.com/…'],['x','X (Twitter)','https://x.com/…'],['youtube','YouTube','https://www.youtube.com/@…'],['whatsapp','WhatsApp number','+91 98XXX XXXXX']];
 
@@ -36,7 +37,7 @@ export function SettingsView({notify,admin}:{notify:Notify;admin:boolean}){
         </div></div></section>
       <section className="panel"><div className="panel-head"><div><h2>Office</h2><p>The address line shown in the footer, the contact page and map section.</p></div></div>
         <div className="panel-pad"><div className="field"><label>Address</label><input className="input" required minLength={5} value={s.address} onChange={e=>set({address:e.target.value})}/></div></div></section>
-      <section className="panel"><div className="panel-head"><div><h2>Announcement banner</h2><p>The strip above the menu on every page. Switch it off, change the wording, or point it at any page. On phones it scrolls across automatically.</p></div>
+      <section className="panel"><div className="panel-head"><div><h2>Announcement banner</h2><p>The strip above the menu on every page. Switch it off, change the wording, or point it at any page. On phones, announcements with a link stay still so visitors can tap it.</p></div>
         <label className="switch"><input type="checkbox" checked={s.banner.enabled} onChange={e=>set({banner:{...s.banner,enabled:e.target.checked}})}/>{s.banner.enabled?'Showing':'Hidden'}</label></div>
         <div className="panel-pad stack" style={{gap:16}}>
           <div className="form-grid">
@@ -48,7 +49,7 @@ export function SettingsView({notify,admin}:{notify:Notify;admin:boolean}){
           <div aria-label="Banner preview" style={{background:'#0E2235',color:'#fff',borderRadius:10,padding:'10px 14px',fontSize:13,textAlign:'center',opacity:s.banner.enabled?1:.4,display:'flex',gap:8,justifyContent:'center',flexWrap:'wrap'}}>
             {s.banner.enabled&&s.banner.message?<>{s.banner.label&&<b style={{color:'#E9C46A',fontFamily:'var(--mono)',fontSize:11}}>{s.banner.label}</b>}<span>{s.banner.message}</span>{s.banner.linkText&&s.banner.linkUrl&&<u style={{fontWeight:600}}>{s.banner.linkText}</u>}</>:<span>The banner is hidden. Visitors see the menu straight away.</span>}
           </div>
-          <div><button type="button" className="btn sm" onClick={()=>set({banner:{enabled:true,label:'NEW:',message:'Field teams, telecalling desks, and hub operations across India.',linkText:'Book a live walkthrough.',linkUrl:'/contact'}})}>Reset to the original wording</button></div>
+          <div><button type="button" className="btn sm" onClick={()=>set({banner:bannerDefaults})}>Reset to the original wording</button></div>
         </div></section>
       <section className="panel"><div className="panel-head"><div><h2>Social profiles</h2><p>Icons appear in the footer for every link you fill in. Leave a field empty to hide it.</p></div></div>
         <div className="panel-pad"><div className="form-grid">{social.map(([key,label,placeholder])=>

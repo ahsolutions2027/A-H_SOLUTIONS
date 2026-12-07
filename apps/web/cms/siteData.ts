@@ -1,7 +1,8 @@
 import {serviceAccount} from '../server/google';
 import {readPublished,savePublished,type Published} from '../server/published';
 import type {SiteRole} from './site';
-import {normalizeSettings,type Settings} from './settings';
+import {normalizeSettings} from './settings';
+import {publicHomepageResult} from './homepageResult';
 import {defaultProjects,defaultServices,projectSchema,serviceSchema,type ProjectDoc,type ServiceDoc} from './catalog';
 
 /**
@@ -49,9 +50,6 @@ export async function siteRoles():Promise<SiteRole[]|null>{
   })).sort((a,b)=>a.closesAt.localeCompare(b.closesAt));
 }
 
-/** Company details (phones, emails, address, social links). Falls back to the designed values. */
-export async function siteSettings():Promise<Settings>{return normalizeSettings((await published())?.settings??{})}
-
 /** Published services and projects. Until the catalog is first saved from the admin panel, the designed content is served. */
 export async function siteCatalog():Promise<{services:ServiceDoc[];projects:ProjectDoc[]}>{
   const snapshot=await published();
@@ -66,6 +64,6 @@ export async function siteCatalog():Promise<{services:ServiceDoc[];projects:Proj
 import type {Ctx} from './site';
 /** One call that gathers everything a page render needs. */
 export async function buildCtx(edit=false):Promise<Ctx>{
-  const [overrides,settings,catalog]=await Promise.all([siteOverrides(),siteSettings(),siteCatalog()]);
-  return {overrides,settings,edit,services:catalog.services,projects:catalog.projects};
+  const [overrides,snapshot,catalog]=await Promise.all([siteOverrides(),published(),siteCatalog()]);
+  return {overrides,settings:normalizeSettings(snapshot?.settings),homepageResult:publicHomepageResult(snapshot?.settings),edit,...catalog};
 }

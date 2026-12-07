@@ -7,6 +7,24 @@ import {parse} from 'parse5';
 
 const root=new URL('../apps/web/',import.meta.url);
 const pages={home:'index.html',services:'services.html',projects:'projects.html',about:'about.html',careers:'careers.html',contact:'contact.html',legal:'legal.html'};
+// Preserve the keys used by saved edits when template defaults change.
+const preservedFieldKeys={
+  'global-12r95f8':'global-18wzrk5',
+  'global-1ndk2cp':'global-afkw3u',
+  'projects-1yz2zz4':'projects-1v5uff3',
+  'contact-1ndk2cp':'contact-afkw3u',
+  'contact-1jktebj':'contact-mmcfw6',
+  'contact-1mk9ye1':'contact-vetz5i',
+  'contact-1360a7c':'contact-1cr2slv',
+  'contact-4nu7jd':'contact-k534ui',
+  'contact-qcshgs':'contact-m2qoe5',
+  'legal-1aydltq':'legal-1onfkn3',
+  'legal-n5ynzo':'legal-1273inr',
+  'legal-qagg4e':'legal-5ehf1h',
+  'home-1y1hcpg':'home-qooy6p',
+  'home-12uozve':'home-6a8lli',
+  'home-15vpoch':'home-fkteju',
+};
 const SKIP=new Set(['script','style','svg','noscript','template']);
 const hasWords=text=>/[\p{L}\p{N}]/u.test(text);
 const collapse=text=>text.replace(/\s+/g,' ').trim();
@@ -32,7 +50,8 @@ for(const [page,source] of Object.entries(sources)){
   let sectionNumber=0,order=0;
   function register(owner,text,raw,start,end,kind,area,mode,alt=''){
     const scope=owner==='global'?'global':page;
-    const base=scope+'-'+hash(text);
+    const defaultKey=scope+'-'+hash(text);
+    const base=preservedFieldKeys[defaultKey]??defaultKey;
     let key=base;
     if(scope!=='global'){const count=seen.get(base)??0;seen.set(base,count+1);if(count)key=base+'-'+count}
     if(!fields.some(f=>f.key===key))fields.push({key,page:scope,area,kind,text,order:order++,long:text.length>90,...(kind==='Image'?{alt}:{})});

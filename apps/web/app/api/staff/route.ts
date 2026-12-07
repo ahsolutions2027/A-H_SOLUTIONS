@@ -7,6 +7,7 @@ import {forgetChange,verifyStaff} from '../../../server/staffAuth';
 import {publicId,queue,review,role,settingsSchema,siteEdit} from '../../../cms/staffSchemas';
 import {defaultProjects,defaultServices,projectSchema,serviceSchema} from '../../../cms/catalog';
 import {normalizeSettings} from '../../../cms/settings';
+import {currentResultDates,homepageResultInput,publicHomepageResult,storedHomepageResult} from '../../../cms/homepageResult';
 import {siteRoles} from '../../../cms/siteData';
 import {cloudinaryConfig,destroyAsset,isFolder,listAssets,uploadGrant} from '../../../server/cloudinary';
 import {invalidateSiteData} from '../../../cms/siteData';
@@ -92,9 +93,30 @@ export async function POST(request:Request){
     if(action==='settings')return reply({settings:normalizeSettings(await getDoc('site/settings'))});
     if(action==='saveSettings'){
       const data=parse(settingsSchema,input.settings);
-      await commit([{kind:'set',path:'site/settings',data:{...data,updatedAt:now(),updatedBy:staff.uid}},audit('site/settings')]);
+      await commit([{kind:'patch',path:'site/settings',data:{...data,updatedAt:now(),updatedBy:staff.uid}},audit('site/settings')]);
       invalidateSiteData(await savePublished());
       return reply({saved:true});
+    }
+    if(action==='homepageResult'){
+      const settings=await getDoc('site/settings');
+      const entry=storedHomepageResult.safeParse(settings?.homepageResult);
+      return reply({entry:entry.success?entry.data:null,hidden:settings?.homepageResultHidden!==false,visible:Boolean(publicHomepageResult(settings))});
+    }
+    if(action==='publishHomepageResult'){
+      const inputResult=homepageResultInput.safeParse(input.result);
+      if(!inputResult.success)return reply({error:'Complete the result, dates, photo, and evidence confirmation.'},400);
+      const {confirmed,...draft}=inputResult.data;
+      if(!confirmed||!currentResultDates(draft))refuse(400,'Use a result date of today or earlier and a review date after today.');
+      if(!process.env.CLOUDINARY_CLOUD_NAME)refuse(503,'Connect the media library before publishing a photo.');
+      const entry={...draft,publishedBy:staff.uid,publishedAt:now()};
+      await commit([{kind:'patch',path:'site/settings',data:{homepageResult:entry,homepageResultHidden:false}},audit('site/settings',{section:'homepageResult'})]);
+      invalidateSiteData(await savePublished());
+      return reply({entry,hidden:false,visible:true});
+    }
+    if(action==='hideHomepageResult'){
+      await commit([{kind:'patch',path:'site/settings',data:{homepageResultHidden:true}},audit('site/settings',{section:'homepageResult'})]);
+      invalidateSiteData(await savePublished());
+      return reply({hidden:true,visible:false});
     }
     if(action==='mediaConfig'){const c=cloudinaryConfig();return reply({configured:Boolean(c),cloud:c?.cloud??null})}
     if(action==='signUpload'){const c=cloudinaryConfig();if(!c)refuse(503,'Cloudinary is not configured.');return reply(await uploadGrant(c!,isFolder(input.folder)?input.folder:'general'))}

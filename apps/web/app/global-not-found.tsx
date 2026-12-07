@@ -7,7 +7,7 @@ export default function GlobalNotFound(){
     <link rel="icon" type="image/png" sizes="32x32" href="/brand/favicon-32.png"/>
   </head><body className="font-body text-body-md text-light-on-surface antialiased" style={{background:'#fff',color:'#0E2235',margin:0}}>
     <main className="max-w-7xl mx-auto px-6 py-16" style={{minHeight:'100dvh',display:'flex',flexDirection:'column',alignItems:'center',justifyContent:'center',textAlign:'center',gap:'1.25rem'}}>
-      <a href="/"><img src="/brand/logo-lockup.webp" alt="A and H Solutions" width="150" height="80" style={{height:80,width:'auto'}}/></a>
+      <a href="/"><img src="/brand/logo-lockup.webp" alt="A&H Solutions" width="150" height="80" style={{height:80,width:'auto'}}/></a>
       <span className="font-mono text-label-sm uppercase text-light-secondary">Error 404</span>
       <h1 className="font-display text-display-lg-mobile lg:text-headline-lg text-light-primary">This page isn&apos;t available</h1>
       <p className="text-body-md text-light-on-surface-variant" style={{maxWidth:'30rem'}}>The address may have changed or the page may have closed. Head back to the homepage, or contact our Srinagar office and we will point you the right way.</p>

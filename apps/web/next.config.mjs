@@ -10,7 +10,7 @@ export default {
       {source:'/services/recruitment',destination:'/services',permanent:false},
       {source:'/quote',destination:'/contact',permanent:false},
       {source:'/privacy',destination:'/legal',permanent:false},
-      {source:'/terms',destination:'/legal',permanent:false},
+      {source:'/terms',destination:'/legal?tab=terms',permanent:false},
       {source:'/candidate-data',destination:'/legal',permanent:false}
     ];
   },

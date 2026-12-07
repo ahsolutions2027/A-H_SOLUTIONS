@@ -15,6 +15,70 @@
       mask-image: linear-gradient(to bottom, transparent 10%, rgba(0, 0, 0, 0.13) 54%, black 100%);
     }
     .capsule-shadow { box-shadow: 0 24px 48px -14px rgba(14, 34, 53, 0.18); }
+    .hero-capsule { isolation: isolate; background: #E8EEF4; }
+    .hero-capsule img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 40%;
+    }
+    .hero-capsule [data-hero-active] { z-index: 1; }
+    .hero-capsule [data-hero-alternate] { pointer-events: none; }
+    .hero-capsule-caption {
+      position: absolute;
+      z-index: 2;
+      left: 50%;
+      bottom: 3rem;
+      transform: translateX(-50%);
+      display: inline-flex;
+      align-items: center;
+      gap: .5rem;
+      width: max-content;
+      max-width: 82%;
+      min-width: 0;
+      padding: .3125rem .375rem .3125rem .75rem;
+      border: 1px solid rgba(255, 255, 255, .32);
+      border-radius: .875rem;
+      background: rgba(14, 34, 53, .70);
+      color: #FFFFFF;
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 6px 18px rgba(14, 34, 53, .2);
+      font-size: .8125rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+    .hero-capsule-caption > span { overflow-wrap: anywhere; }
+    .hero-capsule-control {
+      display: grid;
+      place-items: center;
+      flex: 0 0 26px;
+      padding: 0;
+      width: 26px;
+      height: 26px;
+      min-height: 26px;
+      border-radius: 50%;
+      background: #E9C46A;
+      color: #0E2235;
+      cursor: pointer;
+    }
+    .hero-capsule-control[hidden] { display: none; }
+    .hero-capsule-control::after {
+      content: "";
+      width: .375rem;
+      height: .375rem;
+      border-top: 2px solid currentColor;
+      border-right: 2px solid currentColor;
+      transform: translateX(-1px) rotate(45deg);
+    }
+    .hero-capsule-control:hover { background: #FFE1A1; }
+    .hero-capsule-control:focus-visible { outline: 2px solid #FFE1A1; outline-offset: 2px; }
+    @media (max-width: 639px) {
+      .hero-capsule-caption { bottom: 2.25rem; gap: .25rem; padding-inline-start: .5rem; font-size: .6875rem; }
+      .hero-capsule-control { flex-basis: 24px; width: 24px; height: 24px; min-height: 24px; }
+    }
     .card-3d {
       box-shadow:
         0 2px 4px rgba(14, 34, 53, 0.04),
@@ -47,6 +111,141 @@
         0 36px 72px -14px rgba(14, 34, 53, 0.34),
         inset 0 1px 0 rgba(255, 255, 255, 0.22);
     }
+    .homepage-result {
+      overflow: hidden;
+      border: 1px solid #E2E8F0;
+      border-radius: 1rem;
+      background: #FFFFFF;
+      text-align: left;
+      box-shadow: 0 14px 38px -28px rgba(14, 34, 53, .36);
+    }
+    .homepage-result-copy {
+      padding: clamp(1.125rem, 3vw, 1.75rem);
+      background: #0E2235;
+      color: #FFFFFF;
+    }
+    .homepage-result-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .375rem .875rem;
+      align-items: baseline;
+      margin-bottom: .625rem;
+      font-size: .75rem;
+      font-weight: 700;
+    }
+    .homepage-result-meta span { color: #E9C46A; }
+    .homepage-result-meta time { color: #CFDBE6; }
+    .homepage-result h2 {
+      font-size: clamp(1.25rem, 3.5vw, 1.75rem);
+      font-weight: 700;
+      line-height: 1.19;
+      overflow-wrap: anywhere;
+    }
+    .homepage-result-context { margin-top: .625rem; line-height: 1.5; color: #CFDBE6; overflow-wrap: anywhere; }
+    .homepage-result img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #E8EEF4; }
+    .homepage-result figcaption { padding: .625rem 1.125rem; font-size: .8125rem; color: #475569; overflow-wrap: anywhere; }
+    .command-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .375rem 1rem; padding: .625rem clamp(.875rem, 3vw, 1.25rem); }
+    .command-heading { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; font-size: .8125rem; line-height: 1.25; }
+    .command-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: .375rem;
+      padding: .25rem .625rem;
+      border-radius: 999px;
+      background: #E9C46A;
+      color: #17283A;
+      font-size: .625rem;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    .command-badge::before { content: ""; width: .3125rem; height: .3125rem; border-radius: 50%; background: currentColor; }
+    .command-location { font-size: .6875rem; color: #CBD8E4; }
+    .command-body { display: grid; gap: .625rem; padding: .75rem clamp(.875rem, 3vw, 1.25rem); }
+    .command-toolbar { display: grid; gap: .625rem; padding-bottom: .5rem; }
+    .command-title { font-size: 1rem; line-height: 1.25; }
+    .command-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(.375rem, 1.4vw, .75rem); }
+    .command-tile { min-width: 0; padding: .5rem clamp(.5rem, 1.5vw, .75rem); border: 1px solid #DDE6EF; border-radius: .75rem; background: #F4F7FA; }
+    .command-tile dt { margin-bottom: .25rem; color: #475569; font-size: clamp(.625rem, 2.4vw, .6875rem); line-height: 1.2; letter-spacing: .015em; text-transform: uppercase; }
+    @media (max-width: 359px) {
+      .command-tile { padding-inline: .375rem; }
+      .command-tile dt { letter-spacing: 0; }
+    }
+    .command-tile dd { color: #0E2235; font-size: clamp(1rem, 4.25vw, 1.25rem); font-weight: 700; line-height: 1.15; white-space: nowrap; }
+    .command-tile:first-child { border-top: 2px solid #D9A426; }
+    .command-tile:first-child dd { color: #A6371D; }
+    .dash-selector {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: .25rem;
+      padding: .25rem;
+      border: 1px solid #E2E8F0;
+      border-radius: 1.5rem;
+      background: #F1F5F9;
+    }
+    .dash-tab {
+      min-width: 0;
+      min-height: 44px;
+      padding: .375rem .25rem;
+      border-radius: 999px;
+      color: #33475B;
+      font-size: clamp(.75rem, 3.8vw, .875rem);
+      font-weight: 700;
+      line-height: 1.2;
+      text-align: center;
+      cursor: pointer;
+    }
+    .dash-tab[aria-pressed="true"] {
+      background: #0E2235;
+      color: #FFFFFF;
+      box-shadow: 0 1px 2px rgba(14, 34, 53, .18);
+    }
+    @media (hover: hover) {
+      .dash-tab[aria-pressed="false"]:hover { background: #E2E8F0; }
+    }
+    .dash-tab:focus-visible {
+      outline: 2px solid #0E2235;
+      outline-offset: -3px;
+    }
+    .dash-tab[aria-pressed="true"]:focus-visible { outline-color: #E9C46A; }
+    @media (min-width: 1024px) and (pointer: fine) {
+      .command-toolbar { grid-template-columns: minmax(0, 1fr) max-content; align-items: center; }
+      .command-toolbar .dash-selector { gap: .125rem; padding: .1875rem; }
+      .command-toolbar .dash-tab { min-height: 32px; padding: .25rem .4375rem; font-size: .6875rem; }
+    }
+    @media (max-width: 639px) {
+      .sector-cards > div { padding-inline: .625rem; }
+      .sector-cards .text-title-lg { font-size: clamp(.875rem, 4.1vw, 1.125rem); }
+      .client-quotes .rounded-full { flex-shrink: 0; white-space: nowrap; }
+      #pod-capacity { padding: 1rem; }
+      #pod-capacity .capacity-options {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: .4rem;
+      }
+      #pod-capacity .v6-cap-btn { min-height: 44px; padding-inline: .25rem; font-size: .75rem; }
+      #pod-capacity .capacity-metrics { gap: .4rem; }
+      #pod-capacity .capacity-metrics > div {
+        min-width: 0;
+        padding: .75rem .2rem;
+        border-radius: .65rem;
+        text-align: center;
+      }
+      #pod-capacity .text-mono-metric-mobile {
+        font-size: clamp(.875rem, 4.25vw, 1.35rem);
+        line-height: 1.15;
+        letter-spacing: -.025em;
+        white-space: nowrap;
+      }
+      #pod-capacity .capacity-metrics .text-label-sm {
+        margin-top: .3rem;
+        font-size: clamp(.625rem, 2.45vw, .75rem);
+        line-height: 1.3;
+        letter-spacing: .025em;
+        overflow-wrap: normal;
+      }
+    }
   </style>
 <script src="/homepage/motion.js" defer></script></head>
 <body class="font-body text-body-md text-light-on-surface antialiased">
@@ -56,7 +255,7 @@
     <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 text-center pr-8">
       <span class="font-mono text-label-sm font-bold text-light-secondary-container uppercase">NEW:</span>
       <span>Field teams, telecalling desks, and hub operations across India.</span>
-      <a href="/contact" class="underline font-semibold hover:text-light-secondary-container transition-colors">Book a live walkthrough.</a>
+      <a href="/contact?inquiry=walkthrough" class="underline font-semibold hover:text-light-secondary-container transition-colors">Book a live walkthrough.</a>
     </div>
     <button id="close-banner" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-light-on-primary/10 text-light-on-primary text-label-sm flex items-center justify-center hover:bg-light-on-primary/20" aria-label="Dismiss">×</button>
   </div>
@@ -64,8 +263,8 @@
   <!-- Segmented Pure White Navigation -->
   <header class="lg:sticky lg:top-0 z-50 bg-light-surface border-b border-light-outline-variant" style="font-family: &#39;PT Sans&#39;, sans-serif;">
     <div class="max-w-7xl mx-auto px-6 h-18 flex items-center justify-between gap-6">
-      <a href="/" title="Home — A and H Solutions" class="flex items-center gap-3 py-3 shrink-0">
-        <img src="/brand/logo-lockup.webp" alt="A and H Solutions" width="82" height="44" style="height:44px;width:auto" class="shrink-0">
+      <a href="/" title="Home — A&amp;H Solutions" class="flex items-center gap-3 py-3 shrink-0">
+        <img src="/brand/logo-lockup.webp" alt="A&amp;H Solutions" width="82" height="44" style="height:44px;width:auto" class="shrink-0">
       </a>
 
       <nav class="hidden lg:flex items-center gap-8 text-label-lg font-bold text-light-on-surface">
@@ -100,11 +299,13 @@
 
     <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-12 gap-8 items-start">
       <div class="hidden lg:block lg:col-span-3 pt-4">
-        <div class="relative rounded-full overflow-hidden h-[430px] capsule-shadow border border-light-outline-variant card-3d">
-          <img src="/homepage/photo-1.webp" alt="Fintech KYC Pod at A and H Solutions" class="w-full h-full object-cover">
-          <div class="absolute bottom-8 left-4 right-4 rounded-xl bg-light-surface px-4 py-2.5 flex items-center justify-between border border-light-outline-variant shadow-lg">
-            <span class="text-label-lg font-semibold text-light-primary">Fintech KYC Pod</span>
-            <span class="w-6 h-6 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-bold text-label-sm">›</span>
+        <div class="hero-capsule relative rounded-full overflow-hidden h-[430px] capsule-shadow border border-light-outline-variant card-3d" data-hero-carousel>
+          <img data-hero-photo src="/homepage/photo-hero-fintech-kyc.webp" alt="Fintech KYC Pod · first photo" data-hero-active aria-hidden="true" width="900" height="1600" loading="eager" decoding="async">
+          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-fintech-kyc-review.webp" alt="Fintech KYC Pod · second photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
+          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-fintech-full-team.webp" alt="Fintech KYC Pod · third photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
+          <div class="hero-capsule-caption">
+            <span>Fintech KYC Pod</span>
+            <button type="button" class="hero-capsule-control" aria-label="Next Fintech KYC Pod image" title="Next image and stop automatic rotation" data-hero-next hidden></button>
           </div>
         </div>
       </div>
@@ -129,38 +330,51 @@
           <a href="/careers" class="inline-block rounded-full border border-light-primary px-7 py-3.5 text-label-lg font-bold text-light-primary">Explore Open Roles</a>
         </div>
 
-        <div class="rounded-t-2xl border border-b-0 border-light-outline-variant bg-light-surface card-3d overflow-hidden text-left">
-          <div class="bg-light-primary text-light-on-primary px-5 py-3 flex items-center justify-between gap-4">
-            <div class="flex items-center gap-2">
-              <span class="font-display font-bold text-label-lg">A&amp;H Command</span>
-              <span class="rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm px-2.5 py-0.5 font-bold">LIVE SLA</span>
+        <!-- homepage-result -->
+
+        <div class="rounded-t-2xl border border-light-outline-variant bg-light-surface card-3d overflow-hidden text-left">
+          <div class="command-header bg-light-primary text-light-on-primary">
+            <div class="command-heading">
+              <span class="font-display font-bold">A&amp;H Command</span>
+              <span class="command-badge">Sample SLA</span>
             </div>
-            <div class="hidden sm:flex items-center gap-2 font-mono text-label-sm text-light-on-primary-container">
-              <span>Karan Nagar Hub · 190001</span>
-            </div>
+            <span class="command-location font-mono">Karan Nagar Hub · 190001</span>
           </div>
 
-          <div class="p-5 space-y-4 bg-light-surface">
-            <div class="flex flex-wrap items-center justify-between gap-3 border-b border-light-outline-variant pb-3">
-              <span id="dash-title" class="font-title text-title-md font-bold text-light-primary">Fintech Merchant KYC Pod</span>
-              <div class="flex gap-1.5">
-                <button type="button" data-tab="fintech" class="dash-tab rounded-full px-3 py-1 text-label-sm font-bold bg-light-primary text-light-on-primary">Fintech</button>
-                <button type="button" data-tab="voice" class="dash-tab rounded-full px-3 py-1 text-label-sm font-bold bg-light-surface-container text-light-on-surface-variant">Telecalling</button>
-                <button type="button" data-tab="bfsi" class="dash-tab rounded-full px-3 py-1 text-label-sm font-bold bg-light-surface-container text-light-on-surface-variant">BFSI</button>
+          <div class="command-body bg-light-surface">
+            <div class="command-toolbar border-b border-light-outline-variant">
+              <div id="dash-title" class="command-title font-title font-bold text-light-primary">
+                <span data-practice-title="fintech">Fintech Merchant KYC Pod</span>
+                <span data-practice-title="voice" hidden>Telecalling &amp; Reactivation Desk</span>
+                <span data-practice-title="bfsi" hidden>Banking &amp; BFSI Operations</span>
+              </div>
+              <div class="dash-selector" role="group" aria-label="Practice">
+                <button type="button" data-tab="fintech" class="dash-tab" aria-pressed="true">Fintech</button>
+                <button type="button" data-tab="voice" class="dash-tab" aria-pressed="false">Telecalling</button>
+                <button type="button" data-tab="bfsi" class="dash-tab" aria-pressed="false">BFSI</button>
               </div>
             </div>
-            <div class="grid grid-cols-3 gap-3">
-              <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-3">
-                <span class="font-mono text-label-sm text-light-on-surface-variant block">THROUGHPUT</span>
-                <span id="dash-m1" class="font-mono text-title-lg font-bold text-light-secondary tabular-nums">3.2×</span>
+            <div id="dash-summary" aria-live="polite">
+              <div data-practice-summary="fintech">
+                <dl class="command-tiles">
+                  <div class="command-tile"><dt class="font-mono">Throughput</dt><dd class="font-mono tabular-nums">3.2×</dd></div>
+                  <div class="command-tile"><dt class="font-mono">Audit QA</dt><dd class="font-mono tabular-nums">99.4%</dd></div>
+                  <div class="command-tile"><dt class="font-mono">Launch</dt><dd class="font-mono tabular-nums">14d</dd></div>
+                </dl>
               </div>
-              <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-3">
-                <span class="font-mono text-label-sm text-light-on-surface-variant block">AUDIT QA</span>
-                <span id="dash-m2" class="font-mono text-title-lg font-bold text-light-primary tabular-nums">99.4%</span>
+              <div data-practice-summary="voice" hidden>
+                <dl class="command-tiles">
+                  <div class="command-tile"><dt class="font-mono">Throughput</dt><dd class="font-mono tabular-nums">+34%</dd></div>
+                  <div class="command-tile"><dt class="font-mono">Audit QA</dt><dd class="font-mono tabular-nums">98.4%</dd></div>
+                  <div class="command-tile"><dt class="font-mono">Launch</dt><dd class="font-mono tabular-nums">14d</dd></div>
+                </dl>
               </div>
-              <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-3">
-                <span class="font-mono text-label-sm text-light-on-surface-variant block">LAUNCH</span>
-                <span id="dash-m3" class="font-mono text-title-lg font-bold text-light-primary tabular-nums">14d</span>
+              <div data-practice-summary="bfsi" hidden>
+                <dl class="command-tiles">
+                  <div class="command-tile"><dt class="font-mono">Throughput</dt><dd class="font-mono tabular-nums">-42%</dd></div>
+                  <div class="command-tile"><dt class="font-mono">Audit QA</dt><dd class="font-mono tabular-nums">100%</dd></div>
+                  <div class="command-tile"><dt class="font-mono">Launch</dt><dd class="font-mono tabular-nums">21d</dd></div>
+                </dl>
               </div>
             </div>
           </div>
@@ -168,11 +382,13 @@
       </div>
 
       <div class="hidden lg:block lg:col-span-3 pt-4">
-        <div class="relative rounded-full overflow-hidden h-[430px] capsule-shadow border border-light-outline-variant card-3d">
-          <img src="/homepage/photo-2.webp" alt="Telecom Care Desk at A and H Solutions" class="w-full h-full object-cover">
-          <div class="absolute bottom-8 left-4 right-4 rounded-xl bg-light-surface px-4 py-2.5 flex items-center justify-between border border-light-outline-variant shadow-lg">
-            <span class="text-label-lg font-semibold text-light-primary">Telecom Care Pod</span>
-            <span class="w-6 h-6 rounded-full bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center font-bold text-label-sm">›</span>
+        <div class="hero-capsule relative rounded-full overflow-hidden h-[430px] capsule-shadow border border-light-outline-variant card-3d" data-hero-carousel>
+          <img data-hero-photo src="/homepage/photo-hero-telecom-care.webp" alt="Telecom Care Pod · first photo" data-hero-active aria-hidden="true" width="900" height="1600" loading="eager" decoding="async">
+          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-telecom-care-ceo.webp" alt="Telecom Care Pod · second photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
+          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-telecom-full-team.webp" alt="Telecom Care Pod · third photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
+          <div class="hero-capsule-caption">
+            <span>Telecom Care Pod</span>
+            <button type="button" class="hero-capsule-control" aria-label="Next Telecom Care Pod image" title="Next image and stop automatic rotation" data-hero-next hidden></button>
           </div>
         </div>
       </div>
@@ -317,17 +533,17 @@
 
   <!-- Interactive Capacity Estimator & Leadership Card -->
   <section class="py-14 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 items-stretch">
-    <div class="lg:col-span-7 card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-8 flex flex-col justify-between space-y-6">
+    <div id="pod-capacity" class="lg:col-span-7 card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-8 flex flex-col justify-between space-y-6">
       <div class="space-y-2">
         <span class="font-mono text-label-sm uppercase text-light-secondary block">Pod Capacity Estimator</span>
         <h2 class="font-headline text-headline-md text-light-primary">Scale Seats Without Overhead</h2>
-        <div class="flex flex-wrap gap-2.5 pt-2">
+        <div class="capacity-options flex flex-wrap gap-2.5 pt-2">
           <button type="button" data-seats="10" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-primary text-light-on-primary">10 Seats</button>
           <button type="button" data-seats="25" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">25 Seats</button>
           <button type="button" data-seats="50" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">50 Seats</button>
         </div>
       </div>
-      <div class="grid grid-cols-3 gap-4">
+      <div class="capacity-metrics grid grid-cols-3 gap-4">
         <div class="rounded-2xl bg-light-surface border border-light-outline-variant p-4">
           <div id="v6-cap-hrs" class="font-mono text-mono-metric-mobile text-light-secondary tabular-nums">1,760</div>
           <div class="font-mono text-label-sm uppercase text-light-on-surface-variant">Monthly Hrs</div>
@@ -366,7 +582,7 @@
         <span class="font-mono text-label-sm uppercase text-light-secondary block">Cross-Sector Reliability</span>
         <h2 class="font-title text-title-lg font-bold text-light-primary">Built for regulated, high-volume teams</h2>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 flex-1">
+      <div class="sector-cards grid grid-cols-2 sm:grid-cols-4 gap-4 flex-1">
         <div class="card-3d rounded-2xl bg-light-surface border border-light-outline-variant p-4 text-center">
           <div class="font-mono text-title-lg font-bold text-light-primary">FinTech</div>
           <div class="font-mono text-label-sm text-light-on-surface-variant">Merchant Onboarding</div>
@@ -486,7 +702,7 @@
         </div>
         <span class="font-mono text-label-sm text-light-on-surface-variant">AUDITED CLIENT DEPLOYMENTS · 2026</span>
       </div>
-      <div class="grid md:grid-cols-3 gap-6" data-swipe tabindex="0" role="region" aria-label="Cards: scroll sideways for more">
+      <div class="client-quotes grid md:grid-cols-3 gap-6" data-swipe tabindex="0" role="region" aria-label="Cards: scroll sideways for more">
         <div class="card-3d rounded-3xl bg-light-surface border border-light-outline-variant border-t-4 border-t-light-secondary-container p-7 flex flex-col justify-between space-y-6">
           <p class="text-body-lg text-light-primary">“Our merchant KYC backlog dropped from 6 days to under 4 hours within three weeks of launching the 18-seat Srinagar pod.”</p>
           <div class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-3">
@@ -528,7 +744,7 @@
       <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">Pod Tiers &amp; Governance Specifications</h2>
     </div>
     <div class="card-3d rounded-3xl bg-light-surface border border-light-outline-variant overflow-hidden">
-      <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Scrollable table">
+      <div class="benchmark-table overflow-x-auto" tabindex="0" role="region" aria-label="Scrollable table">
         <table class="w-full text-left border-collapse">
           <thead>
             <tr class="bg-light-primary text-light-on-primary font-mono text-label-sm uppercase">
@@ -625,7 +841,7 @@
     <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-10 pb-10 border-b border-light-on-primary/15">
       <div class="md:col-span-2 space-y-3">
         <a href="/" class="flex items-center gap-3">
-          <img src="/brand/logo-mark.webp" alt="A and H Solutions logo" width="76" height="34" style="height:34px;width:auto;background:#fff;border-radius:8px;padding:4px;box-sizing:content-box" class="shrink-0">
+          <img src="/brand/logo-mark.webp" alt="A&amp;H Solutions logo" width="76" height="34" style="height:34px;width:auto;background:#fff;border-radius:8px;padding:4px;box-sizing:content-box" class="shrink-0">
           <span class="font-display text-title-lg font-bold text-light-on-primary">A &amp; H Solutions</span>
         </a>
         <p class="text-body-md text-light-on-primary-container max-w-md">Headquartered in Srinagar, A&amp;H Solutions supports merchant onboarding, BPO, banking, and government projects across India.</p>
@@ -645,30 +861,72 @@
       </div>
     </div>
     <div class="max-w-7xl mx-auto pt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-label-sm text-light-on-primary-container">
-      <span>© 2026 A and H Solutions · Karan Nagar, Srinagar 190001</span>
-      <span>hello@aandhsolutions.in</span>
+      <span>© 2026 A&amp;H Solutions · Karan Nagar, Srinagar 190001</span>
+      <span>hello@ahsolutions.in</span>
     </div>
   </footer>
 
   <script>
     document.getElementById('close-banner')?.addEventListener('click', () => document.getElementById('top-banner')?.classList.add('hidden'));
     document.getElementById('v6-menu-btn')?.addEventListener('click', () => document.getElementById('v6-mobile-menu')?.classList.toggle('hidden'));
-    const dashData = {
-      fintech: { title: 'Fintech Merchant KYC Pod', m1: '3.2×', m2: '99.4%', m3: '14d' },
-      voice: { title: 'Telecalling & Reactivation Desk', m1: '+34%', m2: '98.4%', m3: '14d' },
-      bfsi: { title: 'Banking & BFSI Clean-Room', m1: '-42%', m2: '100%', m3: '21d' }
-    };
-    document.querySelectorAll('.dash-tab').forEach((btn) => {
+    if (!new URLSearchParams(location.search).has('fx-edit')) {
+      const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+      document.querySelectorAll('[data-hero-carousel]').forEach((card) => {
+        const photos = Array.from(card.querySelectorAll('[data-hero-photo]'));
+        if (new Set(photos.map((photo) => photo.src)).size < 2) return;
+        const control = card.querySelector('[data-hero-next]');
+        let current = 0;
+        let manuallyControlled = false;
+        let transition;
+        let visible = !('IntersectionObserver' in window);
+        if (!visible) {
+          new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }).observe(card);
+        }
+
+        function nextPhoto() {
+          if (transition?.playState === 'running') return;
+          let next = (current + 1) % photos.length;
+          while (next !== current) {
+            const photo = photos[next];
+            if (photo.src !== photos[current].src && (!photo.complete || photo.naturalWidth)) break;
+            next = (next + 1) % photos.length;
+          }
+          if (next === current || !photos[next].complete) return;
+          photos[current].removeAttribute('data-hero-active');
+          photos[next].setAttribute('data-hero-active', '');
+          card.dataset.heroSlide = String(next);
+          if (!reducedMotion.matches && typeof photos[next].animate === 'function') {
+            const motion = { duration: 850, easing: 'cubic-bezier(.22, .75, .25, 1)' };
+            photos[current].animate([{ transform: 'translateY(0)' }, { transform: 'translateY(-100%)' }], motion);
+            transition = photos[next].animate([{ transform: 'translateY(100%)' }, { transform: 'translateY(0)' }], motion);
+          }
+          current = next;
+        }
+
+        control.hidden = false;
+        control.addEventListener('click', () => {
+          manuallyControlled = true;
+          if (transition?.playState === 'running') {
+            void transition.finished.then(nextPhoto);
+          } else {
+            nextPhoto();
+          }
+        });
+        window.setInterval(() => {
+          if (!manuallyControlled && visible && !document.hidden && !reducedMotion.matches) nextPhoto();
+        }, 6000);
+      });
+    }
+
+    const practiceButtons = document.querySelectorAll('.dash-tab');
+    const practiceTitles = document.querySelectorAll('[data-practice-title]');
+    const practiceSummaries = document.querySelectorAll('[data-practice-summary]');
+    practiceButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
-        const d = dashData[btn.dataset.tab];
-        document.getElementById('dash-title').textContent = d.title;
-        document.getElementById('dash-m1').textContent = d.m1;
-        document.getElementById('dash-m2').textContent = d.m2;
-        document.getElementById('dash-m3').textContent = d.m3;
-        document.querySelectorAll('.dash-tab').forEach((b) => {
-          b.className = b === btn
-            ? 'dash-tab rounded-full px-3 py-1 text-label-sm font-bold bg-light-primary text-light-on-primary'
-            : 'dash-tab rounded-full px-3 py-1 text-label-sm font-bold bg-light-surface-container text-light-on-surface-variant';
+        practiceTitles.forEach((title) => { title.hidden = title.dataset.practiceTitle !== btn.dataset.tab; });
+        practiceSummaries.forEach((summary) => { summary.hidden = summary.dataset.practiceSummary !== btn.dataset.tab; });
+        practiceButtons.forEach((button) => {
+          button.setAttribute('aria-pressed', String(button === btn));
         });
       });
     });

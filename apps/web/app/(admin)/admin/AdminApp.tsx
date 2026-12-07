@@ -6,6 +6,7 @@ import {Icon} from './Icon';
 import {MediaProvider,MediaView,useMediaInfo} from './media';
 import {Dashboard} from './views/Dashboard';
 import {Editor} from './views/Editor';
+import {HomepageResult} from './views/HomepageResult';
 import {Applications} from './views/Applications';
 import {Inbox} from './views/Inbox';
 import {Jobs} from './views/Jobs';
@@ -19,10 +20,10 @@ import {UpdateNotice} from './UpdateNotice';
 import {comingSoon} from '../../../cms/release';
 
 type Session={status:'loading'}|{status:'unconfigured'}|{status:'error';message:string}|{status:'out'}|{status:'denied';email:string}|{status:'ready';email:string;admin:boolean;hr:boolean};
-type View='dashboard'|'editor'|'text'|'services'|'projects'|'jobs'|'settings'|'media'|'applications'|'inquiries'|'team';
+type View='dashboard'|'editor'|'text'|'services'|'projects'|'jobs'|'settings'|'media'|'applications'|'inquiries'|'team'|'homepageResult';
 const nav:{label:string;admin?:boolean;items:[View,string][]}[]=[
   {label:'Overview',items:[['dashboard','Dashboard']]},
-  {label:'Website',items:[['editor','Website editor'],['text','Page text'],['services','Services'],['projects','Projects'],['jobs','Careers']]},
+  {label:'Website',items:[['editor','Website editor'],['text','Page text'],['homepageResult','Homepage result'],['services','Services'],['projects','Projects'],['jobs','Careers']]},
   {label:'Company',items:[['settings','Contact & settings'],['media','Media library']]},
   {label:'Inbox',admin:true,items:[['applications','Applications'],['inquiries','Inquiries']]},
   {label:'Access',admin:true,items:[['team','Team access']]}
@@ -137,14 +138,15 @@ function Shell({email,admin,hr,onSignOut}:{email:string;admin:boolean;hr:boolean
   },[admin,hr]);
   const go=useCallback((view:string,params?:Record<string,string>)=>{location.hash='/'+view+(params&&Object.keys(params).length?'?'+new URLSearchParams(params).toString():'')},[]);
   const clearParams=useCallback(()=>{history.replaceState(null,'','#/'+route.view)},[route.view]);
-  const {view,params}=route;
+  const view=route.view==='homepageResult'&&!admin?'dashboard':route.view;
+  const {params}=route;
   const soon=held.includes(view);
   const wide=view==='editor'&&!soon;
   return <MediaProvider value={media}><EditsProvider value={edits}>
     <div className="app" data-nav={navOpen?'open':'closed'}>
       <aside className="sidebar" aria-label="Main navigation">
         <Brand/>
-        <nav className="nav">{nav.map(g=>({...g,items:hr?g.items.filter(([v])=>v==='applications'):g.items})).filter(g=>hr?g.items.length>0:(!g.admin||admin)).map(g=><div key={g.label}><div className="nav-label">{g.label}</div>
+        <nav className="nav">{nav.map(g=>({...g,items:g.items.filter(([v])=>hr?v==='applications':v!=='homepageResult'||admin)})).filter(g=>hr?g.items.length>0:(!g.admin||admin)).map(g=><div key={g.label}><div className="nav-label">{g.label}</div>
           {g.items.map(([v,l])=><button key={v} aria-current={view===v?'page':undefined} onClick={()=>go(v)}><Icon name={v}/>{l}{held.includes(v)&&<span className="soon-tag">Soon</span>}{(v==='applications'||v==='inquiries')&&badge>0&&v==='applications'?<span className="count">{badge}</span>:null}</button>)}</div>)}</nav>
         <div className="side-foot"><a href="/" target="_blank" rel="noreferrer">View live site<Icon name="external" size={15}/></a></div>
       </aside>
@@ -167,6 +169,7 @@ function Shell({email,admin,hr,onSignOut}:{email:string;admin:boolean;hr:boolean
           {!soon&&view==='dashboard'&&<Dashboard admin={admin} go={go}/>}
           {!soon&&view==='editor'&&<Editor notify={notify} initialPath={params.path??'/'} go={go}/>}
           {!soon&&view==='text'&&<TextList notify={notify}/>}
+          {!soon&&view==='homepageResult'&&admin&&<HomepageResult notify={notify}/>}
           {!soon&&view==='services'&&<Services notify={notify} {...(params.edit?{edit:params.edit}:{})} clearEdit={clearParams}/>}
           {!soon&&view==='projects'&&<Projects notify={notify} {...(params.edit?{edit:params.edit}:{})} clearEdit={clearParams}/>}
           {!soon&&view==='jobs'&&<Jobs notify={notify}/>}

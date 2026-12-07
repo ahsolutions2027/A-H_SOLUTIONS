@@ -30,6 +30,74 @@
       transform: perspective(1000px) translateY(-5px) rotateX(1.5deg);
       box-shadow: 0 20px 42px -8px rgba(14, 34, 53, 0.45), 0 36px 72px -14px rgba(14, 34, 53, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.22);
     }
+    @media (max-width: 639px) {
+      #quote-intro { padding-block: 1.75rem; }
+      #quote-intro .fx-canvas { display: none; }
+      #quote-intro .bg-arch-grid { opacity: .25; }
+      #quote-intro > .text-center { text-align: start; }
+      #quote-intro h1 {
+        margin-top: .55rem;
+        font-size: clamp(1.625rem, 6.9vw, 2rem);
+        line-height: 1.15;
+        letter-spacing: -.045em;
+        text-wrap: wrap;
+      }
+      #quote-intro h1 > span { display: block; }
+      #quote-intro p {
+        margin-top: .7rem;
+        font-size: .9375rem;
+        line-height: 1.55;
+        text-wrap: pretty;
+      }
+      #quote-intro p a { overflow-wrap: anywhere; }
+      main > .quote-inquiry { grid-template-columns: minmax(0, 1fr); padding-top: 1.25rem; }
+      #v6-quote-form { padding: 1rem; border-radius: 1rem; }
+      #v6-quote-form > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+      #v6-quote-form > [role="group"] { padding-bottom: 1rem; }
+      #inq-tabs { display: grid; gap: .375rem; }
+      #inq-tabs .inq-btn {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: .65rem;
+        min-height: 44px;
+        padding: .55rem .75rem;
+        border-radius: .5rem;
+        text-align: start;
+        font-size: .8125rem;
+      }
+      #inq-tabs .inq-btn::after {
+        content: "";
+        flex: none;
+        width: .75rem;
+        height: .75rem;
+        border: 1px solid currentColor;
+        border-radius: 50%;
+      }
+      #inq-tabs .inq-btn[aria-pressed="true"]::after {
+        background: #D9A426;
+        border-color: #D9A426;
+        box-shadow: inset 0 0 0 2px #0E2235;
+      }
+      #v6-quote-form > .grid { gap: 1rem; }
+      #v6-quote-form :is(input:not([type="checkbox"]), select, textarea) {
+        min-width: 0;
+        min-height: 44px;
+        padding: .6rem .75rem;
+        font-size: 16px;
+        line-height: 1.35;
+      }
+      .contact-channels { padding: 1rem; }
+      .contact-channels .channel-row {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: .2rem .5rem;
+        padding: .75rem;
+      }
+      .contact-channels .channel-row > div { display: contents; }
+      .contact-channels .channel-row > div > .font-mono { grid-column: 1 / -1; }
+      .contact-channels .channel-row > span { grid-area: 1 / 2; padding-inline: .5rem; white-space: nowrap; }
+    }
   </style>
 <script src="/homepage/motion.js" defer></script></head>
 <body class="font-body text-body-md text-light-on-surface antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
@@ -39,7 +107,7 @@
     <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 text-center pr-8">
       <span class="font-mono text-label-sm font-bold text-light-secondary-container uppercase">NEW:</span>
       <span>Field teams, telecalling desks, and hub operations across India.</span>
-      <a href="/contact" class="underline font-semibold hover:text-light-secondary-container transition-colors">Book a live walkthrough.</a>
+      <a href="/contact?inquiry=walkthrough" class="underline font-semibold hover:text-light-secondary-container transition-colors">Book a live walkthrough.</a>
     </div>
     <button id="close-banner" type="button" class="absolute right-4 top-1/2 -translate-y-1/2 w-6 h-6 rounded-full bg-light-on-primary/10 text-light-on-primary text-label-sm flex items-center justify-center hover:bg-light-on-primary/20" aria-label="Dismiss">×</button>
   </div>
@@ -47,8 +115,8 @@
   <!-- Segmented Pure White Navigation -->
   <header class="lg:sticky lg:top-0 z-50 bg-light-surface border-b border-light-outline-variant" style="font-family: &#39;PT Sans&#39;, sans-serif;">
     <div class="max-w-7xl mx-auto px-6 h-18 flex items-center justify-between gap-6">
-      <a href="/" title="Home — A and H Solutions" class="flex items-center gap-3 py-3 shrink-0">
-        <img src="/brand/logo-lockup.webp" alt="A and H Solutions" width="82" height="44" style="height:44px;width:auto" class="shrink-0">
+      <a href="/" title="Home — A&amp;H Solutions" class="flex items-center gap-3 py-3 shrink-0">
+        <img src="/brand/logo-lockup.webp" alt="A&amp;H Solutions" width="82" height="44" style="height:44px;width:auto" class="shrink-0">
       </a>
 
       <nav class="hidden lg:flex items-center gap-8 text-label-lg font-bold text-light-on-surface">
@@ -79,7 +147,7 @@
 
   <main class="flex-1">
     <!-- Hero -->
-    <section class="relative py-14 px-6 bg-light-surface border-b border-light-outline-variant overflow-hidden">
+    <section id="quote-intro" class="relative py-14 px-6 bg-light-surface border-b border-light-outline-variant overflow-hidden">
       <div class="absolute inset-0 bg-arch-grid pointer-events-none opacity-60"></div>
       <div class="max-w-4xl mx-auto text-center space-y-4 relative z-10">
         <span class="font-mono text-label-sm uppercase tracking-widest text-light-secondary block">14-DAY LAUNCH DESK</span>
@@ -87,20 +155,20 @@
           Request a Custom <span class="text-light-secondary">Pod Proposal</span>
         </h1>
         <p data-design-text-token="body-lg" class="text-body-lg text-light-on-surface-variant max-w-2xl mx-auto text-balance">
-          Email your project brief to <a class="underline" href="mailto:hello@aandhsolutions.in">hello@aandhsolutions.in</a> or call <a class="underline" href="tel:+919103547706">91035 47706</a>. Use the form below to prepare a draft in your email app.
+          Email your project brief to <a class="underline" href="mailto:hello@ahsolutions.in">hello@ahsolutions.in</a> or call <a class="underline" href="tel:+919103547706">91035 47706</a>. Use the form below to prepare a draft in your email app.
         </p>
       </div>
     </section>
 
     <!-- Full Contact Form & Hub Details -->
-    <section class="py-16 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-start">
+    <section class="quote-inquiry py-16 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-start">
       <form id="v6-quote-form" class="lg:col-span-7 card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-8 space-y-6">
-        <div class="space-y-2 border-b border-light-outline-variant pb-5">
-          <span class="font-mono text-label-sm uppercase text-light-secondary block">Inquiry Type</span>
+        <div class="space-y-2 border-b border-light-outline-variant pb-5" role="group" aria-labelledby="inquiry-label">
+          <span id="inquiry-label" class="font-mono text-label-sm uppercase text-light-secondary block">Inquiry Type</span>
           <div class="flex flex-wrap gap-2" id="inq-tabs">
-            <button type="button" data-inq="Request Pod Quote" class="inq-btn rounded-full px-4 py-2 text-label-lg font-bold bg-light-primary text-light-on-primary">Request Pod Quote</button>
-            <button type="button" data-inq="Book Hub Walkthrough" class="inq-btn rounded-full px-4 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">Book Hub Walkthrough</button>
-            <button type="button" data-inq="General &amp; Partnerships" class="inq-btn rounded-full px-4 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">General &amp; Partnerships</button>
+            <button type="button" data-inq="Request Pod Quote" aria-pressed="true" class="inq-btn rounded-full px-4 py-2 text-label-lg font-bold bg-light-primary text-light-on-primary">Request Pod Quote</button>
+            <button type="button" data-inq="Book Hub Walkthrough" data-inquiry="walkthrough" aria-pressed="false" class="inq-btn rounded-full px-4 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">Book Hub Walkthrough</button>
+            <button type="button" data-inq="General &amp; Partnerships" aria-pressed="false" class="inq-btn rounded-full px-4 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">General &amp; Partnerships</button>
           </div>
           <input type="hidden" id="q-type" value="Request Pod Quote">
         </div>
@@ -184,56 +252,56 @@
           </label>
           <label class="flex items-center gap-3 text-body-md text-light-on-surface-variant cursor-pointer">
             <input type="checkbox" required checked class="rounded border-light-outline-variant text-light-primary">
-            <span>I agree to A and H Solutions’ Privacy Policy for proposal follow-up</span>
+            <span>I agree to A&amp;H Solutions’ Privacy Policy for proposal follow-up</span>
           </label>
         </div>
 
         <button type="submit" class="w-full rounded-full bg-light-secondary-container text-light-on-secondary-container px-8 py-4 text-label-lg font-bold hover:opacity-95">
           Open Email Draft →
         </button>
-        <p id="q-success" role="status" class="hidden">Send the draft from your email app. If it did not open, email hello@aandhsolutions.in directly.</p>
+        <p id="q-success" role="status" class="hidden">Send the draft from your email app. If it did not open, email hello@ahsolutions.in directly.</p>
       </form>
 
       <div class="lg:col-span-5 space-y-6">
         <div class="card-3d-dark rounded-3xl bg-light-primary text-light-on-primary p-8 space-y-5">
           <span class="font-mono text-label-sm uppercase text-light-secondary-container block">Headquarters</span>
           <h2 class="font-headline text-headline-md text-light-on-primary">Karan Nagar, Srinagar</h2>
-          <p class="text-body-md text-light-on-primary-container">A and H Solutions · Karan Nagar, Srinagar 190001, Jammu &amp; Kashmir</p>
+          <p class="text-body-md text-light-on-primary-container">A&amp;H Solutions · Karan Nagar, Srinagar 190001, Jammu &amp; Kashmir</p>
           <div class="space-y-2 pt-3 border-t border-light-on-primary/15 font-mono text-label-sm text-light-on-primary-container">
-            <div>EMAIL: hello@aandhsolutions.in</div>
+            <div>EMAIL: hello@ahsolutions.in</div>
             <div>HOURS: Mon–Sat · 09:00–20:00 IST</div>
             <div>SLA RESPONSE: Under 24 Hours</div>
           </div>
         </div>
 
-        <div class="card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-6 space-y-4">
+        <div class="contact-channels card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-6 space-y-4">
           <span class="font-mono text-label-sm uppercase text-light-secondary block">Direct Channels</span>
           <div class="space-y-3">
-            <div class="rounded-2xl bg-light-surface border border-light-outline-variant p-4 flex items-center justify-between gap-3">
+            <div class="channel-row rounded-2xl bg-light-surface border border-light-outline-variant p-4 flex items-center justify-between gap-3">
               <div>
                 <div class="font-title text-title-md font-bold text-light-primary">Enterprise SLA Desk</div>
-                <div class="font-mono text-label-sm text-light-on-surface-variant">hello@aandhsolutions.in</div>
+                <div class="font-mono text-label-sm text-light-on-surface-variant">hello@ahsolutions.in</div>
               </div>
               <span class="rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-label-sm px-3 py-1 font-bold">&lt; 2h</span>
             </div>
-            <div class="rounded-2xl bg-light-surface border border-light-outline-variant p-4 flex items-center justify-between gap-3">
+            <div class="channel-row rounded-2xl bg-light-surface border border-light-outline-variant p-4 flex items-center justify-between gap-3">
               <div>
                 <div class="font-title text-title-md font-bold text-light-primary">Executive Leadership</div>
                 <div class="font-mono text-label-sm text-light-on-surface-variant">Ahmad Hassan · Founder</div>
               </div>
               <span class="rounded-full bg-light-primary text-light-on-primary font-mono text-label-sm px-3 py-1 font-bold">24h</span>
             </div>
-            <div class="rounded-2xl bg-light-surface border border-light-outline-variant p-4 flex items-center justify-between gap-3">
+            <div class="channel-row rounded-2xl bg-light-surface border border-light-outline-variant p-4 flex items-center justify-between gap-3">
               <div>
                 <div class="font-title text-title-md font-bold text-light-primary">Talent &amp; Hiring Desk</div>
-                <div class="font-mono text-label-sm text-light-on-surface-variant">careers@aandhsolutions.in</div>
+                <div class="font-mono text-label-sm text-light-on-surface-variant">careers@ahsolutions.in</div>
               </div>
               <span class="rounded-full bg-light-surface-container text-light-primary font-mono text-label-sm px-3 py-1 font-bold">48h</span>
             </div>
           </div>
         </div>
 
-        <img src="/homepage/photo-5.webp" alt="A and H Solutions Karan Nagar Hub" class="card-3d rounded-3xl w-full h-56 object-cover border border-light-outline-variant">
+        <img src="/homepage/photo-5.webp" alt="A&amp;H Solutions Karan Nagar Hub" class="card-3d rounded-3xl w-full h-56 object-cover border border-light-outline-variant">
       </div>
     </section>
 
@@ -409,7 +477,7 @@
     <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-10 pb-10 border-b border-light-on-primary/15">
       <div class="md:col-span-2 space-y-3">
         <a href="/" class="flex items-center gap-3">
-          <img src="/brand/logo-mark.webp" alt="A and H Solutions logo" width="76" height="34" style="height:34px;width:auto;background:#fff;border-radius:8px;padding:4px;box-sizing:content-box" class="shrink-0">
+          <img src="/brand/logo-mark.webp" alt="A&amp;H Solutions logo" width="76" height="34" style="height:34px;width:auto;background:#fff;border-radius:8px;padding:4px;box-sizing:content-box" class="shrink-0">
           <span class="font-display text-title-lg font-bold text-light-on-primary">A &amp; H Solutions</span>
         </a>
         <p class="text-body-md text-light-on-primary-container max-w-md">Headquartered in Srinagar, A&amp;H Solutions supports merchant onboarding, BPO, banking, and government projects across India.</p>
@@ -429,24 +497,29 @@
       </div>
     </div>
     <div class="max-w-7xl mx-auto pt-6 flex flex-wrap items-center justify-between gap-4 font-mono text-label-sm text-light-on-primary-container">
-      <span>© 2026 A and H Solutions · Karan Nagar, Srinagar 190001</span>
-      <span>hello@aandhsolutions.in</span>
+      <span>© 2026 A&amp;H Solutions · Karan Nagar, Srinagar 190001</span>
+      <span>hello@ahsolutions.in</span>
     </div>
   </footer>
 
   <script>
     document.getElementById('close-banner')?.addEventListener('click', () => document.getElementById('top-banner')?.classList.add('hidden'));
     document.getElementById('v6-menu-btn')?.addEventListener('click', () => document.getElementById('v6-mobile-menu')?.classList.toggle('hidden'));
-    document.querySelectorAll('.inq-btn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        document.getElementById('q-type').value = btn.dataset.inq;
-        document.querySelectorAll('.inq-btn').forEach((b) => {
-          b.className = b === btn
-            ? 'inq-btn rounded-full px-4 py-2 text-label-lg font-bold bg-light-primary text-light-on-primary'
-            : 'inq-btn rounded-full px-4 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary';
-        });
+    const inquiryButtons = Array.from(document.querySelectorAll('.inq-btn'));
+    function selectInquiry(button) {
+      document.getElementById('q-type').value = button.dataset.inq;
+      inquiryButtons.forEach((item) => {
+        const selected = item === button;
+        item.setAttribute('aria-pressed', String(selected));
+        item.className = selected
+          ? 'inq-btn rounded-full px-4 py-2 text-label-lg font-bold bg-light-primary text-light-on-primary'
+          : 'inq-btn rounded-full px-4 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary';
       });
-    });
+    }
+    inquiryButtons.forEach((button) => button.addEventListener('click', () => selectInquiry(button)));
+    const initialInquiry = new URLSearchParams(location.search).get('inquiry');
+    const initialInquiryButton = inquiryButtons.find((button) => button.dataset.inquiry === initialInquiry);
+    if (initialInquiryButton) selectInquiry(initialInquiryButton);
     document.getElementById('v6-quote-form')?.addEventListener('submit', (e) => {
       e.preventDefault();
       const form = e.currentTarget;
@@ -458,7 +531,7 @@
       }
       const subject = document.getElementById('q-type').value;
       document.getElementById('q-success').classList.remove('hidden');
-      window.location.href = 'mailto:hello@aandhsolutions.in?subject=' + encodeURIComponent(subject)
+      window.location.href = 'mailto:hello@ahsolutions.in?subject=' + encodeURIComponent(subject)
         + '&body=' + encodeURIComponent(lines.join('\r\n'));
     });
     const pins = {
