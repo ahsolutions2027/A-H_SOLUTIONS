@@ -55,6 +55,34 @@
     });
   }
 
+  /* ---------- Announcement ticker (phones) ---------- */
+  var banner = d.getElementById('top-banner');
+  if (banner && banner.firstElementChild) {
+    var bannerContent = banner.firstElementChild;
+    var tickerMedia = matchMedia('(max-width: 767px) and (prefers-reduced-motion: no-preference)');
+    var tickerRow = d.createElement('div');
+    tickerRow.className = 'fx-row';
+
+    function syncTicker() {
+      if (tickerMedia.matches) {
+        tickerRow.append(...bannerContent.childNodes);
+        var copy = tickerRow.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        copy.querySelectorAll('a').forEach(function (link) { link.tabIndex = -1; });
+        var track = d.createElement('div');
+        track.className = 'fx-track';
+        track.append(tickerRow, copy);
+        bannerContent.appendChild(track);
+      } else if (banner.classList.contains('fx-ticker-on')) {
+        bannerContent.replaceChildren(...tickerRow.childNodes);
+      }
+      banner.classList.toggle('fx-ticker-on', tickerMedia.matches);
+    }
+
+    syncTicker();
+    tickerMedia.addEventListener('change', syncTicker);
+  }
+
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   if (reduce || !window.gsap || !window.ScrollTrigger) return;
 
@@ -72,7 +100,6 @@
   function $$(sel, ctx) { return [].slice.call((ctx || d).querySelectorAll(sel)); }
   function hidden(el) { return !!el.closest('.hidden'); }
 
-  var banner = d.getElementById('top-banner');
   var sections = $$('section');
   var claimed = typeof WeakSet === 'function' ? new WeakSet() : { has: function () { return false; }, add: function () {} };
 
@@ -108,21 +135,6 @@
         header.classList.toggle('fx-hide', self.direction === 1 && self.scroll() > 240 && !open && innerWidth < 1024);
       }
     });
-  });
-
-  /* ---------- Announcement ticker (phones) ---------- */
-  safe(function () {
-    if (!banner || innerWidth > 767) return;
-    var row = banner.firstElementChild;
-    if (!row || row.querySelector('a')) return;
-    var one = d.createElement('div'); one.className = 'fx-row';
-    while (row.firstChild) one.appendChild(row.firstChild);
-    var two = one.cloneNode(true);
-    two.setAttribute('aria-hidden', 'true');
-    var track = d.createElement('div'); track.className = 'fx-track';
-    track.appendChild(one); track.appendChild(two);
-    row.appendChild(track);
-    banner.classList.add('fx-ticker-on');
   });
 
   /* ---------- Hero network canvas ---------- */

@@ -125,7 +125,8 @@ test('legal tabs preserve rendered copy and announce which panel is selected',as
   await expect(panel.getByText('Published privacy copy.')).toBeVisible();
 });
 
-test('announcement opens the walkthrough inquiry and keeps its link stationary',async({page})=>{
+test('announcement opens the walkthrough inquiry with reduced motion',async({page})=>{
+  await page.emulateMedia({reducedMotion:'reduce'});
   await page.goto('/');
   const banner=page.locator('#top-banner');
   await expect(banner).not.toHaveClass(/fx-ticker-on/);
@@ -137,6 +138,27 @@ test('announcement opens the walkthrough inquiry and keeps its link stationary',
   await expect(page.locator('#q-type')).toHaveValue('Book Hub Walkthrough');
   await page.goto('/contact?inquiry=unknown');
   await expect(page.getByRole('button',{name:'Request Pod Quote'})).toHaveAttribute('aria-pressed','true');
+});
+
+test('the phone announcement scrolls and keeps the walkthrough keyboard accessible',async({page})=>{
+  test.skip(page.viewportSize()!.width>767,'Phone announcement layout');
+  await page.emulateMedia({reducedMotion:'no-preference'});
+  await page.goto('/');
+  const banner=page.locator('#top-banner');
+  const track=banner.locator('.fx-track');
+  await expect(track).toHaveCSS('animation-name','fx-marquee');
+  const first=await track.evaluate(element=>getComputedStyle(element).transform);
+  await expect.poll(()=>track.evaluate(element=>getComputedStyle(element).transform)).not.toBe(first);
+  const link=banner.getByRole('link',{name:'Book a live walkthrough.'});
+  await expect(link).toHaveCount(1);
+  await page.keyboard.press('Tab');
+  await expect(page.getByRole('link',{name:'Skip to content'})).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(link).toBeFocused();
+  await expect(link).toBeInViewport({ratio:1});
+  await expect(track).toHaveCSS('animation-name','none');
+  await page.keyboard.press('Enter');
+  await expect(page).toHaveURL(/\/contact\?inquiry=walkthrough$/);
 });
 
 test('shared legal links open their named panels',async({page})=>{

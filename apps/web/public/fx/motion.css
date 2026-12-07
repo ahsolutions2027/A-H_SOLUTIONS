@@ -144,7 +144,13 @@ h1, h2 { text-wrap: balance; }
 #top-banner .fx-row { display: inline-flex; align-items: center; gap: 10px; padding-right: 56px; white-space: nowrap; flex: none; }
 #top-banner.fx-ticker-on > div { display: block; flex: 1; min-width: 0; overflow: hidden; margin-right: 48px; padding: 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
 #top-banner .fx-track { display: flex; width: max-content; animation: fx-marquee 26s linear infinite; }
-#top-banner:hover .fx-track { animation-play-state: paused; }
+@media (hover: hover) {
+  #top-banner:hover .fx-track { animation-play-state: paused; }
+}
+#top-banner.fx-ticker-on > div:has(a:focus-visible) { overflow: visible; mask-image: none; -webkit-mask-image: none; }
+#top-banner:has(.fx-row:not([aria-hidden]) a:focus-visible) .fx-track { width: 100%; animation: none; }
+#top-banner:has(.fx-row:not([aria-hidden]) a:focus-visible) .fx-row { width: 100%; padding: 0; flex-wrap: wrap; justify-content: center; white-space: normal; }
+#top-banner:has(.fx-row:not([aria-hidden]) a:focus-visible) .fx-row[aria-hidden] { display: none; }
 #close-banner { font: 400 20px/1 system-ui, sans-serif; }
 #close-banner:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
 @media (max-width: 767px) {
