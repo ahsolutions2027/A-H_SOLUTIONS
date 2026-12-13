@@ -72,7 +72,8 @@ function dress(html:string,path:string,ctx:Ctx,extra:{head?:string;scripts?:stri
 function finish(html:string,ctx:Ctx,path:string,extra:{head?:string;scripts?:string}={}){
   let out=applyBanner(applySettings(html,ctx.settings),ctx.settings.banner);
   const row=socialRow(ctx.settings);
-  if(row)out=out.replace(/(<div class="md:col-span-2 space-y-3">[\s\S]*?<\/p>)/,(m)=>m+row);
+  if(row)out=out.replace(/<footer\b[\s\S]*?<\/footer>/,footer=>
+    footer.replace(/<div class="md:col-span-2 space-y-3">[\s\S]*?<\/p>/,brand=>brand+row));
   const branded=normalizeEmailDomain(out).replace(/\bA and H Solutions\b/gi,'A&amp;H Solutions');
   return dress(branded,path,ctx,extra);
 }

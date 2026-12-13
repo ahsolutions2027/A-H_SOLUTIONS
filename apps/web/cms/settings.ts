@@ -5,8 +5,8 @@ export type Banner={enabled:boolean;label:string;message:string;linkText:string;
 export type Settings={email:string;careersEmail:string;phoneDisplay:string;phoneTel:string;address:string;social:Record<SocialKey,string>;banner:Banner};
 export const bannerDefaults:Banner={enabled:true,label:'NEW:',message:'Field teams, telecalling desks, and hub operations across India.',linkText:'Book a live walkthrough.',linkUrl:'/contact?inquiry=walkthrough'};
 export const settingDefaults:Settings={email:'hello@ahsolutions.in',careersEmail:'careers@ahsolutions.in',phoneDisplay:'91035 47706',phoneTel:'+919103547706',address:'Karan Nagar, Srinagar 190001',
-  social:{linkedin:'',facebook:'',instagram:'',x:'',youtube:'',whatsapp:''},banner:bannerDefaults};
-export const socialKeys:SocialKey[]=['linkedin','facebook','instagram','x','youtube','whatsapp'];
+  social:{linkedin:'https://www.linkedin.com/',whatsapp:'https://www.whatsapp.com/',facebook:'https://www.facebook.com/',instagram:'https://www.instagram.com/',x:'',youtube:''},banner:bannerDefaults};
+export const socialKeys:SocialKey[]=['linkedin','whatsapp','facebook','instagram','x','youtube'];
 
 export function normalizeEmailDomain(text:string){
   return text.replace(/@aandhsolutions\.in(?![a-z0-9-]|\.[a-z0-9-])/gi,'@ahsolutions.in');
@@ -16,8 +16,13 @@ export function normalizeSettings(raw:unknown):Settings{
   const source=(raw&&typeof raw==='object'?raw:{}) as Record<string,unknown>;
   const text=(key:Exclude<keyof Settings,'social'|'banner'>)=>typeof source[key]==='string'&&(source[key] as string).trim()?(source[key] as string).trim():settingDefaults[key];
   const social=(source.social&&typeof source.social==='object'?source.social:{}) as Record<string,unknown>;
+  // Legacy settings often stored blank profiles. Once saved here, blank fields intentionally hide icons.
+  const profile=(key:SocialKey)=>{
+    const value=typeof social[key]==='string'?social[key].trim():'';
+    return source.socialLinksConfigured===true?value:value||settingDefaults.social[key];
+  };
   return {email:normalizeEmailDomain(text('email')),careersEmail:normalizeEmailDomain(text('careersEmail')),phoneDisplay:text('phoneDisplay'),phoneTel:text('phoneTel'),address:text('address'),
-    social:Object.fromEntries(socialKeys.map(k=>[k,typeof social[k]==='string'?(social[k] as string).trim():''])) as Record<SocialKey,string>,
+    social:Object.fromEntries(socialKeys.map(key=>[key,profile(key)])) as Record<SocialKey,string>,
     banner:normalizeBanner(source.banner)};
 }
 export function normalizeBanner(raw:unknown):Banner{
@@ -49,8 +54,12 @@ const icons:Record<SocialKey,string>={
 const labels:Record<SocialKey,string>={linkedin:'LinkedIn',facebook:'Facebook',instagram:'Instagram',x:'X',youtube:'YouTube',whatsapp:'WhatsApp'};
 export function socialLink(key:SocialKey,value:string){
   if(!value)return '';
-  if(key==='whatsapp'){const digits=value.replace(/\D/g,'');return digits?'https://wa.me/'+digits:''}
-  return /^https?:\/\//i.test(value)?value:'';
+  if(/^https?:\/\//i.test(value))return value;
+  if(key==='whatsapp'&&/^\+?[0-9\s-]{7,20}$/.test(value)){
+    const digits=value.replace(/\D/g,'');
+    return /^\d{7,15}$/.test(digits)?'https://wa.me/'+digits:'';
+  }
+  return '';
 }
 /** A row of icon links for the footer, or nothing when no profile has been set. */
 export function socialRow(settings:Settings){
@@ -58,7 +67,7 @@ export function socialRow(settings:Settings){
     const href=socialLink(key,settings.social[key]);
     return href?[`<a href="${escape(href)}" target="_blank" rel="noopener noreferrer" aria-label="${labels[key]}" class="fx-soc"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">${icons[key]}</svg></a>`]:[];
   });
-  return items.length?`<div class="fx-socials">${items.join('')}</div>`:'';
+  return items.length?`<nav class="fx-socials" aria-label="Social media">${items.join('')}</nav>`:'';
 }
 
 /** Rebuilds (or removes) the announcement strip from the saved settings. The markup and classes are exactly the designed ones. */

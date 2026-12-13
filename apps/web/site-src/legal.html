@@ -21,6 +21,10 @@
       transform: perspective(1000px) translateY(-5px) rotateX(1.5deg);
       box-shadow: 0 6px 12px rgba(14, 34, 53, 0.06), 0 20px 38px -8px rgba(14, 34, 53, 0.14), 0 32px 64px -16px rgba(14, 34, 53, 0.10), inset 0 1px 0 rgba(255, 255, 255, 0.95);
     }
+    .governance-scroll-hint { display: none; }
+    @media (max-width: 601px) {
+      .governance-scroll-hint { display: block; margin-top: .375rem; }
+    }
   </style>
 <script src="/homepage/motion.js" defer></script></head>
 <body class="font-body text-body-md text-light-on-surface antialiased min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
@@ -131,9 +135,12 @@
 
       <!-- Data Processing & Retention Matrix -->
       <div class="space-y-4">
-        <span class="font-mono text-label-sm uppercase text-light-secondary block">Data Governance Matrix</span>
+        <div>
+          <span id="governance-matrix-title" class="font-mono text-label-sm uppercase text-light-secondary block">Data Governance Matrix</span>
+          <p class="governance-scroll-hint text-body-md text-light-on-surface-variant">Scroll sideways to see all columns.</p>
+        </div>
         <div class="card-3d rounded-3xl bg-light-surface border border-light-outline-variant overflow-hidden">
-          <div class="overflow-x-auto" tabindex="0" role="region" aria-label="Scrollable table">
+          <div class="overflow-x-auto" tabindex="0" role="region" aria-labelledby="governance-matrix-title">
             <table class="w-full min-w-[560px] text-left border-collapse">
               <thead>
                 <tr class="bg-light-primary text-light-on-primary font-mono text-label-sm uppercase">

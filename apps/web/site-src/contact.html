@@ -30,6 +30,64 @@
       transform: perspective(1000px) translateY(-5px) rotateX(1.5deg);
       box-shadow: 0 20px 42px -8px rgba(14, 34, 53, 0.45), 0 36px 72px -14px rgba(14, 34, 53, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.22);
     }
+    #v6-quote-form select, .quote-choice-toggle {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%230E2235' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m4 6 4 4 4-4'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right .75rem center;
+      background-size: 1rem;
+    }
+    #v6-quote-form { box-shadow: 0 8px 24px -12px rgba(14, 34, 53, .18); }
+    .quote-choice { display: none; }
+    #v6-quote-form .quote-choice-fields { grid-template-columns: repeat(auto-fit, minmax(min(100%, 17.25rem), 1fr)); }
+    #v6-quote-form select[id] { min-height: 44px; padding-inline-end: 2rem; font-size: .875rem; }
+    @media (max-width: 767px) {
+      #v6-quote-form :is(input:not([type="checkbox"]), select, textarea) { font-size: 1rem; }
+      #v6-quote-form :is(input, textarea)::placeholder {
+        color: #64748B;
+        font-size: .875rem;
+        opacity: 1;
+      }
+    }
+    @media (max-width: 1023px), (max-width: 1199px) and (pointer: coarse) {
+      #v6-quote-form select.quote-choice-native { display: none; }
+      .quote-choice { display: block; min-width: 0; }
+      .quote-choice-toggle {
+        width: 100%;
+        min-height: 44px;
+        padding: .6rem 2rem .6rem .75rem;
+        border: 1px solid #DEE6EE;
+        border-radius: .75rem;
+        background-color: #FFF;
+        color: #0E2235;
+        font-size: .875rem;
+        line-height: 1.35;
+        text-align: start;
+      }
+      .quote-choice-toggle[aria-expanded="true"] { border-color: #8093A7; }
+      .quote-choice-options {
+        margin: .375rem 0 0;
+        padding: .25rem;
+        border: 1px solid #DEE6EE;
+        border-radius: .75rem;
+        background: #FFF;
+        box-shadow: 0 6px 16px rgba(14, 34, 53, .08);
+      }
+      .quote-choice-option {
+        display: block;
+        width: 100%;
+        min-height: 44px;
+        padding: .5rem .625rem;
+        border-radius: .5rem;
+        color: #0E2235;
+        font-size: .875rem;
+        line-height: 1.35;
+        text-align: start;
+      }
+      .quote-choice-option:is(:hover, :focus-visible) { background: #F7F9FB; }
+      .quote-choice-option[aria-pressed="true"] { background: #EDF3F8; font-weight: 700; }
+      .quote-choice-option:focus-visible { outline-offset: -2px; }
+    }
     @media (max-width: 639px) {
       #quote-intro { padding-block: 1.75rem; }
       #quote-intro .fx-canvas { display: none; }
@@ -84,7 +142,6 @@
         min-width: 0;
         min-height: 44px;
         padding: .6rem .75rem;
-        font-size: 16px;
         line-height: 1.35;
       }
       .contact-channels { padding: 1rem; }
@@ -162,7 +219,7 @@
 
     <!-- Full Contact Form & Hub Details -->
     <section class="quote-inquiry py-16 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-start">
-      <form id="v6-quote-form" class="lg:col-span-7 card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-8 space-y-6">
+      <form id="v6-quote-form" class="lg:col-span-7 rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-8 space-y-6">
         <div class="space-y-2 border-b border-light-outline-variant pb-5" role="group" aria-labelledby="inquiry-label">
           <span id="inquiry-label" class="font-mono text-label-sm uppercase text-light-secondary block">Inquiry Type</span>
           <div class="flex flex-wrap gap-2" id="inq-tabs">
@@ -195,7 +252,7 @@
           </div>
         </div>
 
-        <div class="grid sm:grid-cols-2 gap-5">
+        <div class="grid quote-choice-fields gap-5">
           <div class="space-y-1.5">
             <label for="q-practice" class="font-mono text-label-sm uppercase text-light-primary block">Primary Practice</label>
             <select id="q-practice" class="w-full rounded-xl border border-light-outline-variant bg-light-surface px-4 py-3 text-body-md text-light-primary">
@@ -216,7 +273,7 @@
           </div>
         </div>
 
-        <div class="grid sm:grid-cols-2 gap-5">
+        <div class="grid quote-choice-fields gap-5">
           <div class="space-y-1.5">
             <label for="q-timeline" class="font-mono text-label-sm uppercase text-light-primary block">Target Launch Window</label>
             <select id="q-timeline" class="w-full rounded-xl border border-light-outline-variant bg-light-surface px-4 py-3 text-body-md text-light-primary">
@@ -237,12 +294,12 @@
 
         <div class="space-y-1.5">
           <label for="q-region" class="font-mono text-label-sm uppercase text-light-primary block">States, districts &amp; delivery mode</label>
-          <input id="q-region" type="text" placeholder="e.g. Maharashtra and Gujarat · field teams and remote calling desks" class="w-full rounded-xl border border-light-outline-variant bg-light-surface px-4 py-3 text-body-md text-light-primary">
+          <input id="q-region" type="text" placeholder="e.g. Gujarat · field teams" class="w-full rounded-xl border border-light-outline-variant bg-light-surface px-4 py-3 text-body-md text-light-primary">
         </div>
 
         <div class="space-y-1.5">
           <label for="q-brief" class="font-mono text-label-sm uppercase text-light-primary block">Operations Brief &amp; Target SLAs</label>
-          <textarea id="q-brief" rows="4" placeholder="Describe your workflow, CRM tools (Salesforce, HubSpot, Freshdesk), shift hours, and target SLAs..." class="w-full rounded-xl border border-light-outline-variant bg-light-surface px-4 py-3 text-body-md text-light-primary"></textarea>
+          <textarea id="q-brief" rows="4" placeholder="Workflow, CRM tools, shifts, and target SLAs" class="w-full rounded-xl border border-light-outline-variant bg-light-surface px-4 py-3 text-body-md text-light-primary"></textarea>
         </div>
 
         <div class="space-y-2.5 pt-1">
@@ -505,6 +562,93 @@
   <script>
     document.getElementById('close-banner')?.addEventListener('click', () => document.getElementById('top-banner')?.classList.add('hidden'));
     document.getElementById('v6-menu-btn')?.addEventListener('click', () => document.getElementById('v6-mobile-menu')?.classList.toggle('hidden'));
+    const compactChoices = matchMedia('(max-width: 1023px), (max-width: 1199px) and (pointer: coarse)');
+    document.querySelectorAll('#v6-quote-form select').forEach((select) => {
+      const label = select.labels[0];
+      const choice = document.createElement('div');
+      choice.className = 'quote-choice';
+      const toggle = document.createElement('button');
+      toggle.type = 'button';
+      toggle.id = select.id + '-toggle';
+      toggle.className = 'quote-choice-toggle';
+      toggle.setAttribute('aria-expanded', 'false');
+      const value = document.createElement('span');
+      value.id = select.id + '-value';
+      label.id = select.id + '-label';
+      toggle.setAttribute('aria-labelledby', label.id + ' ' + value.id);
+      toggle.append(value);
+
+      const list = document.createElement('ul');
+      list.id = select.id + '-options';
+      list.className = 'quote-choice-options';
+      list.hidden = true;
+      toggle.setAttribute('aria-controls', list.id);
+      const options = Array.from(select.options, (option, index) => {
+        const item = document.createElement('li');
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'quote-choice-option';
+        button.textContent = option.label;
+        button.disabled = option.disabled;
+        button.addEventListener('click', () => {
+          if (select.selectedIndex !== index) {
+            select.selectedIndex = index;
+            select.dispatchEvent(new Event('change', { bubbles: true }));
+          }
+          setOpen(false);
+          toggle.focus();
+        });
+        item.append(button);
+        list.append(item);
+        return button;
+      });
+      choice.append(toggle, list);
+      select.after(choice);
+      select.classList.add('quote-choice-native');
+
+      function setOpen(open) {
+        list.hidden = !open;
+        toggle.setAttribute('aria-expanded', String(open));
+      }
+      function syncValue() {
+        value.textContent = select.selectedOptions[0]?.label || '';
+        options.forEach((button, index) => button.setAttribute('aria-pressed', String(index === select.selectedIndex)));
+      }
+      function syncLayout() {
+        setOpen(false);
+        label.htmlFor = compactChoices.matches ? toggle.id : select.id;
+        syncValue();
+      }
+      toggle.addEventListener('click', () => setOpen(list.hidden));
+      choice.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !list.hidden) {
+          event.preventDefault();
+          setOpen(false);
+          toggle.focus();
+          return;
+        }
+        const available = options.filter((button) => !button.disabled);
+        if (!available.length || !['ArrowDown', 'ArrowUp', 'Home', 'End'].includes(event.key)) return;
+        event.preventDefault();
+        setOpen(true);
+        const current = available.indexOf(document.activeElement);
+        const selected = available.indexOf(options[select.selectedIndex]);
+        const target = event.key === 'Home' ? 0 : event.key === 'End' ? available.length - 1 :
+          current < 0 ? Math.max(0, selected) :
+          Math.min(available.length - 1, Math.max(0, current + (event.key === 'ArrowDown' ? 1 : -1)));
+        available[target].focus();
+      });
+      document.addEventListener('focusin', (event) => {
+        if (!list.hidden && !choice.contains(event.target)) setOpen(false);
+      });
+      document.addEventListener('click', (event) => {
+        if (!choice.contains(event.target) && !label.contains(event.target)) setOpen(false);
+      });
+      select.addEventListener('change', syncValue);
+      compactChoices.addEventListener('change', syncLayout);
+      syncLayout();
+    });
+
     const inquiryButtons = Array.from(document.querySelectorAll('.inq-btn'));
     function selectInquiry(button) {
       document.getElementById('q-type').value = button.dataset.inq;

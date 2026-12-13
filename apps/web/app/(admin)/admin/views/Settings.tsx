@@ -4,7 +4,14 @@ import {staff,type Notify,type Settings} from '../api';
 import {PageHead} from '../ui';
 import {bannerDefaults} from '../../../../cms/settings';
 
-const social:[keyof Settings['social'],string,string][]=[['linkedin','LinkedIn','https://www.linkedin.com/company/…'],['facebook','Facebook','https://www.facebook.com/…'],['instagram','Instagram','https://www.instagram.com/…'],['x','X (Twitter)','https://x.com/…'],['youtube','YouTube','https://www.youtube.com/@…'],['whatsapp','WhatsApp number','+91 98XXX XXXXX']];
+const social:[keyof Settings['social'],string,string][]=[
+  ['linkedin','LinkedIn','https://www.linkedin.com/company/…'],
+  ['whatsapp','WhatsApp','https://wa.me/… or +91 98XXX XXXXX'],
+  ['facebook','Facebook','https://www.facebook.com/…'],
+  ['instagram','Instagram','https://www.instagram.com/…'],
+  ['x','X (Twitter)','https://x.com/…'],
+  ['youtube','YouTube','https://www.youtube.com/@…']
+];
 
 export function SettingsView({notify,admin}:{notify:Notify;admin:boolean}){
   const [s,setS]=useState<Settings|null>(null),[busy,setBusy]=useState(false);
@@ -51,9 +58,12 @@ export function SettingsView({notify,admin}:{notify:Notify;admin:boolean}){
           </div>
           <div><button type="button" className="btn sm" onClick={()=>set({banner:bannerDefaults})}>Reset to the original wording</button></div>
         </div></section>
-      <section className="panel"><div className="panel-head"><div><h2>Social profiles</h2><p>Icons appear in the footer for every link you fill in. Leave a field empty to hide it.</p></div></div>
+      <section className="panel"><div className="panel-head"><div><h2>Footer social links</h2><p>Replace the starter links with your company profiles. Clear a field to hide its icon.</p></div></div>
         <div className="panel-pad"><div className="form-grid">{social.map(([key,label,placeholder])=>
-          <div key={key} className="field"><label>{label}</label><input className="input" value={s.social[key]} placeholder={placeholder} onChange={e=>set({social:{...s.social,[key]:e.target.value}})}/></div>)}</div></div></section>
+          <div key={key} className="field"><label htmlFor={'social-'+key}>{label}</label>
+            <input id={'social-'+key} className="input" type={key==='whatsapp'?'text':'url'} maxLength={300} value={s.social[key]} placeholder={placeholder} onChange={e=>set({social:{...s.social,[key]:e.target.value}})}/>
+            {key==='whatsapp'&&<span className="hint">Use a full link or a WhatsApp number with its country code.</span>}
+          </div>)}</div></div></section>
     </fieldset>
     {admin&&<section className="panel"><div className="panel-head"><div><h2>Backup</h2><p>Download a copy of the website content: settings, text edits, jobs, services and projects. Applications and inquiries are personal data and are not included.</p></div></div>
       <div className="panel-pad"><button type="button" className="btn" onClick={()=>void backup()}>Download website backup</button></div></section>}

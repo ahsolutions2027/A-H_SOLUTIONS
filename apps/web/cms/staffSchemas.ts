@@ -25,6 +25,6 @@ export const settingsSchema=z.object({
   phoneDisplay:z.string().trim().regex(/^[0-9+()\s-]{7,25}$/),phoneTel:z.string().trim().regex(/^\+?[0-9]{7,15}$/),
   address:z.string().trim().min(5).max(160),
   banner:bannerSchema,
-  social:z.object({linkedin:url,facebook:url,instagram:url,x:url,youtube:url,whatsapp:z.string().trim().max(20).refine(v=>v===''||/^\+?[0-9\s-]{7,20}$/.test(v),{message:'Digits only.'})})
+  social:z.object({linkedin:url,facebook:url,instagram:url,x:url,youtube:url,whatsapp:url.or(z.string().trim().max(20).refine(v=>/^\+?[0-9\s-]+$/.test(v)&&/^\d{7,15}$/.test(v.replace(/\D/g,'')),{message:'Use a number with country code or a full https:// address.'}))})
 });
 export const publicId=z.string().regex(/^(ah-solutions|ah)\/[A-Za-z0-9_\-/]{1,160}$/);

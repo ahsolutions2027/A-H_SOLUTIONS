@@ -161,6 +161,39 @@ test('the phone announcement scrolls and keeps the walkthrough keyboard accessib
   await expect(page).toHaveURL(/\/contact\?inquiry=walkthrough$/);
 });
 
+test('compact Contact dropdowns open below each field and update the quote form',async({page})=>{
+  test.skip(page.viewportSize()!.width>1023,'Compact quote form');
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.goto('/contact');
+  for(const field of ['q-practice','q-seats','q-timeline','q-model']){
+    const select=page.locator('#'+field);
+    const toggle=page.locator('#'+field+'-toggle');
+    const list=page.locator('#'+field+'-options');
+    await expect(select).toBeHidden();
+    await expect(toggle).toHaveCSS('font-size','14px');
+    await toggle.click();
+    await expect(toggle).toHaveAttribute('aria-expanded','true');
+    const triggerBox=(await toggle.boundingBox())!;
+    const listBox=(await list.boundingBox())!;
+    expect(listBox.y).toBeGreaterThanOrEqual(triggerBox.y+triggerBox.height);
+    expect(listBox.y-triggerBox.y-triggerBox.height).toBeLessThan(12);
+    expect(listBox.x).toBeCloseTo(triggerBox.x,1);
+    expect(listBox.width).toBeCloseTo(triggerBox.width,1);
+    const next=await list.getByRole('button').nth(1).textContent();
+    await toggle.press('ArrowDown');
+    await page.keyboard.press('ArrowDown');
+    await page.keyboard.press('Enter');
+    await expect(select).toHaveValue(next!);
+    await expect(toggle).toContainText(next!);
+    await expect(toggle).toBeFocused();
+    await expect(list).toBeHidden();
+    await toggle.click();
+    await page.keyboard.press('Escape');
+    await expect(list).toBeHidden();
+    await expect(toggle).toBeFocused();
+  }
+});
+
 test('shared legal links open their named panels',async({page})=>{
   await page.goto('/terms');
   await expect(page.getByRole('button',{name:'Terms of Service'})).toHaveAttribute('aria-pressed','true');
@@ -200,18 +233,18 @@ test('homepage practice selector stays aligned and switches the overview',async(
     expect(control.lines).toBe(1);
   }
   const fintech=selector.getByRole('button',{name:'Fintech'});
-  const telecalling=selector.getByRole('button',{name:'Telecalling'});
+  const bpo=selector.getByRole('button',{name:'BPO'});
   const bfsi=selector.getByRole('button',{name:'BFSI'});
   await expect(fintech).toHaveAttribute('aria-pressed','true');
   await expect(page.locator('[data-practice-summary="fintech"] dd')).toHaveText(['3.2×','99.4%','14d']);
-  await telecalling.click();
-  await expect(telecalling).toHaveAttribute('aria-pressed','true');
+  await bpo.click();
+  await expect(bpo).toHaveAttribute('aria-pressed','true');
   await expect(page.locator('[data-practice-title="voice"]')).toBeVisible();
   await expect(page.locator('[data-practice-summary="voice"] dd')).toHaveText(['+34%','98.4%','14d']);
   await bfsi.focus();
   await page.keyboard.press('Space');
   await expect(bfsi).toHaveAttribute('aria-pressed','true');
-  await expect(telecalling).toHaveAttribute('aria-pressed','false');
+  await expect(bpo).toHaveAttribute('aria-pressed','false');
   await expect(page.locator('[data-practice-summary="bfsi"] dd')).toHaveText(['-42%','100%','21d']);
   await expect(page.locator('[data-practice-summary="fintech"]')).toBeHidden();
 });
@@ -234,7 +267,7 @@ test('homepage capsule photos rise, support manual advance and respect reduced m
   await expect(cards.locator('img[data-hero-photo]')).toHaveCount(6);
   const left=cards.first(),right=cards.last();
   await left.scrollIntoViewIfNeeded();
-  const next=left.getByRole('button',{name:'Next Fintech KYC Pod image'});
+  const next=left.getByRole('button',{name:'Next Merchant Onboarding image'});
   await expect(next).toBeVisible();
   await expect.poll(()=>cards.locator('img').evaluateAll(images=>images.every(img=>(img as HTMLImageElement).naturalWidth>0))).toBe(true);
   await expect(left).toHaveAttribute('data-hero-slide','1',{timeout:10000});

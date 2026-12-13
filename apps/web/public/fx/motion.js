@@ -23,15 +23,25 @@
   }
 
   if (menu && menuButton) {
-    var menuIcon = menuButton.querySelector('path');
-    var burger = menuIcon && menuIcon.getAttribute('d');
+    var menuIcon = menuButton.querySelector('svg');
+    if (menuIcon) {
+      menuIcon.classList.add('fx-menu-icon');
+      menuIcon.setAttribute('aria-hidden', 'true');
+      menuIcon.setAttribute('stroke-linecap', 'round');
+      menuIcon.replaceChildren(...[7, 12, 17].map(function (y) {
+        var path = d.createElementNS(menuIcon.namespaceURI, 'path');
+        path.setAttribute('d', 'M4 ' + y + 'h16');
+        return path;
+      }));
+    }
     function syncMenu() {
       var open = !menu.classList.contains('hidden');
       menuButton.setAttribute('aria-expanded', String(open));
       root.classList.toggle('fx-menu-open', open);
-      if (menuIcon) menuIcon.setAttribute('d', open ? 'M6 6l12 12M18 6L6 18' : burger);
     }
     menuButton.setAttribute('aria-controls', menu.id);
+    menu.setAttribute('role', 'navigation');
+    menu.setAttribute('aria-label', 'Mobile');
     syncMenu();
     new MutationObserver(syncMenu).observe(menu, { attributes: true, attributeFilter: ['class'] });
     d.addEventListener('keydown', function (event) {
@@ -41,6 +51,11 @@
       }
     });
     d.addEventListener('focusin', function (event) {
+      if (!menu.classList.contains('hidden') && !menu.contains(event.target) && !menuButton.contains(event.target)) {
+        menu.classList.add('hidden');
+      }
+    });
+    d.addEventListener('click', function (event) {
       if (!menu.classList.contains('hidden') && !menu.contains(event.target) && !menuButton.contains(event.target)) {
         menu.classList.add('hidden');
       }
@@ -286,7 +301,7 @@
   }
   safe(function () {
     sections.forEach(function (sec) {
-      if (sec === hero) return;
+      if (sec === hero || (small && sec.hasAttribute('data-fx-static-small'))) return;
       $$('h2', sec).forEach(function (h) {
         if (hidden(h) || claimed.has(h)) return;
         claimed.add(h);
@@ -380,9 +395,7 @@
       });
     });
     function shown(el) {
-      if (el === menu) {
-        gsap.from($$('a', el), { x: -18, opacity: 0, duration: 0.45, stagger: 0.06, ease: 'power3.out', clearProps: 'transform,opacity' });
-      } else if (el.classList.contains('role-card')) {
+      if (el.classList.contains('role-card')) {
         gsap.from(el, { y: 16, opacity: 0, duration: 0.5, ease: 'power3.out', clearProps: 'transform,opacity' });
       } else {
         el.style.overflow = 'hidden';
@@ -392,7 +405,7 @@
     var observer = new MutationObserver(function (list) {
       list.forEach(function (m) {
         var el = m.target, was = (m.oldValue || '').split(/\s+/).indexOf('hidden') > -1, is = el.classList.contains('hidden');
-        if (was && !is) shown(el);
+        if (was && !is && el !== menu) shown(el);
         if (el === menu && lenis) { if (is) lenis.start(); else lenis.stop(); }
       });
     });

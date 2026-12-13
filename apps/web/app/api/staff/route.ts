@@ -93,7 +93,7 @@ export async function POST(request:Request){
     if(action==='settings')return reply({settings:normalizeSettings(await getDoc('site/settings'))});
     if(action==='saveSettings'){
       const data=parse(settingsSchema,input.settings);
-      await commit([{kind:'patch',path:'site/settings',data:{...data,updatedAt:now(),updatedBy:staff.uid}},audit('site/settings')]);
+      await commit([{kind:'patch',path:'site/settings',data:{...data,socialLinksConfigured:true,updatedAt:now(),updatedBy:staff.uid}},audit('site/settings')]);
       invalidateSiteData(await savePublished());
       return reply({saved:true});
     }

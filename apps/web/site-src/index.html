@@ -218,33 +218,87 @@
       .sector-cards > div { padding-inline: .625rem; }
       .sector-cards .text-title-lg { font-size: clamp(.875rem, 4.1vw, 1.125rem); }
       .client-quotes .rounded-full { flex-shrink: 0; white-space: nowrap; }
-      #pod-capacity { padding: 1rem; }
-      #pod-capacity .capacity-options {
+    }
+    @media (max-width: 1023px) {
+      section.home-case-outcome { padding-block: 2rem 1.125rem; gap: 1.5rem; }
+      .home-case-copy [data-cta] {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .5rem;
+        width: min(100%, 26rem);
+        max-width: none;
+        padding-top: 0;
+      }
+      .home-case-copy [data-cta] > a {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: .625rem .5rem;
+        font-size: .8125rem;
+        line-height: 1.3;
+        text-align: center;
+      }
+      section.home-operations { padding-block: 1.125rem 2rem; gap: 1rem; }
+      #pod-capacity, .home-founder { padding: clamp(1rem, 3vw, 1.5rem); }
+      #pod-capacity { box-shadow: 0 8px 20px -14px rgba(14, 34, 53, .2); }
+      .home-founder { box-shadow: 0 10px 22px -14px rgba(14, 34, 53, .3); }
+      .home-founder > :not([hidden]) ~ :not([hidden]) { margin-top: 1rem; }
+      .home-founder > a { max-width: none; }
+      #pod-capacity .capacity-options, #pod-capacity .capacity-metrics {
         display: grid;
         grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: .4rem;
+        gap: clamp(.375rem, 1.5vw, .75rem);
       }
-      #pod-capacity .v6-cap-btn { min-height: 44px; padding-inline: .25rem; font-size: .75rem; }
-      #pod-capacity .capacity-metrics { gap: .4rem; }
+      #pod-capacity .v6-cap-btn { min-height: 44px; padding-inline: .25rem; font-size: .8125rem; }
+      #pod-capacity .capacity-metrics { margin-top: .75rem; }
       #pod-capacity .capacity-metrics > div {
         min-width: 0;
-        padding: .75rem .2rem;
+        padding: .625rem .25rem;
         border-radius: .65rem;
         text-align: center;
       }
       #pod-capacity .text-mono-metric-mobile {
         font-size: clamp(.875rem, 4.25vw, 1.35rem);
-        line-height: 1.15;
+        line-height: 1.2;
         letter-spacing: -.025em;
         white-space: nowrap;
       }
       #pod-capacity .capacity-metrics .text-label-sm {
-        margin-top: .3rem;
+        margin-top: .25rem;
         font-size: clamp(.625rem, 2.45vw, .75rem);
         line-height: 1.3;
         letter-spacing: .025em;
         overflow-wrap: normal;
       }
+    }
+    @media (max-width: 767px) {
+      section.home-case-outcome { gap: 0; }
+      .home-case-outcome .home-case-photo {
+        display: block;
+        height: clamp(10rem, 49vw, 16rem);
+        border-radius: 1rem 1rem 0 0;
+        box-shadow: none;
+        transform: none;
+      }
+      .home-case-copy {
+        display: grid;
+        gap: .75rem;
+        padding: 1rem;
+        border: 1px solid #DEE6EE;
+        border-top: 0;
+        border-radius: 0 0 1rem 1rem;
+      }
+      .home-case-copy > :not([hidden]) ~ :not([hidden]) { margin-top: 0; }
+      .home-case-copy h2 { font-size: clamp(1.25rem, 5.8vw, 1.625rem); line-height: 1.2; }
+      .home-case-copy p, .home-founder p { font-size: .9375rem; line-height: 1.55; }
+      .home-case-copy [data-cta] { margin: .25rem auto 0; }
+    }
+    @media (max-width: 379px) {
+      .home-case-copy [data-cta] { grid-template-columns: 1fr; }
+    }
+    @media (min-width: 768px) and (max-width: 1023px) {
+      .home-case-outcome { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
   </style>
 <script src="/homepage/motion.js" defer></script></head>
@@ -300,12 +354,12 @@
     <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-12 gap-8 items-start">
       <div class="hidden lg:block lg:col-span-3 pt-4">
         <div class="hero-capsule relative rounded-full overflow-hidden h-[430px] capsule-shadow border border-light-outline-variant card-3d" data-hero-carousel>
-          <img data-hero-photo src="/homepage/photo-hero-fintech-kyc.webp" alt="Fintech KYC Pod · first photo" data-hero-active aria-hidden="true" width="900" height="1600" loading="eager" decoding="async">
-          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-fintech-kyc-review.webp" alt="Fintech KYC Pod · second photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
-          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-fintech-full-team.webp" alt="Fintech KYC Pod · third photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
+          <img data-hero-photo src="/homepage/photo-hero-fintech-kyc.webp" alt="Merchant Onboarding · first photo" data-hero-active aria-hidden="true" width="900" height="1600" loading="eager" decoding="async">
+          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-fintech-kyc-review.webp" alt="Merchant Onboarding · second photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
+          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-fintech-full-team.webp" alt="Merchant Onboarding · third photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
           <div class="hero-capsule-caption">
-            <span>Fintech KYC Pod</span>
-            <button type="button" class="hero-capsule-control" aria-label="Next Fintech KYC Pod image" title="Next image and stop automatic rotation" data-hero-next hidden></button>
+            <span>Merchant Onboarding</span>
+            <button type="button" class="hero-capsule-control" aria-label="Next Merchant Onboarding image" title="Next image and stop automatic rotation" data-hero-next hidden></button>
           </div>
         </div>
       </div>
@@ -350,7 +404,7 @@
               </div>
               <div class="dash-selector" role="group" aria-label="Practice">
                 <button type="button" data-tab="fintech" class="dash-tab" aria-pressed="true">Fintech</button>
-                <button type="button" data-tab="voice" class="dash-tab" aria-pressed="false">Telecalling</button>
+                <button type="button" data-tab="voice" class="dash-tab" aria-pressed="false">BPO</button>
                 <button type="button" data-tab="bfsi" class="dash-tab" aria-pressed="false">BFSI</button>
               </div>
             </div>
@@ -383,12 +437,12 @@
 
       <div class="hidden lg:block lg:col-span-3 pt-4">
         <div class="hero-capsule relative rounded-full overflow-hidden h-[430px] capsule-shadow border border-light-outline-variant card-3d" data-hero-carousel>
-          <img data-hero-photo src="/homepage/photo-hero-telecom-care.webp" alt="Telecom Care Pod · first photo" data-hero-active aria-hidden="true" width="900" height="1600" loading="eager" decoding="async">
-          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-telecom-care-ceo.webp" alt="Telecom Care Pod · second photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
-          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-telecom-full-team.webp" alt="Telecom Care Pod · third photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
+          <img data-hero-photo src="/homepage/photo-hero-telecom-care.webp" alt="Customer Support · first photo" data-hero-active aria-hidden="true" width="900" height="1600" loading="eager" decoding="async">
+          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-telecom-care-ceo.webp" alt="Customer Support · second photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
+          <img data-hero-photo data-hero-alternate src="/homepage/photo-hero-telecom-full-team.webp" alt="Customer Support · third photo" aria-hidden="true" width="900" height="1600" loading="lazy" decoding="async">
           <div class="hero-capsule-caption">
-            <span>Telecom Care Pod</span>
-            <button type="button" class="hero-capsule-control" aria-label="Next Telecom Care Pod image" title="Next image and stop automatic rotation" data-hero-next hidden></button>
+            <span>Customer Support</span>
+            <button type="button" class="hero-capsule-control" aria-label="Next Customer Support image" title="Next image and stop automatic rotation" data-hero-next hidden></button>
           </div>
         </div>
       </div>
@@ -512,11 +566,11 @@
   </section>
 
   <!-- Case Outcome & Leadership Split -->
-  <section class="py-14 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-center">
+  <section class="home-case-outcome py-14 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-10 items-center" data-fx-static-small>
     <div class="lg:col-span-6">
-      <img src="/homepage/photo-3.webp" alt="Fintech Payment Operations Team" class="card-3d rounded-3xl w-full h-80 object-cover border border-light-outline-variant">
+      <img src="/homepage/photo-3.webp" alt="Fintech Payment Operations Team" class="home-case-photo card-3d rounded-3xl w-full h-80 object-cover border border-light-outline-variant">
     </div>
-    <div class="lg:col-span-6 space-y-5">
+    <div class="home-case-copy lg:col-span-6 space-y-5">
       <span class="font-mono text-label-sm uppercase text-light-secondary">Verified Client Outcome · Karan Nagar HQ</span>
       <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-primary">
         3.2× faster merchant KYC onboarding in 21 days
@@ -532,18 +586,18 @@
   </section>
 
   <!-- Interactive Capacity Estimator & Leadership Card -->
-  <section class="py-14 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 items-stretch">
+  <section class="home-operations py-14 px-6 max-w-7xl mx-auto grid lg:grid-cols-12 gap-8 items-stretch" data-fx-static-small>
     <div id="pod-capacity" class="lg:col-span-7 card-3d rounded-3xl bg-light-surface-container-low border border-light-outline-variant p-8 flex flex-col justify-between space-y-6">
       <div class="space-y-2">
         <span class="font-mono text-label-sm uppercase text-light-secondary block">Pod Capacity Estimator</span>
         <h2 class="font-headline text-headline-md text-light-primary">Scale Seats Without Overhead</h2>
-        <div class="capacity-options flex flex-wrap gap-2.5 pt-2">
-          <button type="button" data-seats="10" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-primary text-light-on-primary">10 Seats</button>
-          <button type="button" data-seats="25" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">25 Seats</button>
-          <button type="button" data-seats="50" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">50 Seats</button>
+        <div class="capacity-options flex flex-wrap gap-2.5 pt-2" role="group" aria-label="Pod size">
+          <button type="button" data-seats="10" aria-pressed="true" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-primary text-light-on-primary">10 Seats</button>
+          <button type="button" data-seats="25" aria-pressed="false" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">25 Seats</button>
+          <button type="button" data-seats="50" aria-pressed="false" class="v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary">50 Seats</button>
         </div>
       </div>
-      <div class="capacity-metrics grid grid-cols-3 gap-4">
+      <div class="capacity-metrics grid grid-cols-3 gap-4" aria-live="polite">
         <div class="rounded-2xl bg-light-surface border border-light-outline-variant p-4">
           <div id="v6-cap-hrs" class="font-mono text-mono-metric-mobile text-light-secondary tabular-nums">1,760</div>
           <div class="font-mono text-label-sm uppercase text-light-on-surface-variant">Monthly Hrs</div>
@@ -559,7 +613,7 @@
       </div>
     </div>
 
-    <div class="lg:col-span-5 card-3d-dark rounded-3xl bg-light-primary text-light-on-primary p-8 flex flex-col justify-between space-y-5">
+    <div class="home-founder lg:col-span-5 card-3d-dark rounded-3xl bg-light-primary text-light-on-primary p-8 flex flex-col justify-between space-y-5">
       <div class="flex items-center gap-4">
         <img src="/homepage/photo-4.webp" alt="Ahmad Hassan" class="w-16 h-16 rounded-2xl object-cover border border-light-secondary-container/60">
         <div>
@@ -965,11 +1019,13 @@
     };
     document.querySelectorAll('.v6-cap-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
+        if (btn.getAttribute('aria-pressed') === 'true') return;
         const c = capMap[btn.dataset.seats];
         document.getElementById('v6-cap-hrs').textContent = c.hrs;
         document.getElementById('v6-cap-qa').textContent = c.qa;
         document.getElementById('v6-cap-lead').textContent = c.lead;
         document.querySelectorAll('.v6-cap-btn').forEach((b) => {
+          b.setAttribute('aria-pressed', String(b === btn));
           b.className = b === btn
             ? 'v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-primary text-light-on-primary'
             : 'v6-cap-btn rounded-full px-5 py-2 text-label-lg font-bold bg-light-surface border border-light-outline-variant text-light-primary';

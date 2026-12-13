@@ -94,7 +94,7 @@
   "kind": "Image",
   "text": "/homepage/photo-hero-fintech-kyc.webp",
   "long": false,
-  "alt": "Fintech KYC Pod · first photo"
+  "alt": "Merchant Onboarding · first photo"
  },
  {
   "key": "home-fkteju",
@@ -103,7 +103,7 @@
   "kind": "Image",
   "text": "/homepage/photo-hero-fintech-kyc-review.webp",
   "long": false,
-  "alt": "Fintech KYC Pod · second photo"
+  "alt": "Merchant Onboarding · second photo"
  },
  {
   "key": "home-0kovyk",
@@ -112,14 +112,14 @@
   "kind": "Image",
   "text": "/homepage/photo-hero-fintech-full-team.webp",
   "long": false,
-  "alt": "Fintech KYC Pod · third photo"
+  "alt": "Merchant Onboarding · third photo"
  },
  {
-  "key": "home-t7cjno",
+  "key": "home-1yfe9me",
   "page": "home",
   "area": "Hero · Great service is practised, not promised.",
   "kind": "Text",
-  "text": "Fintech KYC Pod",
+  "text": "Merchant Onboarding",
   "long": false
  },
  {
@@ -235,11 +235,11 @@
   "long": false
  },
  {
-  "key": "home-1blytn3",
+  "key": "home-18k3ksg",
   "page": "home",
   "area": "Hero · Great service is practised, not promised.",
   "kind": "Button",
-  "text": "Telecalling",
+  "text": "BPO",
   "long": false
  },
  {
@@ -401,7 +401,7 @@
   "kind": "Image",
   "text": "/homepage/photo-hero-telecom-care.webp",
   "long": false,
-  "alt": "Telecom Care Pod · first photo"
+  "alt": "Customer Support · first photo"
  },
  {
   "key": "home-03t1za",
@@ -410,7 +410,7 @@
   "kind": "Image",
   "text": "/homepage/photo-hero-telecom-care-ceo.webp",
   "long": false,
-  "alt": "Telecom Care Pod · second photo"
+  "alt": "Customer Support · second photo"
  },
  {
   "key": "home-fzjmlc",
@@ -419,14 +419,14 @@
   "kind": "Image",
   "text": "/homepage/photo-hero-telecom-full-team.webp",
   "long": false,
-  "alt": "Telecom Care Pod · third photo"
+  "alt": "Customer Support · third photo"
  },
  {
-  "key": "home-1dg1uhc",
+  "key": "home-eahtl2",
   "page": "home",
   "area": "Hero · Great service is practised, not promised.",
   "kind": "Text",
-  "text": "Telecom Care Pod",
+  "text": "Customer Support",
   "long": false
  },
  {
@@ -1000,7 +1000,7 @@
   "long": false
  },
  {
-  "key": "home-1yfe9me",
+  "key": "home-1yfe9me-1",
   "page": "home",
   "area": "Built for regulated, high-volume teams",
   "kind": "Text",
@@ -1008,7 +1008,7 @@
   "long": false
  },
  {
-  "key": "home-18k3ksg",
+  "key": "home-18k3ksg-1",
   "page": "home",
   "area": "Built for regulated, high-volume teams",
   "kind": "Text",
@@ -5424,6 +5424,14 @@
   "area": "Privacy & Data Protection (2026)",
   "kind": "Text",
   "text": "Data Governance Matrix",
+  "long": false
+ },
+ {
+  "key": "legal-16trwc3",
+  "page": "legal",
+  "area": "Privacy & Data Protection (2026)",
+  "kind": "Paragraph",
+  "text": "Scroll sideways to see all columns.",
   "long": false
  },
  {
