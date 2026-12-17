@@ -1,5 +1,7 @@
 'use client';
 import {useCallback,useEffect,useRef,useState} from 'react';
+import type {User} from 'firebase/auth';
+import {ChangePassword} from './ChangePassword';
 import {devMode,firebaseReady,staff,type Notify} from './api';
 import {EditsProvider,useEditsStore} from './edits';
 import {Icon} from './Icon';
@@ -19,7 +21,7 @@ import {ComingSoon} from './ui';
 import {UpdateNotice} from './UpdateNotice';
 import {comingSoon} from '../../../cms/release';
 
-type Session={status:'loading'}|{status:'unconfigured'}|{status:'error';message:string}|{status:'out'}|{status:'denied';email:string}|{status:'ready';email:string;admin:boolean;hr:boolean};
+type Session={status:'loading'}|{status:'unconfigured'}|{status:'error';message:string}|{status:'out'}|{status:'denied';email:string}|{status:'ready';email:string;admin:boolean;hr:boolean;user?:User};
 type View='dashboard'|'editor'|'text'|'services'|'projects'|'jobs'|'settings'|'media'|'applications'|'inquiries'|'team'|'homepageResult';
 const nav:{label:string;admin?:boolean;items:[View,string][]}[]=[
   {label:'Overview',items:[['dashboard','Dashboard']]},
@@ -54,7 +56,7 @@ function useSession(){
           if(!user){setSession({status:'out'});return}
           try{
             const claims=(await user.getIdTokenResult()).claims,admin=claims.admin===true;
-            setSession(admin||claims.editor===true||claims.hr===true?{status:'ready',email:user.email??'',admin,hr:claims.hr===true&&!admin&&claims.editor!==true}:{status:'denied',email:user.email??''});
+            setSession(admin||claims.editor===true||claims.hr===true?{status:'ready',email:user.email??'',admin,user,hr:claims.hr===true&&!admin&&claims.editor!==true}:{status:'denied',email:user.email??''});
           }catch{setSession({status:'error',message:'Unable to verify staff access. Reload and try again.'})}
         });
       }catch(error){setSession({status:'error',message:error instanceof Error?error.message:'Sign-in is unavailable.'})}
@@ -108,11 +110,12 @@ function Login({signIn,reset,notice}:{signIn:(e:string,p:string)=>Promise<string
   </form>;
 }
 
-function Shell({email,admin,hr,onSignOut}:{email:string;admin:boolean;hr:boolean;onSignOut:()=>void}){
+function Shell({email,admin,hr,user,onSignOut}:{email:string;admin:boolean;hr:boolean;user:User|undefined;onSignOut:()=>void}){
   const [route,setRoute]=useState(parse());
   const [navOpen,setNavOpen]=useState(false),[menu,setMenu]=useState(false);
   const [toasts,setToasts]=useState<{id:number;message:string;tone:'ok'|'error'}[]>([]);
   const [badge,setBadge]=useState(0);
+  const [changingPassword,setChangingPassword]=useState(false);
   const media=useMediaInfo();
   const notify:Notify=useCallback((message,tone='ok')=>{
     const id=Date.now()+Math.random();
@@ -160,7 +163,9 @@ function Shell({email,admin,hr,onSignOut}:{email:string;admin:boolean;hr:boolean
             <div className="menu-wrap" ref={menuRef}>
               <button className="avatar" onClick={()=>setMenu(v=>!v)} aria-label="Account menu" aria-expanded={menu}>{email.slice(0,1).toUpperCase()||'A'}</button>
               {menu&&<div className="menu" role="menu"><div className="who"><b>{email}</b><span className="muted">{admin?'Administrator':hr?'HR':'Editor'}</span></div>
-                <a href="/" target="_blank" rel="noreferrer">View live site</a>{!devMode&&<button onClick={onSignOut}>Sign out</button>}</div>}
+                <a href="/" target="_blank" rel="noreferrer">View live site</a>
+                {user?.email&&<button type="button" onClick={()=>{setMenu(false);setChangingPassword(true)}}>Change password</button>}
+                {!devMode&&<button onClick={onSignOut}>Sign out</button>}</div>}
             </div>
           </div>
         </header>
@@ -185,6 +190,10 @@ function Shell({email,admin,hr,onSignOut}:{email:string;admin:boolean;hr:boolean
         <button className="btn sm" onClick={edits.discard} disabled={edits.busy}>Discard</button>
         <button className="btn sm gold" onClick={()=>void edits.save()} disabled={edits.busy}>{edits.busy?'Publishing…':'Publish changes'}</button>
       </div>
+      {user?.email&&changingPassword&&<ChangePassword user={user} onClose={()=>{
+        setChangingPassword(false);
+        menuRef.current?.querySelector<HTMLButtonElement>('.avatar')?.focus();
+      }} onSuccess={()=>notify('Password changed.')}/>}
       <UpdateNotice unsaved={edits.pending>0}/>
       <div className="toasts" role="status" aria-live="polite">{toasts.map(t=><div key={t.id} className={'toast '+t.tone}>{t.message}</div>)}</div>
     </div>
@@ -198,5 +207,5 @@ export function AdminApp(){
   if(session.status==='error')return <LoginScreen><div className="box"><p className="msg" role="alert">{session.message}</p></div></LoginScreen>;
   if(session.status==='out')return <LoginScreen><Login signIn={signIn} reset={reset}/></LoginScreen>;
   if(session.status==='denied')return <LoginScreen><Login signIn={signIn} reset={reset} notice={session.email+' does not have staff access. Ask an administrator to grant it, then sign in again.'}/></LoginScreen>;
-  return <Shell email={session.email} admin={session.admin} hr={session.hr} onSignOut={signOut}/>;
+  return <Shell email={session.email} admin={session.admin} hr={session.hr} user={session.user} onSignOut={signOut}/>;
 }
